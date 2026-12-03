@@ -1,0 +1,108 @@
+{
+ "vendors": [
+  {
+   "vendor": "Vienna Coffee House",
+   "dev_accuracy": 0.8485,
+   "n_test_docs": 9,
+   "before": {
+    "field_accuracy": 1.0,
+    "doc_exact": 1.0
+   },
+   "after": {
+    "field_accuracy": 1.0,
+    "doc_exact": 1.0
+   }
+  },
+  {
+   "vendor": "Samarkand Trade LLC",
+   "dev_accuracy": 0.9545,
+   "n_test_docs": 10,
+   "before": {
+    "field_accuracy": 1.0,
+    "doc_exact": 1.0
+   },
+   "after": {
+    "field_accuracy": 1.0,
+    "doc_exact": 1.0
+   }
+  },
+  {
+   "vendor": "Kofi Corner Cafe",
+   "dev_accuracy": 0.9545,
+   "n_test_docs": 8,
+   "before": {
+    "field_accuracy": 0.9886,
+    "doc_exact": 0.875
+   },
+   "after": {
+    "field_accuracy": 1.0,
+    "doc_exact": 1.0
+   }
+  },
+  {
+   "vendor": "Fergana Fruits LLC",
+   "dev_accuracy": 0.9545,
+   "n_test_docs": 6,
+   "before": {
+    "field_accuracy": 0.9697,
+    "doc_exact": 0.8333
+   },
+   "after": {
+    "field_accuracy": 0.9848,
+    "doc_exact": 0.8333
+   }
+  },
+  {
+   "vendor": "Tashkent Digital MChJ",
+   "dev_accuracy": 0.987,
+   "n_test_docs": 5,
+   "before": {
+    "field_accuracy": 0.9455,
+    "doc_exact": 0.6
+   },
+   "after": {
+    "field_accuracy": 0.9818,
+    "doc_exact": 0.8
+   }
+  }
+ ],
+ "corrected_dev_docs": {
+  "Vienna Coffee House": [
+   "doc_122",
+   "doc_022",
+   "doc_047"
+  ],
+  "Samarkand Trade LLC": [
+   "doc_256",
+   "doc_231"
+  ],
+  "Kofi Corner Cafe": [
+   "doc_227",
+   "doc_002",
+   "doc_027"
+  ],
+  "Fergana Fruits LLC": [
+   "doc_219",
+   "doc_119",
+   "doc_144"
+  ],
+  "Tashkent Digital MChJ": [
+   "doc_082",
+   "doc_007",
+   "doc_057"
+  ]
+ },
+ "overall": {
+  "n_test_docs": 38,
+  "before": {
+   "field_accuracy": 0.9856,
+   "doc_exact": 0.8947,
+   "field_f1": 0.9839
+  },
+  "after": {
+   "field_accuracy": 0.9952,
+   "doc_exact": 0.9474,
+   "field_f1": 0.9946
+  }
+ }
+}

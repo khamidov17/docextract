@@ -1,0 +1,9 @@
+{
+ "split": "test",
+ "config": "full",
+ "field_f1": 0.9938,
+ "doc_exact_match": 0.965,
+ "auto_approve_precision": 1.0,
+ "auto_approve_coverage": 0.84,
+ "threshold": 0.85
+}

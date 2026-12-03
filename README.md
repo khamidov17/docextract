@@ -57,7 +57,53 @@ flowchart LR
 
 ## Results
 
-Results are added after the final evaluation run.
+Measured on the 200-document test split of the synthetic benchmark (300 documents, 30% scanned, 6 layouts, 25 vendors), with Claude Haiku through the `claude_cli` provider. The 100-document dev split was used for prompt work, the few-shot pool and picking the threshold. Full tables: [evals/REPORT.md](evals/REPORT.md), raw numbers: [evals/metrics.json](evals/metrics.json).
+
+| metric | value |
+|---|---|
+| field F1 (micro, all header fields) | 0.994 |
+| document exact match (every header field right) | 0.965 |
+| line-item F1 | 0.947 |
+| validation pass rate | 0.960 |
+| auto-approve precision / coverage (threshold 0.85) | 1.000 / 0.840 |
+
+**Digital vs scanned**
+
+| kind | docs | field F1 | doc exact | line-item F1 |
+|---|---|---|---|---|
+| digital PDF | 136 | 1.000 | 1.000 | 1.000 |
+| scanned (OCR) | 64 | 0.981 | 0.891 | 0.814 |
+
+**Calibration** (confidence of every header field vs how often it was right)
+
+| confidence | fields | accuracy |
+|---|---|---|
+| 0.00-0.50 | 31 | 0.871 |
+| 0.50-0.70 | 21 | 0.762 |
+| 0.70-0.85 | 21 | 0.952 |
+| 0.85-0.95 | 292 | 0.990 |
+| 0.95-1.00 | 1635 | 0.999 |
+
+The low buckets are mostly optional fields that are absent (confidence is deliberately low when the text hints a value could exist), so they are right more often than their score says. The threshold of 0.85 was picked on dev as the cheapest setting with auto-approve precision of at least 0.98; on test it gave 168 of 200 documents auto-approved, all exactly correct. Lowering it to 0.5 lets one wrong document through (precision 0.989, coverage 0.88).
+
+**Ablations (test)**
+
+| config | field F1 | doc exact | validation pass | auto-approve precision / coverage | cost per doc |
+|---|---|---|---|---|---|
+| full | 0.994 | 0.965 | 0.960 | 1.000 / 0.840 | $0.0017 |
+| no repair pass | 0.991 | 0.960 | 0.940 | 1.000 / 0.835 | $0.0012 |
+| no few-shot | 0.992 | 0.950 | 0.945 | 0.982 / 0.845 | $0.0014 |
+
+**Learning from corrections.** The 5 vendors with the worst dev accuracy got 3 corrected dev documents each (ground truth) as few-shot examples; their 38 test documents were re-run. Field F1 went from 0.984 to 0.995 and document exact match from 0.895 to 0.947. It is a small sample (about 2 documents flipped), so read it as a direction, not a precise effect size.
+
+**Cost and latency** (full config, concurrency 6 on a busy laptop): p50 11.0 s and p95 28.3 s per document excluding OCR, dominated by the CLI call; OCR p50 2.7 s and p95 12.5 s on scanned files; about 6.6k tokens and $0.0017 per document, $0.34 for the whole test split.
+
+**How to read these numbers**
+- The benchmark is synthetic and fairly clean, so the headline is high; the useful signals are scanned vs digital, the calibration curve and the ablations. All remaining errors are on scanned files (OCR dropping spaces or misreading a character); digital PDFs are at 1.000.
+- Invoice and tax-id numbers are compared exactly (alphanumerics only), stricter than the 90 fuzzy ratio used for names. Line-item descriptions are compared ignoring spaces because OCR drops them.
+- Routing looks at header fields and validation issues, not at line-item confidence. Line-item arithmetic is already covered by validation (quantity x price, sum vs subtotal); line-item locate confidences are noisy and would cut coverage without catching extra errors.
+- The few-shot pool for the full config is the dev split (a document never sees itself); the corrections experiment uses its own pool.
+- CI replays the recorded model outputs in `evals/cache/` through the real pipeline (OCR, validation, confidence, routing) with no API key, and fails if field F1 drops by more than 0.02 or auto-approve precision falls below 0.97.
 
 ## What I learned
 
