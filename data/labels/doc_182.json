@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Tashkent Digital MChJ",
+ "vendor_tax_id": "946835371",
+ "invoice_number": "TD-40884",
+ "issue_date": "2025-10-23",
+ "due_date": "2025-11-22",
+ "currency": "UZS",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "18684000",
+ "tax": "2242080",
+ "total": "20926080",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Managed database",
+   "quantity": "2",
+   "unit_price": "8696000",
+   "amount": "17392000"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "1",
+   "unit_price": "1292000",
+   "amount": "1292000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_182",
+  "file": "doc_182.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Tashkent Digital MChJ",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

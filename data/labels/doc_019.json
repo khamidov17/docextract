@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Fergana Fruits LLC",
+ "vendor_tax_id": "868315031",
+ "invoice_number": "FF-7465",
+ "issue_date": "2026-01-04",
+ "due_date": "2026-01-18",
+ "currency": "UZS",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "3028000",
+ "tax": "363360",
+ "total": "3652360",
+ "shipping": "261000",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fruit basket",
+   "quantity": "4",
+   "unit_price": "477000",
+   "amount": "1908000"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "2",
+   "unit_price": "108000",
+   "amount": "216000"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "4",
+   "unit_price": "226000",
+   "amount": "904000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_019",
+  "file": "doc_019.png",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Fergana Fruits LLC",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

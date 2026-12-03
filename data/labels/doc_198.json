@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Cobalt Security Ltd",
+ "vendor_tax_id": "GB839221052",
+ "invoice_number": "CS-36463",
+ "issue_date": "2025-08-04",
+ "due_date": "2025-08-18",
+ "currency": "GBP",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "8088.28",
+ "tax": "1617.66",
+ "total": "9705.94",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Managed database",
+   "quantity": "3",
+   "unit_price": "956.67",
+   "amount": "2870.01"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "7.5",
+   "unit_price": "153.44",
+   "amount": "1150.80"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "2",
+   "unit_price": "31.24",
+   "amount": "62.48"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "4",
+   "unit_price": "149.48",
+   "amount": "597.92"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "99.63",
+   "amount": "99.63"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "2",
+   "unit_price": "1653.72",
+   "amount": "3307.44"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_198",
+  "file": "doc_198.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Cobalt Security Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

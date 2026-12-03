@@ -1,0 +1,257 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Osaka Freight Co",
+ "vendor_tax_id": "T71620034674",
+ "invoice_number": "OF-72897",
+ "issue_date": "2025-06-08",
+ "due_date": null,
+ "currency": "JPY",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "2326005",
+ "tax": "232601",
+ "total": "2558606",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Container handling - ref 278",
+   "quantity": "1",
+   "unit_price": "51726",
+   "amount": "51726"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "5",
+   "unit_price": "3613",
+   "amount": "18065"
+  },
+  {
+   "description": "Express parcel - ref 147",
+   "quantity": "3",
+   "unit_price": "5620",
+   "amount": "16860"
+  },
+  {
+   "description": "Last-mile delivery - ref 647",
+   "quantity": "1",
+   "unit_price": "3453",
+   "amount": "3453"
+  },
+  {
+   "description": "Warehouse storage / week - ref 556",
+   "quantity": "10",
+   "unit_price": "5618",
+   "amount": "56180"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "5",
+   "unit_price": "45096",
+   "amount": "225480"
+  },
+  {
+   "description": "Container handling - ref 679",
+   "quantity": "4",
+   "unit_price": "57110",
+   "amount": "228440"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "10",
+   "unit_price": "38515",
+   "amount": "385150"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "2",
+   "unit_price": "14197",
+   "amount": "28394"
+  },
+  {
+   "description": "Pallet transport - ref 832",
+   "quantity": "3",
+   "unit_price": "26317",
+   "amount": "78951"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "2",
+   "unit_price": "82885",
+   "amount": "165770"
+  },
+  {
+   "description": "Last-mile delivery - ref 304",
+   "quantity": "3",
+   "unit_price": "2029",
+   "amount": "6087"
+  },
+  {
+   "description": "Insurance surcharge - ref 279",
+   "quantity": "5",
+   "unit_price": "8734",
+   "amount": "43670"
+  },
+  {
+   "description": "Customs clearance - ref 362",
+   "quantity": "3",
+   "unit_price": "8024",
+   "amount": "24072"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "1",
+   "unit_price": "36253",
+   "amount": "36253"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "10",
+   "unit_price": "5355",
+   "amount": "53550"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "5",
+   "unit_price": "1965",
+   "amount": "9825"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "5081",
+   "amount": "5081"
+  },
+  {
+   "description": "Packaging materials - ref 309",
+   "quantity": "2",
+   "unit_price": "4474",
+   "amount": "8948"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "2",
+   "unit_price": "2897",
+   "amount": "5794"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "1",
+   "unit_price": "20943",
+   "amount": "20943"
+  },
+  {
+   "description": "Customs clearance - ref 925",
+   "quantity": "5",
+   "unit_price": "22742",
+   "amount": "113710"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "3",
+   "unit_price": "6468",
+   "amount": "19404"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "2",
+   "unit_price": "6100",
+   "amount": "12200"
+  },
+  {
+   "description": "Last-mile delivery - ref 789",
+   "quantity": "3",
+   "unit_price": "2765",
+   "amount": "8295"
+  },
+  {
+   "description": "Pallet transport - ref 354",
+   "quantity": "1",
+   "unit_price": "55308",
+   "amount": "55308"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "1",
+   "unit_price": "29174",
+   "amount": "29174"
+  },
+  {
+   "description": "Pallet transport - ref 719",
+   "quantity": "2",
+   "unit_price": "16199",
+   "amount": "32398"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "5",
+   "unit_price": "3094",
+   "amount": "15470"
+  },
+  {
+   "description": "Packaging materials - ref 454",
+   "quantity": "4",
+   "unit_price": "2669",
+   "amount": "10676"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "10",
+   "unit_price": "13642",
+   "amount": "136420"
+  },
+  {
+   "description": "Express parcel - ref 405",
+   "quantity": "2",
+   "unit_price": "2129",
+   "amount": "4258"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "5",
+   "unit_price": "16751",
+   "amount": "83755"
+  },
+  {
+   "description": "Container handling - ref 667",
+   "quantity": "3",
+   "unit_price": "42891",
+   "amount": "128673"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "3",
+   "unit_price": "3119",
+   "amount": "9357"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "5",
+   "unit_price": "8551",
+   "amount": "42755"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "2",
+   "unit_price": "51446",
+   "amount": "102892"
+  },
+  {
+   "description": "Warehouse storage / week - ref 204",
+   "quantity": "4",
+   "unit_price": "12142",
+   "amount": "48568"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_109",
+  "file": "doc_109.pdf",
+  "split": "test",
+  "template": "multipage",
+  "vendor": "Osaka Freight Co",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

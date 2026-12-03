@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Northwind Cloud Ltd",
+ "vendor_tax_id": "66-9340524",
+ "invoice_number": "NW-12428",
+ "issue_date": "2026-01-20",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "4932.39",
+ "tax": "406.92",
+ "total": "5339.31",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "API usage tier B",
+   "quantity": "5",
+   "unit_price": "112.21",
+   "amount": "561.05"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "0.5",
+   "unit_price": "315.39",
+   "amount": "157.70"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "3",
+   "unit_price": "28.75",
+   "amount": "86.25"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "5",
+   "unit_price": "792.04",
+   "amount": "3960.20"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1",
+   "unit_price": "75.59",
+   "amount": "75.59"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "1",
+   "unit_price": "91.60",
+   "amount": "91.60"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_225",
+  "file": "doc_225.jpg",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Northwind Cloud Ltd",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

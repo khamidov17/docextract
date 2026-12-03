@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Granite Peak Consulting",
+ "vendor_tax_id": null,
+ "invoice_number": "GP-9957",
+ "issue_date": "2025-07-08",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "7786.66",
+ "tax": "0.00",
+ "total": "7066.33",
+ "shipping": "58.34",
+ "discount": "778.67",
+ "line_items": [
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "38.78",
+   "amount": "38.78"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "7.5",
+   "unit_price": "251.83",
+   "amount": "1888.73"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "1393.25",
+   "amount": "1393.25"
+  },
+  {
+   "description": "Training session",
+   "quantity": "3",
+   "unit_price": "878.96",
+   "amount": "2636.88"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "930.43",
+   "amount": "930.43"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "0.5",
+   "unit_price": "38.09",
+   "amount": "19.05"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "32.13",
+   "amount": "32.13"
+  },
+  {
+   "description": "Training session",
+   "quantity": "1.5",
+   "unit_price": "564.94",
+   "amount": "847.41"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_111",
+  "file": "doc_111.jpg",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Granite Peak Consulting",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Evergreen Analytics Inc",
+ "vendor_tax_id": null,
+ "invoice_number": "EA-99064",
+ "issue_date": "2026-05-19",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "3016.54",
+ "tax": "221.15",
+ "total": "2785.21",
+ "shipping": null,
+ "discount": "452.48",
+ "line_items": [
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "5",
+   "unit_price": "32.05",
+   "amount": "160.25"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "0.5",
+   "unit_price": "38.46",
+   "amount": "19.23"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "3",
+   "unit_price": "15.42",
+   "amount": "46.26"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "5",
+   "unit_price": "558.16",
+   "amount": "2790.80"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_292",
+  "file": "doc_292.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Evergreen Analytics Inc",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

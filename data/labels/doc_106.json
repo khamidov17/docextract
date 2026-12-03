@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Samarkand Trade LLC",
+ "vendor_tax_id": "563439574",
+ "invoice_number": "ST-88128",
+ "issue_date": "2025-01-02",
+ "due_date": "2025-02-01",
+ "currency": "UZS",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "105721000",
+ "tax": "12686520",
+ "total": "118615520",
+ "shipping": "208000",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "3815000",
+   "amount": "3815000"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "4",
+   "unit_price": "4512000",
+   "amount": "18048000"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "4",
+   "unit_price": "17138000",
+   "amount": "68552000"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "4791000",
+   "amount": "4791000"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "5",
+   "unit_price": "2103000",
+   "amount": "10515000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_106",
+  "file": "doc_106.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Samarkand Trade LLC",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

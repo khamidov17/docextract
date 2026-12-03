@@ -1,0 +1,215 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Thames Logistics plc",
+ "vendor_tax_id": null,
+ "invoice_number": "TL-1657",
+ "issue_date": "2026-05-15",
+ "due_date": "2026-05-29",
+ "currency": "GBP",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "8780.87",
+ "tax": "1668.37",
+ "total": "10059.08",
+ "shipping": "48.88",
+ "discount": "439.04",
+ "line_items": [
+  {
+   "description": "Last-mile delivery - ref 169",
+   "quantity": "1",
+   "unit_price": "29.43",
+   "amount": "29.43"
+  },
+  {
+   "description": "Packaging materials - ref 655",
+   "quantity": "3",
+   "unit_price": "27.36",
+   "amount": "82.08"
+  },
+  {
+   "description": "Container handling - ref 330",
+   "quantity": "3",
+   "unit_price": "360.86",
+   "amount": "1082.58"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1",
+   "unit_price": "6.70",
+   "amount": "6.70"
+  },
+  {
+   "description": "Customs clearance - ref 762",
+   "quantity": "10",
+   "unit_price": "202.29",
+   "amount": "2022.90"
+  },
+  {
+   "description": "Packaging materials - ref 781",
+   "quantity": "4",
+   "unit_price": "37.66",
+   "amount": "150.64"
+  },
+  {
+   "description": "Packaging materials - ref 554",
+   "quantity": "1",
+   "unit_price": "11.08",
+   "amount": "11.08"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "5",
+   "unit_price": "165.76",
+   "amount": "828.80"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1",
+   "unit_price": "38.80",
+   "amount": "38.80"
+  },
+  {
+   "description": "Pallet transport - ref 219",
+   "quantity": "5",
+   "unit_price": "127.98",
+   "amount": "639.90"
+  },
+  {
+   "description": "Express parcel - ref 905",
+   "quantity": "1",
+   "unit_price": "34.99",
+   "amount": "34.99"
+  },
+  {
+   "description": "Pallet transport - ref 165",
+   "quantity": "4",
+   "unit_price": "336.54",
+   "amount": "1346.16"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "3",
+   "unit_price": "27.33",
+   "amount": "81.99"
+  },
+  {
+   "description": "Insurance surcharge - ref 903",
+   "quantity": "1",
+   "unit_price": "35.23",
+   "amount": "35.23"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "3",
+   "unit_price": "20.81",
+   "amount": "62.43"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "4",
+   "unit_price": "12.51",
+   "amount": "50.04"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "2",
+   "unit_price": "10.12",
+   "amount": "20.24"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "2",
+   "unit_price": "24.90",
+   "amount": "49.80"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "10",
+   "unit_price": "41.01",
+   "amount": "410.10"
+  },
+  {
+   "description": "Pallet transport - ref 909",
+   "quantity": "2.5",
+   "unit_price": "211.57",
+   "amount": "528.93"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "5",
+   "unit_price": "32.37",
+   "amount": "161.85"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "4",
+   "unit_price": "86.88",
+   "amount": "347.52"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "35.50",
+   "amount": "35.50"
+  },
+  {
+   "description": "Packaging materials - ref 357",
+   "quantity": "2",
+   "unit_price": "26.84",
+   "amount": "53.68"
+  },
+  {
+   "description": "Insurance surcharge - ref 375",
+   "quantity": "1",
+   "unit_price": "30.79",
+   "amount": "30.79"
+  },
+  {
+   "description": "Packaging materials - ref 993",
+   "quantity": "7.5",
+   "unit_price": "13.65",
+   "amount": "102.38"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1.5",
+   "unit_price": "15.31",
+   "amount": "22.97"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "1",
+   "unit_price": "154.54",
+   "amount": "154.54"
+  },
+  {
+   "description": "Pallet transport - ref 429",
+   "quantity": "1",
+   "unit_price": "264.87",
+   "amount": "264.87"
+  },
+  {
+   "description": "Insurance surcharge - ref 454",
+   "quantity": "2",
+   "unit_price": "25.25",
+   "amount": "50.50"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "0.5",
+   "unit_price": "86.90",
+   "amount": "43.45"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_105",
+  "file": "doc_105.pdf",
+  "split": "test",
+  "template": "multipage",
+  "vendor": "Thames Logistics plc",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

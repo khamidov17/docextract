@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Casa Luna S.L.",
+ "vendor_tax_id": "ES817996666",
+ "invoice_number": "CL-78867",
+ "issue_date": "2025-12-19",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "2772.43",
+ "tax": "582.21",
+ "total": "3354.64",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Design workshop",
+   "quantity": "4",
+   "unit_price": "567.79",
+   "amount": "2271.16"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "3",
+   "unit_price": "167.09",
+   "amount": "501.27"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_214",
+  "file": "doc_214.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Casa Luna S.L.",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

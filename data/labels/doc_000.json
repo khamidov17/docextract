@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Northwind Cloud Ltd",
+ "vendor_tax_id": null,
+ "invoice_number": "NW-47138",
+ "issue_date": "2025-09-27",
+ "due_date": "2025-11-11",
+ "currency": "USD",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "1232.16",
+ "tax": "101.65",
+ "total": "1346.89",
+ "shipping": "13.08",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Domain renewal",
+   "quantity": "5",
+   "unit_price": "13.40",
+   "amount": "67.00"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "4",
+   "unit_price": "291.29",
+   "amount": "1165.16"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_000",
+  "file": "doc_000.png",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Northwind Cloud Ltd",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

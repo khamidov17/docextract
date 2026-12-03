@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Kofi Corner Cafe",
+ "vendor_tax_id": "21-5015321",
+ "invoice_number": "KC-90097",
+ "issue_date": "2025-10-07",
+ "due_date": "2025-11-06",
+ "currency": "USD",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "95.78",
+ "tax": "7.96",
+ "total": "98.95",
+ "shipping": null,
+ "discount": "4.79",
+ "line_items": [
+  {
+   "description": "Green tea 250g",
+   "quantity": "1",
+   "unit_price": "6.02",
+   "amount": "6.02"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "0.5",
+   "unit_price": "5.72",
+   "amount": "2.86"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "10",
+   "unit_price": "8.69",
+   "amount": "86.90"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_102",
+  "file": "doc_102.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Kofi Corner Cafe",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

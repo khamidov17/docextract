@@ -1,0 +1,47 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Bluebird Bakery",
+ "vendor_tax_id": "11-6311449",
+ "invoice_number": null,
+ "issue_date": "2025-09-20",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "100.55",
+ "tax": "10.16",
+ "total": "110.71",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "50.55",
+   "amount": "50.55"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "4",
+   "unit_price": "8.42",
+   "amount": "33.68"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "2",
+   "unit_price": "8.16",
+   "amount": "16.32"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_137",
+  "file": "doc_137.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Bluebird Bakery",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

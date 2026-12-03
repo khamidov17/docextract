@@ -1,0 +1,257 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Orient Express Cargo",
+ "vendor_tax_id": "117053872",
+ "invoice_number": "OE-69700",
+ "issue_date": "2025-01-01",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "17779.48",
+ "tax": "3200.31",
+ "total": "20979.79",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "1",
+   "unit_price": "57.67",
+   "amount": "57.67"
+  },
+  {
+   "description": "Container handling - ref 397",
+   "quantity": "3",
+   "unit_price": "218.37",
+   "amount": "655.11"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "1",
+   "unit_price": "104.19",
+   "amount": "104.19"
+  },
+  {
+   "description": "Pallet transport - ref 620",
+   "quantity": "10",
+   "unit_price": "83.40",
+   "amount": "834.00"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "62.52",
+   "amount": "62.52"
+  },
+  {
+   "description": "Container handling - ref 463",
+   "quantity": "1",
+   "unit_price": "490.76",
+   "amount": "490.76"
+  },
+  {
+   "description": "Express parcel - ref 807",
+   "quantity": "1",
+   "unit_price": "41.99",
+   "amount": "41.99"
+  },
+  {
+   "description": "Pallet transport - ref 621",
+   "quantity": "4",
+   "unit_price": "355.99",
+   "amount": "1423.96"
+  },
+  {
+   "description": "Express parcel - ref 830",
+   "quantity": "3",
+   "unit_price": "36.25",
+   "amount": "108.75"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "4",
+   "unit_price": "236.46",
+   "amount": "945.84"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "26.17",
+   "amount": "261.70"
+  },
+  {
+   "description": "Warehouse storage / week - ref 373",
+   "quantity": "5",
+   "unit_price": "88.01",
+   "amount": "440.05"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "2.5",
+   "unit_price": "21.39",
+   "amount": "53.48"
+  },
+  {
+   "description": "Warehouse storage / week - ref 804",
+   "quantity": "10",
+   "unit_price": "40.74",
+   "amount": "407.40"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "10",
+   "unit_price": "26.11",
+   "amount": "261.10"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "1",
+   "unit_price": "60.17",
+   "amount": "60.17"
+  },
+  {
+   "description": "Insurance surcharge - ref 113",
+   "quantity": "3",
+   "unit_price": "61.92",
+   "amount": "185.76"
+  },
+  {
+   "description": "Last-mile delivery - ref 433",
+   "quantity": "3",
+   "unit_price": "17.19",
+   "amount": "51.57"
+  },
+  {
+   "description": "Container handling - ref 554",
+   "quantity": "4",
+   "unit_price": "180.86",
+   "amount": "723.44"
+  },
+  {
+   "description": "Customs clearance - ref 735",
+   "quantity": "1",
+   "unit_price": "185.47",
+   "amount": "185.47"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "2",
+   "unit_price": "60.95",
+   "amount": "121.90"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "2",
+   "unit_price": "165.54",
+   "amount": "331.08"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "10",
+   "unit_price": "146.39",
+   "amount": "1463.90"
+  },
+  {
+   "description": "Container handling - ref 734",
+   "quantity": "2.5",
+   "unit_price": "400.77",
+   "amount": "1001.93"
+  },
+  {
+   "description": "Customs clearance - ref 940",
+   "quantity": "1",
+   "unit_price": "111.22",
+   "amount": "111.22"
+  },
+  {
+   "description": "Packaging materials - ref 791",
+   "quantity": "2",
+   "unit_price": "7.38",
+   "amount": "14.76"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "4",
+   "unit_price": "68.58",
+   "amount": "274.32"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "1",
+   "unit_price": "283.34",
+   "amount": "283.34"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "3",
+   "unit_price": "11.61",
+   "amount": "34.83"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "7.5",
+   "unit_price": "166.30",
+   "amount": "1247.25"
+  },
+  {
+   "description": "Customs clearance - ref 344",
+   "quantity": "7.5",
+   "unit_price": "124.35",
+   "amount": "932.63"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "17.76",
+   "amount": "177.60"
+  },
+  {
+   "description": "Packaging materials - ref 108",
+   "quantity": "1.5",
+   "unit_price": "29.16",
+   "amount": "43.74"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "7.5",
+   "unit_price": "160.87",
+   "amount": "1206.53"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "5",
+   "unit_price": "442.68",
+   "amount": "2213.40"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "3",
+   "unit_price": "221.30",
+   "amount": "663.90"
+  },
+  {
+   "description": "Insurance surcharge - ref 343",
+   "quantity": "0.5",
+   "unit_price": "11.03",
+   "amount": "5.52"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "7.5",
+   "unit_price": "39.56",
+   "amount": "296.70"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_268",
+  "file": "doc_268.pdf",
+  "split": "dev",
+  "template": "multipage",
+  "vendor": "Orient Express Cargo",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

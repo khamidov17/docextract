@@ -1,0 +1,53 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Highland Roasters",
+ "vendor_tax_id": null,
+ "invoice_number": "HR-53236",
+ "issue_date": "2025-09-22",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "171.31",
+ "tax": "34.26",
+ "total": "205.57",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Green tea 250g",
+   "quantity": "4",
+   "unit_price": "8.47",
+   "amount": "33.88"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "3",
+   "unit_price": "2.64",
+   "amount": "7.92"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "1",
+   "unit_price": "3.11",
+   "amount": "3.11"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "10",
+   "unit_price": "12.64",
+   "amount": "126.40"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_291",
+  "file": "doc_291.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Highland Roasters",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

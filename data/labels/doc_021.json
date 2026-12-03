@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Maple Leaf Packaging",
+ "vendor_tax_id": null,
+ "invoice_number": "ML-60522",
+ "issue_date": "2025-09-07",
+ "due_date": "2025-09-21",
+ "currency": "USD",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "2545.47",
+ "tax": "114.55",
+ "total": "2405.47",
+ "shipping": null,
+ "discount": "254.55",
+ "line_items": [
+  {
+   "description": "Insurance surcharge",
+   "quantity": "10",
+   "unit_price": "23.20",
+   "amount": "232.00"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "3",
+   "unit_price": "565.70",
+   "amount": "1697.10"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "1.5",
+   "unit_price": "45.13",
+   "amount": "67.70"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "60.41",
+   "amount": "60.41"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "10",
+   "unit_price": "34.44",
+   "amount": "344.40"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "3",
+   "unit_price": "25.12",
+   "amount": "75.36"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "2.5",
+   "unit_price": "27.40",
+   "amount": "68.50"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_021",
+  "file": "doc_021.jpg",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Maple Leaf Packaging",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Northwind Cloud Ltd",
+ "vendor_tax_id": null,
+ "invoice_number": "NW-35775",
+ "issue_date": "2026-05-14",
+ "due_date": "2026-06-13",
+ "currency": "USD",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "12951.25",
+ "tax": "961.63",
+ "total": "12637.79",
+ "shipping": "20.04",
+ "discount": "1295.13",
+ "line_items": [
+  {
+   "description": "Security audit",
+   "quantity": "5",
+   "unit_price": "2461.35",
+   "amount": "12306.75"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "5",
+   "unit_price": "128.90",
+   "amount": "644.50"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_275",
+  "file": "doc_275.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Northwind Cloud Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

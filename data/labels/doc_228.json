@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Alpenrose GmbH",
+ "vendor_tax_id": "DE489422170",
+ "invoice_number": "AR-60257",
+ "issue_date": "2026-03-16",
+ "due_date": "2026-04-15",
+ "currency": "EUR",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "3728.79",
+ "tax": "708.47",
+ "total": "4437.26",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "435.83",
+   "amount": "435.83"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "1705.46",
+   "amount": "1705.46"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1.5",
+   "unit_price": "1058.33",
+   "amount": "1587.50"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_228",
+  "file": "doc_228.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Alpenrose GmbH",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

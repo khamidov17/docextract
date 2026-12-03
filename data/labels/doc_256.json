@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Samarkand Trade LLC",
+ "vendor_tax_id": "169875189",
+ "invoice_number": "ST-55921",
+ "issue_date": "2025-05-12",
+ "due_date": "2025-06-11",
+ "currency": "UZS",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "176844000",
+ "tax": "21221280",
+ "total": "198775280",
+ "shipping": "710000",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Training session",
+   "quantity": "1",
+   "unit_price": "9442000",
+   "amount": "9442000"
+  },
+  {
+   "description": "Training session",
+   "quantity": "5",
+   "unit_price": "6924000",
+   "amount": "34620000"
+  },
+  {
+   "description": "Training session",
+   "quantity": "2",
+   "unit_price": "8517000",
+   "amount": "17034000"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "10",
+   "unit_price": "11163000",
+   "amount": "111630000"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "2898000",
+   "amount": "2898000"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "5",
+   "unit_price": "244000",
+   "amount": "1220000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_256",
+  "file": "doc_256.jpg",
+  "split": "dev",
+  "template": "handwritten",
+  "vendor": "Samarkand Trade LLC",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

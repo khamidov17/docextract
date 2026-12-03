@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Northwind Cloud Ltd",
+ "vendor_tax_id": null,
+ "invoice_number": "NW-4885",
+ "issue_date": "2026-05-22",
+ "due_date": "2026-07-06",
+ "currency": "USD",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "7106.92",
+ "tax": "498.37",
+ "total": "6539.25",
+ "shipping": null,
+ "discount": "1066.04",
+ "line_items": [
+  {
+   "description": "SSL certificate",
+   "quantity": "10",
+   "unit_price": "89.52",
+   "amount": "895.20"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "1",
+   "unit_price": "176.74",
+   "amount": "176.74"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "3",
+   "unit_price": "84.16",
+   "amount": "252.48"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "2.5",
+   "unit_price": "1088.87",
+   "amount": "2722.18"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "1",
+   "unit_price": "19.88",
+   "amount": "19.88"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "4",
+   "unit_price": "760.11",
+   "amount": "3040.44"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_250",
+  "file": "doc_250.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Northwind Cloud Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Highland Roasters",
+ "vendor_tax_id": "GB367635509",
+ "invoice_number": "HR-45473",
+ "issue_date": "2026-06-07",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "728.40",
+ "tax": "145.68",
+ "total": "874.08",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Green tea 250g",
+   "quantity": "3",
+   "unit_price": "7.54",
+   "amount": "22.62"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "10",
+   "unit_price": "8.69",
+   "amount": "86.90"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "5",
+   "unit_price": "47.06",
+   "amount": "235.30"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "4",
+   "unit_price": "70.92",
+   "amount": "283.68"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "10",
+   "unit_price": "9.99",
+   "amount": "99.90"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_141",
+  "file": "doc_141.pdf",
+  "split": "dev",
+  "template": "handwritten",
+  "vendor": "Highland Roasters",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

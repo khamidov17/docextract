@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Thames Logistics plc",
+ "vendor_tax_id": "GB444699821",
+ "invoice_number": "TL-55630",
+ "issue_date": "2025-04-01",
+ "due_date": "2025-05-01",
+ "currency": "GBP",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "7979.80",
+ "tax": "1595.96",
+ "total": "9575.76",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "4",
+   "unit_price": "95.70",
+   "amount": "382.80"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "3",
+   "unit_price": "55.90",
+   "amount": "167.70"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "10",
+   "unit_price": "587.62",
+   "amount": "5876.20"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "4",
+   "unit_price": "120.00",
+   "amount": "480.00"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "5",
+   "unit_price": "24.70",
+   "amount": "123.50"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "4",
+   "unit_price": "237.40",
+   "amount": "949.60"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_280",
+  "file": "doc_280.jpg",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Thames Logistics plc",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

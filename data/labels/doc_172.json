@@ -1,0 +1,65 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Vienna Coffee House",
+ "vendor_tax_id": "ATU440633139",
+ "invoice_number": "VC-90944",
+ "issue_date": "2025-10-14",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "925.38",
+ "tax": "87.91",
+ "total": "967.02",
+ "shipping": null,
+ "discount": "46.27",
+ "line_items": [
+  {
+   "description": "Catering platter",
+   "quantity": "5",
+   "unit_price": "54.14",
+   "amount": "270.70"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "1",
+   "unit_price": "8.36",
+   "amount": "8.36"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "10",
+   "unit_price": "53.13",
+   "amount": "531.30"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "4",
+   "unit_price": "13.62",
+   "amount": "54.48"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "2",
+   "unit_price": "23.67",
+   "amount": "47.34"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "1",
+   "unit_price": "13.20",
+   "amount": "13.20"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_172",
+  "file": "doc_172.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Vienna Coffee House",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Casa Luna S.L.",
+ "vendor_tax_id": "ES551447076",
+ "invoice_number": "CL-27056",
+ "issue_date": "2025-10-11",
+ "due_date": "2025-11-10",
+ "currency": "EUR",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "5276.75",
+ "tax": "1108.12",
+ "total": "6411.58",
+ "shipping": "26.71",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Training session",
+   "quantity": "1",
+   "unit_price": "269.73",
+   "amount": "269.73"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "2.5",
+   "unit_price": "302.43",
+   "amount": "756.08"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "3",
+   "unit_price": "912.52",
+   "amount": "2737.56"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "3",
+   "unit_price": "504.46",
+   "amount": "1513.38"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_114",
+  "file": "doc_114.jpg",
+  "split": "test",
+  "template": "european",
+  "vendor": "Casa Luna S.L.",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Lakeside Printing",
+ "vendor_tax_id": "52-4885189",
+ "invoice_number": null,
+ "issue_date": "2025-02-17",
+ "due_date": "2025-04-03",
+ "currency": "USD",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "4274.67",
+ "tax": "438.15",
+ "total": "4712.82",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "11.23",
+   "amount": "11.23"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "4",
+   "unit_price": "74.93",
+   "amount": "299.72"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "2",
+   "unit_price": "187.26",
+   "amount": "374.52"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "10",
+   "unit_price": "358.92",
+   "amount": "3589.20"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_210",
+  "file": "doc_210.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Lakeside Printing",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

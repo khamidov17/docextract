@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Northwind Cloud Ltd",
+ "vendor_tax_id": "26-2675390",
+ "invoice_number": "NW-20152",
+ "issue_date": "2026-03-13",
+ "due_date": "2026-04-12",
+ "currency": "USD",
+ "bill_to_name": "Delta Manufacturing",
+ "subtotal": "1672.95",
+ "tax": "138.02",
+ "total": "1810.97",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "API usage tier B",
+   "quantity": "1",
+   "unit_price": "260.45",
+   "amount": "260.45"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "0.5",
+   "unit_price": "136.40",
+   "amount": "68.20"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "5",
+   "unit_price": "268.86",
+   "amount": "1344.30"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_150",
+  "file": "doc_150.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Northwind Cloud Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

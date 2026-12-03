@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Nippon Design Works",
+ "vendor_tax_id": "T51382701095",
+ "invoice_number": "ND-76376",
+ "issue_date": "2025-05-11",
+ "due_date": null,
+ "currency": "JPY",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "3346059",
+ "tax": "334606",
+ "total": "3680665",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Market research report",
+   "quantity": "10",
+   "unit_price": "248937",
+   "amount": "2489370"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "2",
+   "unit_price": "141164",
+   "amount": "282328"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "3",
+   "unit_price": "3668",
+   "amount": "11004"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "127479",
+   "amount": "127479"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "56728",
+   "amount": "56728"
+  },
+  {
+   "description": "Training session",
+   "quantity": "10",
+   "unit_price": "37915",
+   "amount": "379150"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_120",
+  "file": "doc_120.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Nippon Design Works",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

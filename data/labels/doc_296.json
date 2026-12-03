@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Maple Leaf Packaging",
+ "vendor_tax_id": null,
+ "invoice_number": "ML-95663",
+ "issue_date": "2025-02-05",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "1652.97",
+ "tax": "70.25",
+ "total": "1475.27",
+ "shipping": null,
+ "discount": "247.95",
+ "line_items": [
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "3",
+   "unit_price": "101.70",
+   "amount": "305.10"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1",
+   "unit_price": "15.61",
+   "amount": "15.61"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "3",
+   "unit_price": "174.23",
+   "amount": "522.69"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "5",
+   "unit_price": "23.45",
+   "amount": "117.25"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "1",
+   "unit_price": "377.84",
+   "amount": "377.84"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "1",
+   "unit_price": "17.51",
+   "amount": "17.51"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "7.5",
+   "unit_price": "24.30",
+   "amount": "182.25"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "4",
+   "unit_price": "28.68",
+   "amount": "114.72"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_296",
+  "file": "doc_296.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Maple Leaf Packaging",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

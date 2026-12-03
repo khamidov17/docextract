@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Maple Leaf Packaging",
+ "vendor_tax_id": null,
+ "invoice_number": "ML-59602",
+ "issue_date": "2026-01-31",
+ "due_date": "2026-03-02",
+ "currency": "USD",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "4073.61",
+ "tax": "203.68",
+ "total": "4277.29",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Last-mile delivery",
+   "quantity": "5",
+   "unit_price": "6.72",
+   "amount": "33.60"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "4",
+   "unit_price": "373.99",
+   "amount": "1495.96"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "1",
+   "unit_price": "34.45",
+   "amount": "34.45"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "2.5",
+   "unit_price": "400.93",
+   "amount": "1002.33"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "5",
+   "unit_price": "58.91",
+   "amount": "294.55"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "3",
+   "unit_price": "208.50",
+   "amount": "625.50"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "2",
+   "unit_price": "187.55",
+   "amount": "375.10"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "0.5",
+   "unit_price": "10.89",
+   "amount": "5.45"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "1",
+   "unit_price": "206.67",
+   "amount": "206.67"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_146",
+  "file": "doc_146.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Maple Leaf Packaging",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

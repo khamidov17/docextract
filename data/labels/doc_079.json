@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "March\u00e9 Verde SARL",
+ "vendor_tax_id": null,
+ "invoice_number": "MV-29337",
+ "issue_date": "2025-07-25",
+ "due_date": "2025-08-08",
+ "currency": "EUR",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "456.17",
+ "tax": "77.55",
+ "total": "465.29",
+ "shipping": null,
+ "discount": "68.43",
+ "line_items": [
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "5",
+   "unit_price": "6.12",
+   "amount": "30.60"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "1.5",
+   "unit_price": "16.70",
+   "amount": "25.05"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "1",
+   "unit_price": "26.61",
+   "amount": "26.61"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "47.03",
+   "amount": "47.03"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "10",
+   "unit_price": "24.24",
+   "amount": "242.40"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "2",
+   "unit_price": "22.81",
+   "amount": "45.62"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "3",
+   "unit_price": "8.18",
+   "amount": "24.54"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "2",
+   "unit_price": "7.16",
+   "amount": "14.32"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_079",
+  "file": "doc_079.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "March\u00e9 Verde SARL",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d %B %Y"
+ }
+}

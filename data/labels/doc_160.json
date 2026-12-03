@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Lakeside Printing",
+ "vendor_tax_id": "42-9170197",
+ "invoice_number": "LP-45005",
+ "issue_date": "2025-12-30",
+ "due_date": "2026-02-13",
+ "currency": "USD",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "67.54",
+ "tax": "6.92",
+ "total": "74.46",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "2",
+   "unit_price": "20.41",
+   "amount": "40.82"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "2",
+   "unit_price": "13.36",
+   "amount": "26.72"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_160",
+  "file": "doc_160.jpg",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Lakeside Printing",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

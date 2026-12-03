@@ -1,0 +1,263 @@
+{
+ "n_docs": 100,
+ "field": {
+  "n": 100,
+  "per_field": {
+   "doc_type": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0
+   },
+   "vendor_name": {
+    "precision": 0.99,
+    "recall": 0.99,
+    "f1": 0.99,
+    "accuracy": 0.99
+   },
+   "vendor_tax_id": {
+    "precision": 0.9848,
+    "recall": 0.9848,
+    "f1": 0.9848,
+    "accuracy": 0.99
+   },
+   "invoice_number": {
+    "precision": 0.977,
+    "recall": 0.9659,
+    "f1": 0.9714,
+    "accuracy": 0.97
+   },
+   "issue_date": {
+    "precision": 1.0,
+    "recall": 0.99,
+    "f1": 0.995,
+    "accuracy": 0.99
+   },
+   "due_date": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0
+   },
+   "currency": {
+    "precision": 1.0,
+    "recall": 0.99,
+    "f1": 0.995,
+    "accuracy": 0.99
+   },
+   "bill_to_name": {
+    "precision": 1.0,
+    "recall": 0.9892,
+    "f1": 0.9946,
+    "accuracy": 0.99
+   },
+   "subtotal": {
+    "precision": 0.98,
+    "recall": 0.98,
+    "f1": 0.98,
+    "accuracy": 0.98
+   },
+   "tax": {
+    "precision": 0.9899,
+    "recall": 0.98,
+    "f1": 0.9849,
+    "accuracy": 0.98
+   },
+   "total": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0
+   }
+  },
+  "micro": {
+   "precision": 0.9931,
+   "recall": 0.9882,
+   "f1": 0.9906
+  }
+ },
+ "line_items": {
+  "precision": 0.8823,
+  "recall": 0.8951,
+  "f1": 0.8886
+ },
+ "doc_exact_match": 0.95,
+ "validation_pass_rate": 0.93,
+ "by_kind": {
+  "digital": {
+   "n": 75,
+   "field_f1": 1.0,
+   "doc_exact": 1.0,
+   "line_item_f1": 1.0
+  },
+  "scanned": {
+   "n": 25,
+   "field_f1": 0.9622,
+   "doc_exact": 0.8,
+   "line_item_f1": 0.6067
+  }
+ },
+ "by_template": {
+  "classic": {
+   "n": 18,
+   "field_f1": 0.9893,
+   "doc_exact": 0.9444,
+   "line_item_f1": 0.991
+  },
+  "european": {
+   "n": 25,
+   "field_f1": 0.9961,
+   "doc_exact": 0.96,
+   "line_item_f1": 0.8611
+  },
+  "handwritten": {
+   "n": 12,
+   "field_f1": 0.9919,
+   "doc_exact": 0.9167,
+   "line_item_f1": 0.9077
+  },
+  "multipage": {
+   "n": 12,
+   "field_f1": 1.0,
+   "doc_exact": 1.0,
+   "line_item_f1": 0.8344
+  },
+  "receipt": {
+   "n": 11,
+   "field_f1": 0.9399,
+   "doc_exact": 0.8182,
+   "line_item_f1": 0.913
+  },
+  "two_column": {
+   "n": 22,
+   "field_f1": 1.0,
+   "doc_exact": 1.0,
+   "line_item_f1": 0.9845
+  }
+ },
+ "calibration": [
+  {
+   "bucket": "0.00-0.50",
+   "n": 12,
+   "accuracy": 0.75
+  },
+  {
+   "bucket": "0.50-0.70",
+   "n": 9,
+   "accuracy": 0.5556
+  },
+  {
+   "bucket": "0.70-0.85",
+   "n": 6,
+   "accuracy": 0.6667
+  },
+  {
+   "bucket": "0.85-0.95",
+   "n": 134,
+   "accuracy": 0.9776
+  },
+  {
+   "bucket": "0.95-1.00",
+   "n": 839,
+   "accuracy": 1.0
+  }
+ ],
+ "auto_approve": {
+  "threshold": 0.85,
+  "auto_approved": 85,
+  "coverage": 0.85,
+  "precision": 1.0
+ },
+ "threshold_sweep": [
+  {
+   "threshold": 0.5,
+   "auto_approved": 86,
+   "coverage": 0.86,
+   "precision": 0.9884
+  },
+  {
+   "threshold": 0.6,
+   "auto_approved": 86,
+   "coverage": 0.86,
+   "precision": 0.9884
+  },
+  {
+   "threshold": 0.7,
+   "auto_approved": 86,
+   "coverage": 0.86,
+   "precision": 0.9884
+  },
+  {
+   "threshold": 0.75,
+   "auto_approved": 86,
+   "coverage": 0.86,
+   "precision": 0.9884
+  },
+  {
+   "threshold": 0.8,
+   "auto_approved": 86,
+   "coverage": 0.86,
+   "precision": 0.9884
+  },
+  {
+   "threshold": 0.85,
+   "auto_approved": 85,
+   "coverage": 0.85,
+   "precision": 1.0
+  },
+  {
+   "threshold": 0.9,
+   "auto_approved": 85,
+   "coverage": 0.85,
+   "precision": 1.0
+  },
+  {
+   "threshold": 0.92,
+   "auto_approved": 69,
+   "coverage": 0.69,
+   "precision": 1.0
+  },
+  {
+   "threshold": 0.95,
+   "auto_approved": 25,
+   "coverage": 0.25,
+   "precision": 1.0
+  },
+  {
+   "threshold": 0.97,
+   "auto_approved": 17,
+   "coverage": 0.17,
+   "precision": 1.0
+  },
+  {
+   "threshold": 0.99,
+   "auto_approved": 15,
+   "coverage": 0.15,
+   "precision": 1.0
+  }
+ ],
+ "cost_latency": {
+  "p50_ms": 84.6,
+  "p95_ms": 442.8,
+  "ocr_p50_ms": 30023.9,
+  "ocr_p95_ms": 60342.0,
+  "mean_tokens": 6765.7,
+  "mean_cost_usd": 0.00179,
+  "total_cost_usd": 0.1786,
+  "llm_calls_per_doc": 1.09,
+  "median_ms_all": 116.7
+ },
+ "required_fields": [
+  "vendor_name",
+  "issue_date",
+  "currency",
+  "subtotal",
+  "tax",
+  "total"
+ ],
+ "split": "dev",
+ "config": "full",
+ "provider": "claude_cli",
+ "model": "haiku",
+ "threshold": 0.85
+}

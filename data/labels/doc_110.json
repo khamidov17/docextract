@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Lakeside Printing",
+ "vendor_tax_id": "69-9765413",
+ "invoice_number": "LP-25267",
+ "issue_date": "2025-05-29",
+ "due_date": "2025-06-28",
+ "currency": "USD",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "517.83",
+ "tax": "45.12",
+ "total": "485.28",
+ "shipping": null,
+ "discount": "77.67",
+ "line_items": [
+  {
+   "description": "Desk lamp LED",
+   "quantity": "10",
+   "unit_price": "28.84",
+   "amount": "288.40"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "5",
+   "unit_price": "11.35",
+   "amount": "56.75"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "1",
+   "unit_price": "3.30",
+   "amount": "3.30"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "10",
+   "unit_price": "14.79",
+   "amount": "147.90"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "1",
+   "unit_price": "6.33",
+   "amount": "6.33"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "1",
+   "unit_price": "9.02",
+   "amount": "9.02"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "6.13",
+   "amount": "6.13"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_110",
+  "file": "doc_110.png",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Lakeside Printing",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

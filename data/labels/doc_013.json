@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Rhein Software AG",
+ "vendor_tax_id": null,
+ "invoice_number": "RS-2193",
+ "issue_date": "2026-02-14",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "13669.23",
+ "tax": "2597.15",
+ "total": "16266.38",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "822.29",
+   "amount": "822.29"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "1",
+   "unit_price": "136.32",
+   "amount": "136.32"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "3",
+   "unit_price": "685.71",
+   "amount": "2057.13"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "1",
+   "unit_price": "522.91",
+   "amount": "522.91"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "5",
+   "unit_price": "732.53",
+   "amount": "3662.65"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "5",
+   "unit_price": "827.20",
+   "amount": "4136.00"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "2",
+   "unit_price": "856.99",
+   "amount": "1713.98"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "5",
+   "unit_price": "123.59",
+   "amount": "617.95"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_013",
+  "file": "doc_013.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Rhein Software AG",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%Y-%m-%d"
+ }
+}

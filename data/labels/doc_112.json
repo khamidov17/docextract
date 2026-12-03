@@ -1,0 +1,59 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Bluebird Bakery",
+ "vendor_tax_id": "23-8757825",
+ "invoice_number": null,
+ "issue_date": "2026-03-04",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "655.01",
+ "tax": "66.16",
+ "total": "721.17",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Catering platter",
+   "quantity": "4",
+   "unit_price": "57.30",
+   "amount": "229.20"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "10",
+   "unit_price": "6.37",
+   "amount": "63.70"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "2",
+   "unit_price": "62.42",
+   "amount": "124.84"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "10",
+   "unit_price": "23.34",
+   "amount": "233.40"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "1",
+   "unit_price": "3.87",
+   "amount": "3.87"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_112",
+  "file": "doc_112.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Bluebird Bakery",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

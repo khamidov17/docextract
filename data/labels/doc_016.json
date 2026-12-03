@@ -1,0 +1,41 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Highland Roasters",
+ "vendor_tax_id": "GB505735931",
+ "invoice_number": null,
+ "issue_date": "2025-06-29",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": null,
+ "subtotal": "43.52",
+ "tax": "8.70",
+ "total": "52.22",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "5",
+   "unit_price": "7.25",
+   "amount": "36.25"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "1",
+   "unit_price": "7.27",
+   "amount": "7.27"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_016",
+  "file": "doc_016.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Highland Roasters",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

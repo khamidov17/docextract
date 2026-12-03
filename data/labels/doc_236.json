@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Granite Peak Consulting",
+ "vendor_tax_id": null,
+ "invoice_number": "GP-42442",
+ "issue_date": "2025-03-10",
+ "due_date": "2025-04-24",
+ "currency": "USD",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "1076.22",
+ "tax": "0.00",
+ "total": "1076.22",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Photography half-day",
+   "quantity": "1",
+   "unit_price": "403.38",
+   "amount": "403.38"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "4",
+   "unit_price": "168.21",
+   "amount": "672.84"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_236",
+  "file": "doc_236.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Granite Peak Consulting",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

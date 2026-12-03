@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Nippon Design Works",
+ "vendor_tax_id": "T79842840542",
+ "invoice_number": "ND-93136",
+ "issue_date": "2025-09-10",
+ "due_date": "2025-10-10",
+ "currency": "JPY",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "948035",
+ "tax": "94804",
+ "total": "1042839",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Training session",
+   "quantity": "5",
+   "unit_price": "87361",
+   "amount": "436805"
+  },
+  {
+   "description": "Training session",
+   "quantity": "5",
+   "unit_price": "102246",
+   "amount": "511230"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_195",
+  "file": "doc_195.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Nippon Design Works",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

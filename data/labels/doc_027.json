@@ -1,0 +1,65 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Kofi Corner Cafe",
+ "vendor_tax_id": "58-5210786",
+ "invoice_number": null,
+ "issue_date": "2025-03-23",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "596.46",
+ "tax": "52.19",
+ "total": "648.65",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "3",
+   "unit_price": "22.34",
+   "amount": "67.02"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "3",
+   "unit_price": "70.99",
+   "amount": "212.97"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "4",
+   "unit_price": "35.38",
+   "amount": "141.52"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "2",
+   "unit_price": "2.48",
+   "amount": "4.96"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "5",
+   "unit_price": "21.22",
+   "amount": "106.10"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "63.89",
+   "amount": "63.89"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_027",
+  "file": "doc_027.pdf",
+  "split": "dev",
+  "template": "receipt",
+  "vendor": "Kofi Corner Cafe",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

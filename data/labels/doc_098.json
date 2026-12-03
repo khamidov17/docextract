@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Cobalt Security Ltd",
+ "vendor_tax_id": "GB462039899",
+ "invoice_number": "CS-25988",
+ "issue_date": "2025-11-24",
+ "due_date": "2025-12-24",
+ "currency": "GBP",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "12045.91",
+ "tax": "2409.18",
+ "total": "14455.09",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "7.5",
+   "unit_price": "746.76",
+   "amount": "5600.70"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "5",
+   "unit_price": "125.39",
+   "amount": "626.95"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "2",
+   "unit_price": "756.66",
+   "amount": "1513.32"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "2",
+   "unit_price": "2045.32",
+   "amount": "4090.64"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "5",
+   "unit_price": "42.86",
+   "amount": "214.30"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_098",
+  "file": "doc_098.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Cobalt Security Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

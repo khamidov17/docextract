@@ -1,0 +1,41 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Kofi Corner Cafe",
+ "vendor_tax_id": null,
+ "invoice_number": null,
+ "issue_date": "2025-11-26",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "145.32",
+ "tax": "12.08",
+ "total": "150.13",
+ "shipping": null,
+ "discount": "7.27",
+ "line_items": [
+  {
+   "description": "Catering platter",
+   "quantity": "3",
+   "unit_price": "43.72",
+   "amount": "131.16"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "4",
+   "unit_price": "3.54",
+   "amount": "14.16"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_277",
+  "file": "doc_277.pdf",
+  "split": "dev",
+  "template": "receipt",
+  "vendor": "Kofi Corner Cafe",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

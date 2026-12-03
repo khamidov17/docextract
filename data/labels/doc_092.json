@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Evergreen Analytics Inc",
+ "vendor_tax_id": "91-9892967",
+ "invoice_number": "EA-23599",
+ "issue_date": "2026-04-01",
+ "due_date": "2026-05-16",
+ "currency": "USD",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "4977.86",
+ "tax": "429.34",
+ "total": "5418.71",
+ "shipping": "11.51",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1",
+   "unit_price": "66.27",
+   "amount": "66.27"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "5",
+   "unit_price": "27.60",
+   "amount": "138.00"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "5",
+   "unit_price": "335.75",
+   "amount": "1678.75"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "5",
+   "unit_price": "288.11",
+   "amount": "1440.55"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1",
+   "unit_price": "74.62",
+   "amount": "74.62"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "4",
+   "unit_price": "361.12",
+   "amount": "1444.48"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "21.95",
+   "amount": "21.95"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "4",
+   "unit_price": "28.31",
+   "amount": "113.24"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_092",
+  "file": "doc_092.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Evergreen Analytics Inc",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

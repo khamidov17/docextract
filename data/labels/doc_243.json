@@ -1,0 +1,71 @@
+{
+ "doc_type": "other",
+ "vendor_name": "Orient Express Cargo",
+ "vendor_tax_id": null,
+ "invoice_number": "OE-78417",
+ "issue_date": "2026-03-07",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "1785.16",
+ "tax": "321.33",
+ "total": "2139.58",
+ "shipping": "33.09",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "5",
+   "unit_price": "60.12",
+   "amount": "300.60"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "4",
+   "unit_price": "7.76",
+   "amount": "31.04"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "4",
+   "unit_price": "23.35",
+   "amount": "93.40"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "3",
+   "unit_price": "32.92",
+   "amount": "98.76"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "5",
+   "unit_price": "111.24",
+   "amount": "556.20"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "2",
+   "unit_price": "275.63",
+   "amount": "551.26"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "15.39",
+   "amount": "153.90"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_243",
+  "file": "doc_243.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Orient Express Cargo",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

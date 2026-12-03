@@ -1,0 +1,77 @@
+{
+ "doc_type": "other",
+ "vendor_name": "Maple Leaf Packaging",
+ "vendor_tax_id": "658934820RT0001",
+ "invoice_number": null,
+ "issue_date": "2025-05-16",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "5599.98",
+ "tax": "280.00",
+ "total": "5879.98",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Pallet transport",
+   "quantity": "7.5",
+   "unit_price": "127.37",
+   "amount": "955.28"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "2",
+   "unit_price": "9.76",
+   "amount": "19.52"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "2",
+   "unit_price": "553.71",
+   "amount": "1107.42"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "10",
+   "unit_price": "286.04",
+   "amount": "2860.40"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "4",
+   "unit_price": "110.07",
+   "amount": "440.28"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1",
+   "unit_price": "32.30",
+   "amount": "32.30"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "10.74",
+   "amount": "107.40"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "1",
+   "unit_price": "77.38",
+   "amount": "77.38"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_196",
+  "file": "doc_196.png",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Maple Leaf Packaging",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

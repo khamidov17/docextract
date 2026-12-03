@@ -1,0 +1,59 @@
+{
+ "doc_type": "other",
+ "vendor_name": "Pennine Hardware Ltd",
+ "vendor_tax_id": null,
+ "invoice_number": "PH-34110",
+ "issue_date": "2025-01-05",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "3345.32",
+ "tax": "669.06",
+ "total": "4041.65",
+ "shipping": "27.27",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Printer toner black",
+   "quantity": "10",
+   "unit_price": "107.99",
+   "amount": "1079.90"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "4",
+   "unit_price": "366.71",
+   "amount": "1466.84"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "1",
+   "unit_price": "4.12",
+   "amount": "4.12"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "2",
+   "unit_price": "310.23",
+   "amount": "620.46"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "10",
+   "unit_price": "17.40",
+   "amount": "174.00"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_240",
+  "file": "doc_240.jpg",
+  "split": "dev",
+  "template": "handwritten",
+  "vendor": "Pennine Hardware Ltd",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

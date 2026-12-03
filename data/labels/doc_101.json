@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Brightpath Office Supply",
+ "vendor_tax_id": null,
+ "invoice_number": "BP-38495",
+ "issue_date": "2026-07-08",
+ "due_date": "2026-08-07",
+ "currency": "USD",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "487.02",
+ "tax": "34.09",
+ "total": "521.11",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "A4 paper ream",
+   "quantity": "2",
+   "unit_price": "3.45",
+   "amount": "6.90"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "1",
+   "unit_price": "15.96",
+   "amount": "15.96"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "5",
+   "unit_price": "52.72",
+   "amount": "263.60"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "2",
+   "unit_price": "88.61",
+   "amount": "177.22"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "3",
+   "unit_price": "7.78",
+   "amount": "23.34"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_101",
+  "file": "doc_101.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Brightpath Office Supply",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

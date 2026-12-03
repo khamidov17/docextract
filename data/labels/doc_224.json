@@ -1,0 +1,293 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Prairie Wind Energy",
+ "vendor_tax_id": "39-1504268",
+ "invoice_number": "PW-45189",
+ "issue_date": "2025-04-08",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "73860.16",
+ "tax": "4062.31",
+ "total": "77922.47",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Consulting hours - ref 375",
+   "quantity": "2",
+   "unit_price": "171.64",
+   "amount": "343.28"
+  },
+  {
+   "description": "Legal review - ref 359",
+   "quantity": "10",
+   "unit_price": "378.89",
+   "amount": "3788.90"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "441.50",
+   "amount": "441.50"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "5",
+   "unit_price": "353.31",
+   "amount": "1766.55"
+  },
+  {
+   "description": "Design workshop - ref 752",
+   "quantity": "2.5",
+   "unit_price": "719.48",
+   "amount": "1798.70"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "2",
+   "unit_price": "1343.68",
+   "amount": "2687.36"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "4",
+   "unit_price": "23.94",
+   "amount": "95.76"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "0.5",
+   "unit_price": "481.02",
+   "amount": "240.51"
+  },
+  {
+   "description": "Legal review - ref 604",
+   "quantity": "2",
+   "unit_price": "495.17",
+   "amount": "990.34"
+  },
+  {
+   "description": "Training session",
+   "quantity": "1",
+   "unit_price": "866.90",
+   "amount": "866.90"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "5",
+   "unit_price": "458.41",
+   "amount": "2292.05"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "1",
+   "unit_price": "89.70",
+   "amount": "89.70"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "1375.38",
+   "amount": "1375.38"
+  },
+  {
+   "description": "Photography half-day - ref 182",
+   "quantity": "5",
+   "unit_price": "210.14",
+   "amount": "1050.70"
+  },
+  {
+   "description": "Photography half-day - ref 797",
+   "quantity": "5",
+   "unit_price": "271.51",
+   "amount": "1357.55"
+  },
+  {
+   "description": "Consulting hours - ref 159",
+   "quantity": "1",
+   "unit_price": "156.81",
+   "amount": "156.81"
+  },
+  {
+   "description": "Training session - ref 238",
+   "quantity": "1",
+   "unit_price": "813.68",
+   "amount": "813.68"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "366.86",
+   "amount": "366.86"
+  },
+  {
+   "description": "Training session",
+   "quantity": "10",
+   "unit_price": "868.31",
+   "amount": "8683.10"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "4",
+   "unit_price": "151.19",
+   "amount": "604.76"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "10",
+   "unit_price": "256.46",
+   "amount": "2564.60"
+  },
+  {
+   "description": "Market research report - ref 886",
+   "quantity": "10",
+   "unit_price": "855.19",
+   "amount": "8551.90"
+  },
+  {
+   "description": "Translation per page - ref 494",
+   "quantity": "2.5",
+   "unit_price": "22.47",
+   "amount": "56.18"
+  },
+  {
+   "description": "Photography half-day - ref 377",
+   "quantity": "1",
+   "unit_price": "229.56",
+   "amount": "229.56"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "2",
+   "unit_price": "421.97",
+   "amount": "843.94"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "2",
+   "unit_price": "286.00",
+   "amount": "572.00"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "10",
+   "unit_price": "396.92",
+   "amount": "3969.20"
+  },
+  {
+   "description": "Design workshop - ref 627",
+   "quantity": "5",
+   "unit_price": "330.09",
+   "amount": "1650.45"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "1084.68",
+   "amount": "1084.68"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "3",
+   "unit_price": "602.01",
+   "amount": "1806.03"
+  },
+  {
+   "description": "Accounting monthly - ref 563",
+   "quantity": "5",
+   "unit_price": "510.49",
+   "amount": "2552.45"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1.5",
+   "unit_price": "519.96",
+   "amount": "779.94"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "2",
+   "unit_price": "423.87",
+   "amount": "847.74"
+  },
+  {
+   "description": "Design workshop - ref 266",
+   "quantity": "4",
+   "unit_price": "1120.83",
+   "amount": "4483.32"
+  },
+  {
+   "description": "Design workshop - ref 359",
+   "quantity": "5",
+   "unit_price": "841.73",
+   "amount": "4208.65"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "473.79",
+   "amount": "473.79"
+  },
+  {
+   "description": "Training session - ref 156",
+   "quantity": "1",
+   "unit_price": "251.83",
+   "amount": "251.83"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "2",
+   "unit_price": "483.75",
+   "amount": "967.50"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "4",
+   "unit_price": "913.45",
+   "amount": "3653.80"
+  },
+  {
+   "description": "Consulting hours - ref 961",
+   "quantity": "0.5",
+   "unit_price": "70.35",
+   "amount": "35.18"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "7.5",
+   "unit_price": "358.46",
+   "amount": "2688.45"
+  },
+  {
+   "description": "Legal review - ref 651",
+   "quantity": "2",
+   "unit_price": "438.91",
+   "amount": "877.82"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "3",
+   "unit_price": "157.62",
+   "amount": "472.86"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "427.90",
+   "amount": "427.90"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_224",
+  "file": "doc_224.pdf",
+  "split": "test",
+  "template": "multipage",
+  "vendor": "Prairie Wind Energy",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

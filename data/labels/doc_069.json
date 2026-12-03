@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Fergana Fruits LLC",
+ "vendor_tax_id": "714791222",
+ "invoice_number": "FF-26854",
+ "issue_date": "2026-04-02",
+ "due_date": "2026-04-16",
+ "currency": "UZS",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "422000",
+ "tax": "50640",
+ "total": "472640",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Oat milk 1L",
+   "quantity": "1",
+   "unit_price": "26000",
+   "amount": "26000"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "3",
+   "unit_price": "39000",
+   "amount": "117000"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "3",
+   "unit_price": "93000",
+   "amount": "279000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_069",
+  "file": "doc_069.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Fergana Fruits LLC",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

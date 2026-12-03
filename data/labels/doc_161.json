@@ -1,0 +1,77 @@
+{
+ "doc_type": "other",
+ "vendor_name": "Granite Peak Consulting",
+ "vendor_tax_id": "26-7989113",
+ "invoice_number": "GP-23502",
+ "issue_date": "2025-09-08",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "14340.93",
+ "tax": "0.00",
+ "total": "14353.26",
+ "shipping": "12.33",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "278.24",
+   "amount": "278.24"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "751.67",
+   "amount": "751.67"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "1625.85",
+   "amount": "8129.25"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "467.53",
+   "amount": "467.53"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "3",
+   "unit_price": "83.95",
+   "amount": "251.85"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "5",
+   "unit_price": "514.23",
+   "amount": "2571.15"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "1",
+   "unit_price": "302.89",
+   "amount": "302.89"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "7.5",
+   "unit_price": "211.78",
+   "amount": "1588.35"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_161",
+  "file": "doc_161.pdf",
+  "split": "dev",
+  "template": "handwritten",
+  "vendor": "Granite Peak Consulting",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

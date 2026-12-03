@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Casa Luna S.L.",
+ "vendor_tax_id": "ES824687220",
+ "invoice_number": "CL-48850",
+ "issue_date": "2026-06-10",
+ "due_date": "2026-07-10",
+ "currency": "EUR",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "17301.96",
+ "tax": "3633.41",
+ "total": "20935.37",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Consulting hours",
+   "quantity": "2",
+   "unit_price": "72.08",
+   "amount": "144.16"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "3",
+   "unit_price": "680.48",
+   "amount": "2041.44"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "5",
+   "unit_price": "835.38",
+   "amount": "4176.90"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "0.5",
+   "unit_price": "461.01",
+   "amount": "230.51"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "5",
+   "unit_price": "1043.29",
+   "amount": "5216.45"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "10",
+   "unit_price": "549.25",
+   "amount": "5492.50"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_014",
+  "file": "doc_014.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Casa Luna S.L.",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Vienna Coffee House",
+ "vendor_tax_id": "ATU560956117",
+ "invoice_number": null,
+ "issue_date": "2025-02-16",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": null,
+ "subtotal": "130.80",
+ "tax": "13.08",
+ "total": "143.88",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "10",
+   "unit_price": "5.42",
+   "amount": "54.20"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "1",
+   "unit_price": "19.97",
+   "amount": "19.97"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "1",
+   "unit_price": "5.24",
+   "amount": "5.24"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "3",
+   "unit_price": "17.13",
+   "amount": "51.39"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_147",
+  "file": "doc_147.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Vienna Coffee House",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": true,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

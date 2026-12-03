@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Alpenrose GmbH",
+ "vendor_tax_id": null,
+ "invoice_number": "AR-92058",
+ "issue_date": "2025-10-01",
+ "due_date": "2025-10-15",
+ "currency": "EUR",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "5483.41",
+ "tax": "1041.85",
+ "total": "6556.83",
+ "shipping": "31.57",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Photography half-day",
+   "quantity": "2.5",
+   "unit_price": "245.22",
+   "amount": "613.05"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "2",
+   "unit_price": "338.58",
+   "amount": "677.16"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "5",
+   "unit_price": "838.64",
+   "amount": "4193.20"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_253",
+  "file": "doc_253.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Alpenrose GmbH",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

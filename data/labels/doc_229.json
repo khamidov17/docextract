@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "March\u00e9 Verde SARL",
+ "vendor_tax_id": null,
+ "invoice_number": "MV-35845",
+ "issue_date": "2026-01-08",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "558.25",
+ "tax": "111.65",
+ "total": "679.66",
+ "shipping": "9.76",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Oat milk 1L",
+   "quantity": "1",
+   "unit_price": "2.14",
+   "amount": "2.14"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "5",
+   "unit_price": "57.68",
+   "amount": "288.40"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "4",
+   "unit_price": "6.02",
+   "amount": "24.08"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "1.5",
+   "unit_price": "29.82",
+   "amount": "44.73"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "10",
+   "unit_price": "19.89",
+   "amount": "198.90"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_229",
+  "file": "doc_229.jpg",
+  "split": "test",
+  "template": "european",
+  "vendor": "March\u00e9 Verde SARL",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d %B %Y"
+ }
+}

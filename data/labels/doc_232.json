@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Tashkent Digital MChJ",
+ "vendor_tax_id": null,
+ "invoice_number": "TD-1269",
+ "issue_date": "2025-09-25",
+ "due_date": "2025-10-25",
+ "currency": "UZS",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "128840000",
+ "tax": "15460800",
+ "total": "144300800",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "16426000",
+   "amount": "16426000"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "4",
+   "unit_price": "5496000",
+   "amount": "21984000"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "1",
+   "unit_price": "313000",
+   "amount": "313000"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "5",
+   "unit_price": "11253000",
+   "amount": "56265000"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "1",
+   "unit_price": "845000",
+   "amount": "845000"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "4",
+   "unit_price": "3357000",
+   "amount": "13428000"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "3",
+   "unit_price": "6225000",
+   "amount": "18675000"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1",
+   "unit_price": "904000",
+   "amount": "904000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_232",
+  "file": "doc_232.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Tashkent Digital MChJ",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

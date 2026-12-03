@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "March\u00e9 Verde SARL",
+ "vendor_tax_id": null,
+ "invoice_number": "MV-21987",
+ "issue_date": "2026-05-05",
+ "due_date": "2026-05-19",
+ "currency": "EUR",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "761.17",
+ "tax": "152.23",
+ "total": "913.40",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "4",
+   "unit_price": "5.99",
+   "amount": "23.96"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "5",
+   "unit_price": "36.45",
+   "amount": "182.25"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "10",
+   "unit_price": "21.49",
+   "amount": "214.90"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "1",
+   "unit_price": "17.54",
+   "amount": "17.54"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "4",
+   "unit_price": "7.96",
+   "amount": "31.84"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "4",
+   "unit_price": "26.22",
+   "amount": "104.88"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "10",
+   "unit_price": "2.33",
+   "amount": "23.30"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "5",
+   "unit_price": "29.18",
+   "amount": "145.90"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "2",
+   "unit_price": "8.30",
+   "amount": "16.60"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_004",
+  "file": "doc_004.png",
+  "split": "dev",
+  "template": "european",
+  "vendor": "March\u00e9 Verde SARL",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d %B %Y"
+ }
+}

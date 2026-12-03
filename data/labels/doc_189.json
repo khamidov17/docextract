@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Casa Luna S.L.",
+ "vendor_tax_id": "ES284363487",
+ "invoice_number": "CL-15734",
+ "issue_date": "2025-04-05",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "6397.34",
+ "tax": "1343.44",
+ "total": "7740.78",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Training session",
+   "quantity": "2.5",
+   "unit_price": "362.11",
+   "amount": "905.28"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "2",
+   "unit_price": "185.76",
+   "amount": "371.52"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "3",
+   "unit_price": "425.95",
+   "amount": "1277.85"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "2.5",
+   "unit_price": "325.67",
+   "amount": "814.18"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "3",
+   "unit_price": "16.27",
+   "amount": "48.81"
+  },
+  {
+   "description": "Training session",
+   "quantity": "10",
+   "unit_price": "297.97",
+   "amount": "2979.70"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_189",
+  "file": "doc_189.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Casa Luna S.L.",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

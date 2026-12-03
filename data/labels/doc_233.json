@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Sakura Stationery KK",
+ "vendor_tax_id": "T74375663930",
+ "invoice_number": "SS-32064",
+ "issue_date": "2025-01-24",
+ "due_date": "2025-03-10",
+ "currency": "JPY",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "99892",
+ "tax": "9989",
+ "total": "109881",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Printer toner black",
+   "quantity": "1",
+   "unit_price": "8141",
+   "amount": "8141"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "3",
+   "unit_price": "22394",
+   "amount": "67182"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "1",
+   "unit_price": "7596",
+   "amount": "7596"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "2519",
+   "amount": "2519"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "1",
+   "unit_price": "6703",
+   "amount": "6703"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "2",
+   "unit_price": "985",
+   "amount": "1970"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "2505",
+   "amount": "2505"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "2",
+   "unit_price": "681",
+   "amount": "1362"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "1914",
+   "amount": "1914"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_233",
+  "file": "doc_233.jpg",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Sakura Stationery KK",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Alpenrose GmbH",
+ "vendor_tax_id": "DE720895860",
+ "invoice_number": "AR-49745",
+ "issue_date": "2025-02-01",
+ "due_date": "2025-03-18",
+ "currency": "EUR",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "17793.66",
+ "tax": "2873.68",
+ "total": "17998.29",
+ "shipping": null,
+ "discount": "2669.05",
+ "line_items": [
+  {
+   "description": "Market research report",
+   "quantity": "7.5",
+   "unit_price": "1076.72",
+   "amount": "8075.40"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "10",
+   "unit_price": "347.05",
+   "amount": "3470.50"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "2",
+   "unit_price": "1038.03",
+   "amount": "2076.06"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "10",
+   "unit_price": "417.17",
+   "amount": "4171.70"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_078",
+  "file": "doc_078.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Alpenrose GmbH",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

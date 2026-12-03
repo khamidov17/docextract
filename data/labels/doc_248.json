@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Cobalt Security Ltd",
+ "vendor_tax_id": "GB230437796",
+ "invoice_number": "CS-9961",
+ "issue_date": "2026-05-27",
+ "due_date": "2026-06-26",
+ "currency": "GBP",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "5532.45",
+ "tax": "1106.49",
+ "total": "6638.94",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Domain renewal",
+   "quantity": "3",
+   "unit_price": "31.31",
+   "amount": "93.93"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "5",
+   "unit_price": "21.61",
+   "amount": "108.05"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "10",
+   "unit_price": "157.40",
+   "amount": "1574.00"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "3",
+   "unit_price": "1091.84",
+   "amount": "3275.52"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "480.95",
+   "amount": "480.95"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_248",
+  "file": "doc_248.pdf",
+  "split": "dev",
+  "template": "handwritten",
+  "vendor": "Cobalt Security Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

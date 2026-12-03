@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Lakeside Printing",
+ "vendor_tax_id": "89-9533213",
+ "invoice_number": null,
+ "issue_date": "2025-03-25",
+ "due_date": "2025-04-24",
+ "currency": "USD",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "500.03",
+ "tax": "43.57",
+ "total": "468.60",
+ "shipping": null,
+ "discount": "75.00",
+ "line_items": [
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "10",
+   "unit_price": "11.90",
+   "amount": "119.00"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "1",
+   "unit_price": "39.32",
+   "amount": "39.32"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "6.51",
+   "amount": "6.51"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "10",
+   "unit_price": "6.39",
+   "amount": "63.90"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "1",
+   "unit_price": "8.88",
+   "amount": "8.88"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "2",
+   "unit_price": "121.58",
+   "amount": "243.16"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "2",
+   "unit_price": "9.63",
+   "amount": "19.26"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_235",
+  "file": "doc_235.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Lakeside Printing",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

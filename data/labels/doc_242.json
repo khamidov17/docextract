@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Evergreen Analytics Inc",
+ "vendor_tax_id": null,
+ "invoice_number": "EA-91588",
+ "issue_date": "2025-03-29",
+ "due_date": "2025-05-13",
+ "currency": "USD",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "399.20",
+ "tax": "34.43",
+ "total": "433.63",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Domain renewal",
+   "quantity": "2",
+   "unit_price": "15.30",
+   "amount": "30.60"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "10",
+   "unit_price": "36.86",
+   "amount": "368.60"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_242",
+  "file": "doc_242.jpg",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Evergreen Analytics Inc",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

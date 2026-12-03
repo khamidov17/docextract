@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Rhein Software AG",
+ "vendor_tax_id": null,
+ "invoice_number": "RS-82560",
+ "issue_date": "2026-03-27",
+ "due_date": "2026-04-26",
+ "currency": "EUR",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "10923.26",
+ "tax": "1971.65",
+ "total": "12348.75",
+ "shipping": null,
+ "discount": "546.16",
+ "line_items": [
+  {
+   "description": "API usage tier B",
+   "quantity": "10",
+   "unit_price": "54.96",
+   "amount": "549.60"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "1",
+   "unit_price": "509.83",
+   "amount": "509.83"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "10",
+   "unit_price": "110.07",
+   "amount": "1100.70"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "3",
+   "unit_price": "2849.49",
+   "amount": "8548.47"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1",
+   "unit_price": "36.38",
+   "amount": "36.38"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "73.39",
+   "amount": "73.39"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "1",
+   "unit_price": "104.89",
+   "amount": "104.89"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_263",
+  "file": "doc_263.png",
+  "split": "test",
+  "template": "european",
+  "vendor": "Rhein Software AG",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%Y-%m-%d"
+ }
+}

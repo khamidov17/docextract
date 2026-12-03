@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Casa Luna S.L.",
+ "vendor_tax_id": null,
+ "invoice_number": "CL-69162",
+ "issue_date": "2026-06-28",
+ "due_date": "2026-07-12",
+ "currency": "EUR",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "18298.07",
+ "tax": "3842.59",
+ "total": "22140.66",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Photography half-day",
+   "quantity": "1",
+   "unit_price": "392.25",
+   "amount": "392.25"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "2.5",
+   "unit_price": "573.25",
+   "amount": "1433.13"
+  },
+  {
+   "description": "Training session",
+   "quantity": "3",
+   "unit_price": "379.66",
+   "amount": "1138.98"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "3",
+   "unit_price": "1726.32",
+   "amount": "5178.96"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "4",
+   "unit_price": "107.12",
+   "amount": "428.48"
+  },
+  {
+   "description": "Training session",
+   "quantity": "4",
+   "unit_price": "700.29",
+   "amount": "2801.16"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "4",
+   "unit_price": "244.64",
+   "amount": "978.56"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "1189.31",
+   "amount": "5946.55"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_264",
+  "file": "doc_264.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Casa Luna S.L.",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

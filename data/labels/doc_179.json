@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "March\u00e9 Verde SARL",
+ "vendor_tax_id": "FR23745176402",
+ "invoice_number": "MV-69187",
+ "issue_date": "2025-04-21",
+ "due_date": "2025-06-05",
+ "currency": "EUR",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "277.19",
+ "tax": "55.44",
+ "total": "332.63",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fruit basket",
+   "quantity": "1",
+   "unit_price": "26.55",
+   "amount": "26.55"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "0.5",
+   "unit_price": "3.42",
+   "amount": "1.71"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "4",
+   "unit_price": "19.70",
+   "amount": "78.80"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "4",
+   "unit_price": "7.67",
+   "amount": "30.68"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "5",
+   "unit_price": "24.32",
+   "amount": "121.60"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "5",
+   "unit_price": "3.57",
+   "amount": "17.85"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_179",
+  "file": "doc_179.jpg",
+  "split": "test",
+  "template": "european",
+  "vendor": "March\u00e9 Verde SARL",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d %B %Y"
+ }
+}

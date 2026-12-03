@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Tashkent Digital MChJ",
+ "vendor_tax_id": "848205345",
+ "invoice_number": "TD-94209",
+ "issue_date": "2025-07-24",
+ "due_date": null,
+ "currency": "UZS",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "119352000",
+ "tax": "12890016",
+ "total": "120306816",
+ "shipping": null,
+ "discount": "11935200",
+ "line_items": [
+  {
+   "description": "SSL certificate",
+   "quantity": "4",
+   "unit_price": "1793000",
+   "amount": "7172000"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "5",
+   "unit_price": "575000",
+   "amount": "2875000"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "4",
+   "unit_price": "8945000",
+   "amount": "35780000"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "1",
+   "unit_price": "11011000",
+   "amount": "11011000"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "2",
+   "unit_price": "31257000",
+   "amount": "62514000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_207",
+  "file": "doc_207.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Tashkent Digital MChJ",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

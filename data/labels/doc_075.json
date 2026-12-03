@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Northwind Cloud Ltd",
+ "vendor_tax_id": "64-6813485",
+ "invoice_number": "NW-16036",
+ "issue_date": "2025-02-09",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "172.12",
+ "tax": "14.20",
+ "total": "186.32",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "2",
+   "unit_price": "50.22",
+   "amount": "100.44"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "71.68",
+   "amount": "71.68"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_075",
+  "file": "doc_075.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Northwind Cloud Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

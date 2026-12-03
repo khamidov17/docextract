@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Maple Leaf Packaging",
+ "vendor_tax_id": "970609070RT0001",
+ "invoice_number": "ML-71982",
+ "issue_date": "2026-06-17",
+ "due_date": "2026-07-01",
+ "currency": "USD",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "2222.39",
+ "tax": "105.56",
+ "total": "2233.57",
+ "shipping": "16.74",
+ "discount": "111.12",
+ "line_items": [
+  {
+   "description": "Last-mile delivery",
+   "quantity": "1.5",
+   "unit_price": "28.89",
+   "amount": "43.34"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "4",
+   "unit_price": "8.27",
+   "amount": "33.08"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1.5",
+   "unit_price": "27.28",
+   "amount": "40.92"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "5",
+   "unit_price": "25.24",
+   "amount": "126.20"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "2",
+   "unit_price": "91.82",
+   "amount": "183.64"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "2.5",
+   "unit_price": "123.14",
+   "amount": "307.85"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "1",
+   "unit_price": "599.26",
+   "amount": "599.26"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "5",
+   "unit_price": "177.62",
+   "amount": "888.10"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_121",
+  "file": "doc_121.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Maple Leaf Packaging",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

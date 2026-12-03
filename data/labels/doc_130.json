@@ -1,0 +1,161 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Thames Logistics plc",
+ "vendor_tax_id": "GB477345503",
+ "invoice_number": "TL-57305",
+ "issue_date": "2025-07-18",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": "Delta Manufacturing",
+ "subtotal": "5762.71",
+ "tax": "1152.54",
+ "total": "6915.25",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Container handling - ref 621",
+   "quantity": "2",
+   "unit_price": "410.92",
+   "amount": "821.84"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "1",
+   "unit_price": "370.93",
+   "amount": "370.93"
+  },
+  {
+   "description": "Last-mile delivery - ref 769",
+   "quantity": "2",
+   "unit_price": "15.05",
+   "amount": "30.10"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "1",
+   "unit_price": "123.55",
+   "amount": "123.55"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "1.5",
+   "unit_price": "110.31",
+   "amount": "165.47"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "30.70",
+   "amount": "307.00"
+  },
+  {
+   "description": "Insurance surcharge - ref 116",
+   "quantity": "3",
+   "unit_price": "25.56",
+   "amount": "76.68"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "3",
+   "unit_price": "109.72",
+   "amount": "329.16"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "2",
+   "unit_price": "27.23",
+   "amount": "54.46"
+  },
+  {
+   "description": "Customs clearance - ref 318",
+   "quantity": "7.5",
+   "unit_price": "129.83",
+   "amount": "973.73"
+  },
+  {
+   "description": "Express parcel - ref 396",
+   "quantity": "10",
+   "unit_price": "37.18",
+   "amount": "371.80"
+  },
+  {
+   "description": "Pallet transport - ref 138",
+   "quantity": "3",
+   "unit_price": "321.01",
+   "amount": "963.03"
+  },
+  {
+   "description": "Warehouse storage / week - ref 117",
+   "quantity": "1",
+   "unit_price": "55.77",
+   "amount": "55.77"
+  },
+  {
+   "description": "Customs clearance - ref 362",
+   "quantity": "1",
+   "unit_price": "84.87",
+   "amount": "84.87"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "1",
+   "unit_price": "49.52",
+   "amount": "49.52"
+  },
+  {
+   "description": "Express parcel - ref 757",
+   "quantity": "3",
+   "unit_price": "38.17",
+   "amount": "114.51"
+  },
+  {
+   "description": "Warehouse storage / week - ref 734",
+   "quantity": "1",
+   "unit_price": "113.13",
+   "amount": "113.13"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "3",
+   "unit_price": "26.29",
+   "amount": "78.87"
+  },
+  {
+   "description": "Pallet transport - ref 354",
+   "quantity": "0.5",
+   "unit_price": "375.68",
+   "amount": "187.84"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "3",
+   "unit_price": "17.69",
+   "amount": "53.07"
+  },
+  {
+   "description": "Customs clearance - ref 422",
+   "quantity": "2",
+   "unit_price": "195.50",
+   "amount": "391.00"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "3",
+   "unit_price": "15.46",
+   "amount": "46.38"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_130",
+  "file": "doc_130.pdf",
+  "split": "dev",
+  "template": "multipage",
+  "vendor": "Thames Logistics plc",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

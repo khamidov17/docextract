@@ -1,0 +1,53 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Vienna Coffee House",
+ "vendor_tax_id": null,
+ "invoice_number": "VC-67588",
+ "issue_date": "2025-05-11",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "69.72",
+ "tax": "6.97",
+ "total": "76.69",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Sandwich box",
+   "quantity": "2",
+   "unit_price": "6.47",
+   "amount": "12.94"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "1",
+   "unit_price": "21.71",
+   "amount": "21.71"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "1",
+   "unit_price": "2.56",
+   "amount": "2.56"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "1",
+   "unit_price": "32.51",
+   "amount": "32.51"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_122",
+  "file": "doc_122.jpg",
+  "split": "dev",
+  "template": "receipt",
+  "vendor": "Vienna Coffee House",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": true,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

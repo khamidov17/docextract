@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Pennine Hardware Ltd",
+ "vendor_tax_id": "GB962271158",
+ "invoice_number": null,
+ "issue_date": "2025-11-15",
+ "due_date": "2025-12-15",
+ "currency": "GBP",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "2606.81",
+ "tax": "521.36",
+ "total": "3128.17",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Printer toner black",
+   "quantity": "4",
+   "unit_price": "76.62",
+   "amount": "306.48"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "14.80",
+   "amount": "14.80"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "3",
+   "unit_price": "84.38",
+   "amount": "253.14"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "5",
+   "unit_price": "346.38",
+   "amount": "1731.90"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "0.5",
+   "unit_price": "235.04",
+   "amount": "117.52"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "2",
+   "unit_price": "13.31",
+   "amount": "26.62"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "1.5",
+   "unit_price": "21.31",
+   "amount": "31.97"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "3",
+   "unit_price": "10.44",
+   "amount": "31.32"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "2",
+   "unit_price": "46.53",
+   "amount": "93.06"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_040",
+  "file": "doc_040.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Pennine Hardware Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

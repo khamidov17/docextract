@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Granite Peak Consulting",
+ "vendor_tax_id": "23-9786474",
+ "invoice_number": "GP-8559",
+ "issue_date": "2025-08-23",
+ "due_date": "2025-09-22",
+ "currency": "USD",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "10397.50",
+ "tax": "0.00",
+ "total": "10397.50",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Photography half-day",
+   "quantity": "2.5",
+   "unit_price": "247.06",
+   "amount": "617.65"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "2",
+   "unit_price": "921.11",
+   "amount": "1842.22"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "2",
+   "unit_price": "15.62",
+   "amount": "31.24"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "1",
+   "unit_price": "189.65",
+   "amount": "189.65"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "4",
+   "unit_price": "144.56",
+   "amount": "578.24"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "5",
+   "unit_price": "1199.11",
+   "amount": "5995.55"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "5",
+   "unit_price": "192.37",
+   "amount": "961.85"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "10",
+   "unit_price": "18.11",
+   "amount": "181.10"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_211",
+  "file": "doc_211.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Granite Peak Consulting",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

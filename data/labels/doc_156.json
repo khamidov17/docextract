@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Samarkand Trade LLC",
+ "vendor_tax_id": "680311624",
+ "invoice_number": "ST-49654",
+ "issue_date": "2025-11-28",
+ "due_date": "2025-12-12",
+ "currency": "UZS",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "38602000",
+ "tax": "4632240",
+ "total": "43234240",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "11982000",
+   "amount": "11982000"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "10",
+   "unit_price": "2662000",
+   "amount": "26620000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_156",
+  "file": "doc_156.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Samarkand Trade LLC",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

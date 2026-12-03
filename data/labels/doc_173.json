@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Cobalt Security Ltd",
+ "vendor_tax_id": "GB923353751",
+ "invoice_number": "CS-94229",
+ "issue_date": "2025-11-09",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "17217.00",
+ "tax": "3443.40",
+ "total": "20660.40",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "5",
+   "unit_price": "231.33",
+   "amount": "1156.65"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "2",
+   "unit_price": "134.35",
+   "amount": "268.70"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "7.5",
+   "unit_price": "107.05",
+   "amount": "802.88"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "2",
+   "unit_price": "1556.74",
+   "amount": "3113.48"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "1",
+   "unit_price": "23.03",
+   "amount": "23.03"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "0.5",
+   "unit_price": "27.20",
+   "amount": "13.60"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "1",
+   "unit_price": "32.06",
+   "amount": "32.06"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "10",
+   "unit_price": "1180.66",
+   "amount": "11806.60"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_173",
+  "file": "doc_173.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Cobalt Security Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Cobalt Security Ltd",
+ "vendor_tax_id": "GB879906652",
+ "invoice_number": "CS-92534",
+ "issue_date": "2025-08-15",
+ "due_date": "2025-09-29",
+ "currency": "GBP",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "6501.06",
+ "tax": "1300.21",
+ "total": "7801.27",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "3",
+   "unit_price": "77.39",
+   "amount": "232.17"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "3",
+   "unit_price": "400.07",
+   "amount": "1200.21"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "2.5",
+   "unit_price": "110.49",
+   "amount": "276.23"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "2",
+   "unit_price": "1469.46",
+   "amount": "2938.92"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "10",
+   "unit_price": "20.88",
+   "amount": "208.80"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "2",
+   "unit_price": "429.47",
+   "amount": "858.94"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "3",
+   "unit_price": "137.40",
+   "amount": "412.20"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "2",
+   "unit_price": "18.32",
+   "amount": "36.64"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "5",
+   "unit_price": "67.39",
+   "amount": "336.95"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_298",
+  "file": "doc_298.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Cobalt Security Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

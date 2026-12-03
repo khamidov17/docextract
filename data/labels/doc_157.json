@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Tashkent Digital MChJ",
+ "vendor_tax_id": null,
+ "invoice_number": "TD-52898",
+ "issue_date": "2026-07-03",
+ "due_date": "2026-08-02",
+ "currency": "UZS",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "220264000",
+ "tax": "26431680",
+ "total": "246695680",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Managed database",
+   "quantity": "2",
+   "unit_price": "5851000",
+   "amount": "11702000"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "2",
+   "unit_price": "2040000",
+   "amount": "4080000"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "10",
+   "unit_price": "1034000",
+   "amount": "10340000"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "1",
+   "unit_price": "5732000",
+   "amount": "5732000"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "27526000",
+   "amount": "27526000"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "3",
+   "unit_price": "36382000",
+   "amount": "109146000"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "4",
+   "unit_price": "4762000",
+   "amount": "19048000"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "1",
+   "unit_price": "16319000",
+   "amount": "16319000"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "16371000",
+   "amount": "16371000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_157",
+  "file": "doc_157.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Tashkent Digital MChJ",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

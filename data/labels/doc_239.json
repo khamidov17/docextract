@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Casa Luna S.L.",
+ "vendor_tax_id": "ES577440863",
+ "invoice_number": "CL-96553",
+ "issue_date": "2025-08-26",
+ "due_date": "2025-10-10",
+ "currency": "EUR",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "116.82",
+ "tax": "24.53",
+ "total": "141.35",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Translation per page",
+   "quantity": "2.5",
+   "unit_price": "31.85",
+   "amount": "79.63"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "37.19",
+   "amount": "37.19"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_239",
+  "file": "doc_239.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Casa Luna S.L.",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Highland Roasters",
+ "vendor_tax_id": "GB560346733",
+ "invoice_number": "HR-54949",
+ "issue_date": "2025-06-05",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "154.42",
+ "tax": "30.88",
+ "total": "185.30",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "1",
+   "unit_price": "7.62",
+   "amount": "7.62"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "3",
+   "unit_price": "24.99",
+   "amount": "74.97"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "3",
+   "unit_price": "3.07",
+   "amount": "9.21"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "2",
+   "unit_price": "31.31",
+   "amount": "62.62"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_041",
+  "file": "doc_041.pdf",
+  "split": "dev",
+  "template": "receipt",
+  "vendor": "Highland Roasters",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

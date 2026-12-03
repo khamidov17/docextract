@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Tashkent Digital MChJ",
+ "vendor_tax_id": "727738199",
+ "invoice_number": "TD-20919",
+ "issue_date": "2026-01-24",
+ "due_date": null,
+ "currency": "UZS",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "5989000",
+ "tax": "718680",
+ "total": "6707680",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1",
+   "unit_price": "669000",
+   "amount": "669000"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "1",
+   "unit_price": "5320000",
+   "amount": "5320000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_032",
+  "file": "doc_032.jpg",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Tashkent Digital MChJ",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

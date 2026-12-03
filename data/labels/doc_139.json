@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Casa Luna S.L.",
+ "vendor_tax_id": null,
+ "invoice_number": "CL-45043",
+ "issue_date": "2025-11-06",
+ "due_date": "2025-12-06",
+ "currency": "EUR",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "810.19",
+ "tax": "170.14",
+ "total": "980.33",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Consulting hours",
+   "quantity": "5",
+   "unit_price": "76.35",
+   "amount": "381.75"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "1",
+   "unit_price": "279.57",
+   "amount": "279.57"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "1",
+   "unit_price": "148.87",
+   "amount": "148.87"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_139",
+  "file": "doc_139.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Casa Luna S.L.",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

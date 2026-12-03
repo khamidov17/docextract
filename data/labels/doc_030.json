@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Thames Logistics plc",
+ "vendor_tax_id": "GB844917819",
+ "invoice_number": "TL-51468",
+ "issue_date": "2025-08-28",
+ "due_date": "2025-10-12",
+ "currency": "GBP",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "1322.70",
+ "tax": "264.54",
+ "total": "1587.24",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Packaging materials",
+   "quantity": "1.5",
+   "unit_price": "30.50",
+   "amount": "45.75"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "3",
+   "unit_price": "33.83",
+   "amount": "101.49"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "1",
+   "unit_price": "150.30",
+   "amount": "150.30"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "5",
+   "unit_price": "50.85",
+   "amount": "254.25"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "10",
+   "unit_price": "63.47",
+   "amount": "634.70"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "0.5",
+   "unit_price": "15.50",
+   "amount": "7.75"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "1",
+   "unit_price": "119.15",
+   "amount": "119.15"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1",
+   "unit_price": "9.31",
+   "amount": "9.31"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_030",
+  "file": "doc_030.jpg",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Thames Logistics plc",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

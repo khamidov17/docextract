@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Prairie Wind Energy",
+ "vendor_tax_id": "44-8576029",
+ "invoice_number": null,
+ "issue_date": "2026-04-30",
+ "due_date": "2026-06-14",
+ "currency": "USD",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "11670.36",
+ "tax": "609.78",
+ "total": "11696.62",
+ "shipping": null,
+ "discount": "583.52",
+ "line_items": [
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "492.27",
+   "amount": "492.27"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "3",
+   "unit_price": "437.54",
+   "amount": "1312.62"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "5",
+   "unit_price": "285.72",
+   "amount": "1428.60"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "4",
+   "unit_price": "320.00",
+   "amount": "1280.00"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "834.75",
+   "amount": "834.75"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "4",
+   "unit_price": "338.55",
+   "amount": "1354.20"
+  },
+  {
+   "description": "Training session",
+   "quantity": "5",
+   "unit_price": "684.57",
+   "amount": "3422.85"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "2",
+   "unit_price": "529.39",
+   "amount": "1058.78"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "486.29",
+   "amount": "486.29"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_024",
+  "file": "doc_024.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Prairie Wind Energy",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

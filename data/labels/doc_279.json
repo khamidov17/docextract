@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "March\u00e9 Verde SARL",
+ "vendor_tax_id": "FR57337584972",
+ "invoice_number": "MV-95050",
+ "issue_date": "2025-10-11",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "403.40",
+ "tax": "80.68",
+ "total": "484.08",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fruit basket",
+   "quantity": "10",
+   "unit_price": "18.03",
+   "amount": "180.30"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "10",
+   "unit_price": "22.31",
+   "amount": "223.10"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_279",
+  "file": "doc_279.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "March\u00e9 Verde SARL",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d %B %Y"
+ }
+}

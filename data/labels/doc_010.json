@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Lakeside Printing",
+ "vendor_tax_id": "95-9607483",
+ "invoice_number": "LP-61450",
+ "issue_date": "2025-08-24",
+ "due_date": "2025-10-08",
+ "currency": "USD",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "2054.46",
+ "tax": "210.58",
+ "total": "2265.04",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Printer toner black",
+   "quantity": "10",
+   "unit_price": "60.33",
+   "amount": "603.30"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "2",
+   "unit_price": "11.85",
+   "amount": "23.70"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "2.5",
+   "unit_price": "7.96",
+   "amount": "19.90"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "12.16",
+   "amount": "12.16"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "5",
+   "unit_price": "114.70",
+   "amount": "573.50"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "7.5",
+   "unit_price": "97.14",
+   "amount": "728.55"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "5",
+   "unit_price": "18.67",
+   "amount": "93.35"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_010",
+  "file": "doc_010.jpg",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Lakeside Printing",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

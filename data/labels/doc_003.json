@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Alpenrose GmbH",
+ "vendor_tax_id": "DE523611820",
+ "invoice_number": "AR-43786",
+ "issue_date": "2025-09-24",
+ "due_date": "2025-10-24",
+ "currency": "EUR",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "8541.89",
+ "tax": "1622.96",
+ "total": "10164.85",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Market research report",
+   "quantity": "2",
+   "unit_price": "1399.97",
+   "amount": "2799.94"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1.5",
+   "unit_price": "554.03",
+   "amount": "831.05"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "3",
+   "unit_price": "449.77",
+   "amount": "1349.31"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "3",
+   "unit_price": "190.37",
+   "amount": "571.11"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "7.5",
+   "unit_price": "398.73",
+   "amount": "2990.48"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_003",
+  "file": "doc_003.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Alpenrose GmbH",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

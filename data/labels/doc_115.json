@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Pennine Hardware Ltd",
+ "vendor_tax_id": null,
+ "invoice_number": "PH-13721",
+ "issue_date": "2026-04-30",
+ "due_date": "2026-05-14",
+ "currency": "GBP",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "366.50",
+ "tax": "73.30",
+ "total": "462.21",
+ "shipping": "22.41",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Desk lamp LED",
+   "quantity": "5",
+   "unit_price": "27.96",
+   "amount": "139.80"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "1",
+   "unit_price": "24.49",
+   "amount": "24.49"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "1",
+   "unit_price": "4.37",
+   "amount": "4.37"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "4",
+   "unit_price": "49.46",
+   "amount": "197.84"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_115",
+  "file": "doc_115.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Pennine Hardware Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

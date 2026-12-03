@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Northwind Cloud Ltd",
+ "vendor_tax_id": "14-9331524",
+ "invoice_number": "NW-5423",
+ "issue_date": "2025-06-24",
+ "due_date": "2025-07-08",
+ "currency": "USD",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "11389.24",
+ "tax": "939.61",
+ "total": "12328.85",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "7.5",
+   "unit_price": "83.89",
+   "amount": "629.18"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "10",
+   "unit_price": "662.66",
+   "amount": "6626.60"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "10",
+   "unit_price": "155.09",
+   "amount": "1550.90"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "1915.50",
+   "amount": "1915.50"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "10",
+   "unit_price": "23.10",
+   "amount": "231.00"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "98.70",
+   "amount": "98.70"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "4",
+   "unit_price": "84.34",
+   "amount": "337.36"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_025",
+  "file": "doc_025.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Northwind Cloud Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

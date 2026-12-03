@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "March\u00e9 Verde SARL",
+ "vendor_tax_id": null,
+ "invoice_number": "MV-8200",
+ "issue_date": "2025-04-18",
+ "due_date": "2025-05-18",
+ "currency": "EUR",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "218.42",
+ "tax": "41.50",
+ "total": "295.54",
+ "shipping": "46.54",
+ "discount": "10.92",
+ "line_items": [
+  {
+   "description": "Sandwich box",
+   "quantity": "1",
+   "unit_price": "5.12",
+   "amount": "5.12"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "10",
+   "unit_price": "21.33",
+   "amount": "213.30"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_029",
+  "file": "doc_029.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "March\u00e9 Verde SARL",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d %B %Y"
+ }
+}

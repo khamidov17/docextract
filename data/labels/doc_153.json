@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Alpenrose GmbH",
+ "vendor_tax_id": "DE601526269",
+ "invoice_number": "AR-57543",
+ "issue_date": "2025-10-02",
+ "due_date": "2025-10-16",
+ "currency": "EUR",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "28078.74",
+ "tax": "5334.96",
+ "total": "33413.70",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "468.00",
+   "amount": "468.00"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "10",
+   "unit_price": "1710.30",
+   "amount": "17103.00"
+  },
+  {
+   "description": "Training session",
+   "quantity": "4",
+   "unit_price": "296.97",
+   "amount": "1187.88"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "10",
+   "unit_price": "429.93",
+   "amount": "4299.30"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "26.96",
+   "amount": "26.96"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "5",
+   "unit_price": "204.50",
+   "amount": "1022.50"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "10",
+   "unit_price": "397.11",
+   "amount": "3971.10"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_153",
+  "file": "doc_153.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Alpenrose GmbH",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

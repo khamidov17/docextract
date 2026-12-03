@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Pennine Hardware Ltd",
+ "vendor_tax_id": null,
+ "invoice_number": "PH-4428",
+ "issue_date": "2025-04-22",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "188.79",
+ "tax": "37.76",
+ "total": "226.55",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Printer toner black",
+   "quantity": "2",
+   "unit_price": "59.87",
+   "amount": "119.74"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "5",
+   "unit_price": "13.81",
+   "amount": "69.05"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_190",
+  "file": "doc_190.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Pennine Hardware Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

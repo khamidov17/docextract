@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Vienna Coffee House",
+ "vendor_tax_id": "ATU502910062",
+ "invoice_number": "VC-77078",
+ "issue_date": "2026-03-05",
+ "due_date": "2026-04-04",
+ "currency": "EUR",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "311.29",
+ "tax": "31.13",
+ "total": "342.42",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Catering platter",
+   "quantity": "3",
+   "unit_price": "56.18",
+   "amount": "168.54"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "1",
+   "unit_price": "17.70",
+   "amount": "17.70"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "5",
+   "unit_price": "2.25",
+   "amount": "11.25"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "1.5",
+   "unit_price": "3.00",
+   "amount": "4.50"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "2",
+   "unit_price": "25.00",
+   "amount": "50.00"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "10",
+   "unit_price": "5.93",
+   "amount": "59.30"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_047",
+  "file": "doc_047.pdf",
+  "split": "dev",
+  "template": "handwritten",
+  "vendor": "Vienna Coffee House",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

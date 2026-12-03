@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Sakura Stationery KK",
+ "vendor_tax_id": "T16480530938",
+ "invoice_number": "SS-51028",
+ "issue_date": "2025-12-31",
+ "due_date": "2026-02-14",
+ "currency": "JPY",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "331035",
+ "tax": "28138",
+ "total": "309518",
+ "shipping": null,
+ "discount": "49655",
+ "line_items": [
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "1081",
+   "amount": "1081"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "5",
+   "unit_price": "26095",
+   "amount": "130475"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "3",
+   "unit_price": "605",
+   "amount": "1815"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "1",
+   "unit_price": "30496",
+   "amount": "30496"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "2",
+   "unit_price": "909",
+   "amount": "1818"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "5",
+   "unit_price": "33070",
+   "amount": "165350"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_208",
+  "file": "doc_208.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Sakura Stationery KK",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

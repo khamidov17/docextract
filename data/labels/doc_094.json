@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Fergana Fruits LLC",
+ "vendor_tax_id": "775447934",
+ "invoice_number": null,
+ "issue_date": "2025-11-02",
+ "due_date": "2025-12-02",
+ "currency": "UZS",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "3962000",
+ "tax": "475440",
+ "total": "4437440",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Green tea 250g",
+   "quantity": "2",
+   "unit_price": "107000",
+   "amount": "214000"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "5",
+   "unit_price": "31000",
+   "amount": "155000"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "2",
+   "unit_price": "195000",
+   "amount": "390000"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "1",
+   "unit_price": "91000",
+   "amount": "91000"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "1",
+   "unit_price": "201000",
+   "amount": "201000"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "10",
+   "unit_price": "29000",
+   "amount": "290000"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "5",
+   "unit_price": "485000",
+   "amount": "2425000"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "2",
+   "unit_price": "98000",
+   "amount": "196000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_094",
+  "file": "doc_094.jpg",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Fergana Fruits LLC",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

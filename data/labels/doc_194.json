@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Fergana Fruits LLC",
+ "vendor_tax_id": "886349537",
+ "invoice_number": "FF-7210",
+ "issue_date": "2026-05-04",
+ "due_date": "2026-06-03",
+ "currency": "UZS",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "3622000",
+ "tax": "391176",
+ "total": "3650976",
+ "shipping": null,
+ "discount": "362200",
+ "line_items": [
+  {
+   "description": "Catering platter",
+   "quantity": "5",
+   "unit_price": "486000",
+   "amount": "2430000"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "4",
+   "unit_price": "280000",
+   "amount": "1120000"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "2",
+   "unit_price": "36000",
+   "amount": "72000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_194",
+  "file": "doc_194.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Fergana Fruits LLC",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

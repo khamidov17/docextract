@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Lakeside Printing",
+ "vendor_tax_id": null,
+ "invoice_number": "LP-78142",
+ "issue_date": "2026-03-14",
+ "due_date": "2026-04-13",
+ "currency": "USD",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "1470.75",
+ "tax": "150.75",
+ "total": "1621.50",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Desk lamp LED",
+   "quantity": "7.5",
+   "unit_price": "33.06",
+   "amount": "247.95"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "10",
+   "unit_price": "8.21",
+   "amount": "82.10"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "4",
+   "unit_price": "4.02",
+   "amount": "16.08"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "10",
+   "unit_price": "73.74",
+   "amount": "737.40"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "0.5",
+   "unit_price": "255.62",
+   "amount": "127.81"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "5",
+   "unit_price": "48.83",
+   "amount": "244.15"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "1.5",
+   "unit_price": "10.17",
+   "amount": "15.26"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_185",
+  "file": "doc_185.jpg",
+  "split": "dev",
+  "template": "handwritten",
+  "vendor": "Lakeside Printing",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "doc_type": "other",
+ "vendor_name": "Northwind Cloud Ltd",
+ "vendor_tax_id": null,
+ "invoice_number": "NW-39110",
+ "issue_date": "2026-02-27",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "4495.03",
+ "tax": "370.84",
+ "total": "4865.87",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1.5",
+   "unit_price": "29.25",
+   "amount": "43.88"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "5",
+   "unit_price": "97.84",
+   "amount": "489.20"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "5",
+   "unit_price": "18.63",
+   "amount": "93.15"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1",
+   "unit_price": "28.07",
+   "amount": "28.07"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "1",
+   "unit_price": "123.76",
+   "amount": "123.76"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "1",
+   "unit_price": "752.55",
+   "amount": "752.55"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "5",
+   "unit_price": "39.53",
+   "amount": "197.65"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "5",
+   "unit_price": "549.42",
+   "amount": "2747.10"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "1",
+   "unit_price": "19.67",
+   "amount": "19.67"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_050",
+  "file": "doc_050.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Northwind Cloud Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

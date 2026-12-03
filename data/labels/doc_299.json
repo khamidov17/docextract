@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Prairie Wind Energy",
+ "vendor_tax_id": "71-5350512",
+ "invoice_number": null,
+ "issue_date": "2025-07-06",
+ "due_date": "2025-08-05",
+ "currency": "USD",
+ "bill_to_name": "Delta Manufacturing",
+ "subtotal": "1923.93",
+ "tax": "100.53",
+ "total": "1928.26",
+ "shipping": null,
+ "discount": "96.20",
+ "line_items": [
+  {
+   "description": "Consulting hours",
+   "quantity": "2",
+   "unit_price": "214.49",
+   "amount": "428.98"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "5",
+   "unit_price": "218.21",
+   "amount": "1091.05"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "1",
+   "unit_price": "403.90",
+   "amount": "403.90"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_299",
+  "file": "doc_299.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Prairie Wind Energy",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

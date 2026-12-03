@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Sakura Stationery KK",
+ "vendor_tax_id": null,
+ "invoice_number": "SS-69587",
+ "issue_date": "2025-05-29",
+ "due_date": null,
+ "currency": "JPY",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "62281",
+ "tax": "6228",
+ "total": "73859",
+ "shipping": "5350",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Filing cabinet",
+   "quantity": "1",
+   "unit_price": "36399",
+   "amount": "36399"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "1",
+   "unit_price": "25882",
+   "amount": "25882"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_258",
+  "file": "doc_258.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Sakura Stationery KK",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

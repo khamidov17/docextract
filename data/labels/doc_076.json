@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Brightpath Office Supply",
+ "vendor_tax_id": "36-1791266",
+ "invoice_number": "BP-1376",
+ "issue_date": "2025-11-19",
+ "due_date": "2025-12-19",
+ "currency": "USD",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "638.76",
+ "tax": "44.71",
+ "total": "683.47",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "3",
+   "unit_price": "10.60",
+   "amount": "31.80"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "15.68",
+   "amount": "15.68"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "0.5",
+   "unit_price": "144.82",
+   "amount": "72.41"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "2",
+   "unit_price": "10.32",
+   "amount": "20.64"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "5",
+   "unit_price": "47.48",
+   "amount": "237.40"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "1.5",
+   "unit_price": "20.82",
+   "amount": "31.23"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "10",
+   "unit_price": "17.39",
+   "amount": "173.90"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "4",
+   "unit_price": "5.89",
+   "amount": "23.56"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "1",
+   "unit_price": "32.14",
+   "amount": "32.14"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_076",
+  "file": "doc_076.jpg",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Brightpath Office Supply",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Northwind Cloud Ltd",
+ "vendor_tax_id": null,
+ "invoice_number": "NW-72310",
+ "issue_date": "2026-04-10",
+ "due_date": "2026-04-24",
+ "currency": "USD",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "7841.96",
+ "tax": "646.96",
+ "total": "8509.98",
+ "shipping": "21.06",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Managed database",
+   "quantity": "3",
+   "unit_price": "1308.16",
+   "amount": "3924.48"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "7.5",
+   "unit_price": "208.26",
+   "amount": "1561.95"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "0.5",
+   "unit_price": "266.25",
+   "amount": "133.13"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "3",
+   "unit_price": "740.80",
+   "amount": "2222.40"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_100",
+  "file": "doc_100.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Northwind Cloud Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

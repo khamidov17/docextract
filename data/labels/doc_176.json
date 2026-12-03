@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Brightpath Office Supply",
+ "vendor_tax_id": "93-1845136",
+ "invoice_number": "BP-93610",
+ "issue_date": "2025-08-31",
+ "due_date": "2025-10-15",
+ "currency": "USD",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "1728.69",
+ "tax": "121.01",
+ "total": "1849.70",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "2",
+   "unit_price": "11.37",
+   "amount": "22.74"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "2.5",
+   "unit_price": "13.91",
+   "amount": "34.78"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1.5",
+   "unit_price": "13.91",
+   "amount": "20.87"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "10",
+   "unit_price": "5.30",
+   "amount": "53.00"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "10",
+   "unit_price": "159.73",
+   "amount": "1597.30"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_176",
+  "file": "doc_176.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Brightpath Office Supply",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

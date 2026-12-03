@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Fergana Fruits LLC",
+ "vendor_tax_id": "531342437",
+ "invoice_number": "FF-60790",
+ "issue_date": "2026-02-03",
+ "due_date": "2026-02-17",
+ "currency": "UZS",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "4878000",
+ "tax": "556092",
+ "total": "5190192",
+ "shipping": null,
+ "discount": "243900",
+ "line_items": [
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "5",
+   "unit_price": "167000",
+   "amount": "835000"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "5",
+   "unit_price": "87000",
+   "amount": "435000"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "2",
+   "unit_price": "349000",
+   "amount": "698000"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "3",
+   "unit_price": "311000",
+   "amount": "933000"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "1",
+   "unit_price": "200000",
+   "amount": "200000"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "5",
+   "unit_price": "286000",
+   "amount": "1430000"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "1",
+   "unit_price": "347000",
+   "amount": "347000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_244",
+  "file": "doc_244.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Fergana Fruits LLC",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

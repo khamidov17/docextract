@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Pennine Hardware Ltd",
+ "vendor_tax_id": "GB181564687",
+ "invoice_number": "PH-88329",
+ "issue_date": "2026-04-03",
+ "due_date": "2026-04-17",
+ "currency": "GBP",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "1279.47",
+ "tax": "255.89",
+ "total": "1535.36",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Whiteboard markers",
+   "quantity": "1",
+   "unit_price": "5.12",
+   "amount": "5.12"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "2.5",
+   "unit_price": "11.34",
+   "amount": "28.35"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "5",
+   "unit_price": "71.76",
+   "amount": "358.80"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "3",
+   "unit_price": "8.70",
+   "amount": "26.10"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "3",
+   "unit_price": "92.36",
+   "amount": "277.08"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "3",
+   "unit_price": "98.35",
+   "amount": "295.05"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "1",
+   "unit_price": "20.83",
+   "amount": "20.83"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "10",
+   "unit_price": "7.28",
+   "amount": "72.80"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "2",
+   "unit_price": "97.67",
+   "amount": "195.34"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_215",
+  "file": "doc_215.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Pennine Hardware Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

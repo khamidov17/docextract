@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Rhein Software AG",
+ "vendor_tax_id": null,
+ "invoice_number": "RS-95975",
+ "issue_date": "2026-03-16",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "5554.31",
+ "tax": "1055.32",
+ "total": "6668.82",
+ "shipping": "59.19",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "985.24",
+   "amount": "985.24"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "3",
+   "unit_price": "32.60",
+   "amount": "97.80"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "3",
+   "unit_price": "898.69",
+   "amount": "2696.07"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "2",
+   "unit_price": "887.60",
+   "amount": "1775.20"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_238",
+  "file": "doc_238.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Rhein Software AG",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%Y-%m-%d"
+ }
+}

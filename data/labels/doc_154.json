@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "March\u00e9 Verde SARL",
+ "vendor_tax_id": "FR89364982812",
+ "invoice_number": "MV-37790",
+ "issue_date": "2025-05-09",
+ "due_date": "2025-06-23",
+ "currency": "EUR",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "227.60",
+ "tax": "45.52",
+ "total": "273.12",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Sandwich box",
+   "quantity": "5",
+   "unit_price": "4.07",
+   "amount": "20.35"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "5",
+   "unit_price": "27.29",
+   "amount": "136.45"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "4",
+   "unit_price": "17.70",
+   "amount": "70.80"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_154",
+  "file": "doc_154.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "March\u00e9 Verde SARL",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d %B %Y"
+ }
+}

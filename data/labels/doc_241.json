@@ -1,0 +1,71 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Highland Roasters",
+ "vendor_tax_id": "GB432885073",
+ "invoice_number": null,
+ "issue_date": "2026-05-09",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "398.72",
+ "tax": "79.74",
+ "total": "478.46",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Green tea 250g",
+   "quantity": "1",
+   "unit_price": "11.59",
+   "amount": "11.59"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "1",
+   "unit_price": "8.06",
+   "amount": "8.06"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "2",
+   "unit_price": "87.80",
+   "amount": "175.60"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "4",
+   "unit_price": "9.93",
+   "amount": "39.72"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "2",
+   "unit_price": "5.07",
+   "amount": "10.14"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "1",
+   "unit_price": "7.16",
+   "amount": "7.16"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "5",
+   "unit_price": "29.29",
+   "amount": "146.45"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_241",
+  "file": "doc_241.png",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Highland Roasters",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

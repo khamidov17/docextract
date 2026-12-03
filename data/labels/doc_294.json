@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Fergana Fruits LLC",
+ "vendor_tax_id": "658964667",
+ "invoice_number": "FF-21832",
+ "issue_date": "2025-11-25",
+ "due_date": "2025-12-09",
+ "currency": "UZS",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "4418000",
+ "tax": "530160",
+ "total": "4948160",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "2",
+   "unit_price": "63000",
+   "amount": "126000"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "2",
+   "unit_price": "352000",
+   "amount": "704000"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "3",
+   "unit_price": "557000",
+   "amount": "1671000"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "532000",
+   "amount": "532000"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "1",
+   "unit_price": "205000",
+   "amount": "205000"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "5",
+   "unit_price": "236000",
+   "amount": "1180000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_294",
+  "file": "doc_294.png",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Fergana Fruits LLC",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

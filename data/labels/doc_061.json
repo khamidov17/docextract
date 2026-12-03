@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Granite Peak Consulting",
+ "vendor_tax_id": "96-9011398",
+ "invoice_number": "GP-61673",
+ "issue_date": "2026-01-12",
+ "due_date": "2026-02-11",
+ "currency": "USD",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "8804.52",
+ "tax": "0.00",
+ "total": "8849.57",
+ "shipping": "45.05",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Training session",
+   "quantity": "0.5",
+   "unit_price": "758.27",
+   "amount": "379.14"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "437.40",
+   "amount": "437.40"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "2",
+   "unit_price": "27.36",
+   "amount": "54.72"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "4",
+   "unit_price": "177.90",
+   "amount": "711.60"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "1",
+   "unit_price": "111.43",
+   "amount": "111.43"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "7.5",
+   "unit_price": "948.03",
+   "amount": "7110.23"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_061",
+  "file": "doc_061.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Granite Peak Consulting",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

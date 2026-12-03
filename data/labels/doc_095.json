@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Nippon Design Works",
+ "vendor_tax_id": "T21056780047",
+ "invoice_number": "ND-74033",
+ "issue_date": "2025-03-28",
+ "due_date": "2025-04-27",
+ "currency": "JPY",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "1983095",
+ "tax": "198310",
+ "total": "2183084",
+ "shipping": "1679",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Accounting monthly",
+   "quantity": "2",
+   "unit_price": "92765",
+   "amount": "185530"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "81984",
+   "amount": "81984"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "130638",
+   "amount": "130638"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "56357",
+   "amount": "56357"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "4",
+   "unit_price": "54860",
+   "amount": "219440"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "196768",
+   "amount": "983840"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "2",
+   "unit_price": "126434",
+   "amount": "252868"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "72438",
+   "amount": "72438"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_095",
+  "file": "doc_095.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Nippon Design Works",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

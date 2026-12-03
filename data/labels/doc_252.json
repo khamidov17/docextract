@@ -1,0 +1,71 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Kofi Corner Cafe",
+ "vendor_tax_id": "25-5977313",
+ "invoice_number": null,
+ "issue_date": "2026-01-02",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Delta Manufacturing",
+ "subtotal": "610.91",
+ "tax": "53.45",
+ "total": "664.36",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fruit basket",
+   "quantity": "10",
+   "unit_price": "28.59",
+   "amount": "285.90"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "1",
+   "unit_price": "14.60",
+   "amount": "14.60"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "10",
+   "unit_price": "6.60",
+   "amount": "66.00"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "2",
+   "unit_price": "22.54",
+   "amount": "45.08"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "10",
+   "unit_price": "14.65",
+   "amount": "146.50"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "3",
+   "unit_price": "7.05",
+   "amount": "21.15"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "3",
+   "unit_price": "10.56",
+   "amount": "31.68"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_252",
+  "file": "doc_252.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Kofi Corner Cafe",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

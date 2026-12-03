@@ -1,0 +1,209 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Osaka Freight Co",
+ "vendor_tax_id": "T97605458120",
+ "invoice_number": "OF-33291",
+ "issue_date": "2025-05-23",
+ "due_date": null,
+ "currency": "JPY",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "1032101",
+ "tax": "103210",
+ "total": "1135311",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Pallet transport - ref 567",
+   "quantity": "2",
+   "unit_price": "13538",
+   "amount": "27076"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "3",
+   "unit_price": "2731",
+   "amount": "8193"
+  },
+  {
+   "description": "Packaging materials - ref 519",
+   "quantity": "5",
+   "unit_price": "2890",
+   "amount": "14450"
+  },
+  {
+   "description": "Pallet transport - ref 238",
+   "quantity": "2",
+   "unit_price": "43292",
+   "amount": "86584"
+  },
+  {
+   "description": "Warehouse storage / week - ref 201",
+   "quantity": "3",
+   "unit_price": "16346",
+   "amount": "49038"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "2",
+   "unit_price": "5039",
+   "amount": "10078"
+  },
+  {
+   "description": "Express parcel - ref 915",
+   "quantity": "10",
+   "unit_price": "5045",
+   "amount": "50450"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "2",
+   "unit_price": "2270",
+   "amount": "4540"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "5",
+   "unit_price": "1547",
+   "amount": "7735"
+  },
+  {
+   "description": "Packaging materials - ref 941",
+   "quantity": "1",
+   "unit_price": "4402",
+   "amount": "4402"
+  },
+  {
+   "description": "Customs clearance - ref 443",
+   "quantity": "10",
+   "unit_price": "10842",
+   "amount": "108420"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "10",
+   "unit_price": "11015",
+   "amount": "110150"
+  },
+  {
+   "description": "Insurance surcharge - ref 123",
+   "quantity": "3",
+   "unit_price": "5133",
+   "amount": "15399"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "2",
+   "unit_price": "4882",
+   "amount": "9764"
+  },
+  {
+   "description": "Warehouse storage / week - ref 576",
+   "quantity": "5",
+   "unit_price": "13040",
+   "amount": "65200"
+  },
+  {
+   "description": "Last-mile delivery - ref 682",
+   "quantity": "1",
+   "unit_price": "3003",
+   "amount": "3003"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1",
+   "unit_price": "5301",
+   "amount": "5301"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "5",
+   "unit_price": "976",
+   "amount": "4880"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "1",
+   "unit_price": "7635",
+   "amount": "7635"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "10",
+   "unit_price": "15477",
+   "amount": "154770"
+  },
+  {
+   "description": "Packaging materials - ref 948",
+   "quantity": "3",
+   "unit_price": "1912",
+   "amount": "5736"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "1",
+   "unit_price": "1897",
+   "amount": "1897"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "10",
+   "unit_price": "3828",
+   "amount": "38280"
+  },
+  {
+   "description": "Packaging materials - ref 630",
+   "quantity": "10",
+   "unit_price": "5028",
+   "amount": "50280"
+  },
+  {
+   "description": "Pallet transport - ref 667",
+   "quantity": "3",
+   "unit_price": "11719",
+   "amount": "35157"
+  },
+  {
+   "description": "Warehouse storage / week - ref 414",
+   "quantity": "3",
+   "unit_price": "9249",
+   "amount": "27747"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "3",
+   "unit_price": "4491",
+   "amount": "13473"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "4",
+   "unit_price": "1750",
+   "amount": "7000"
+  },
+  {
+   "description": "Pallet transport - ref 347",
+   "quantity": "4",
+   "unit_price": "24572",
+   "amount": "98288"
+  },
+  {
+   "description": "Insurance surcharge - ref 883",
+   "quantity": "5",
+   "unit_price": "1435",
+   "amount": "7175"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_284",
+  "file": "doc_284.pdf",
+  "split": "test",
+  "template": "multipage",
+  "vendor": "Osaka Freight Co",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

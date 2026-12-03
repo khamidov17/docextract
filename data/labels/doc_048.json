@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Cobalt Security Ltd",
+ "vendor_tax_id": null,
+ "invoice_number": "CS-19123",
+ "issue_date": "2025-07-28",
+ "due_date": "2025-08-27",
+ "currency": "GBP",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "9758.19",
+ "tax": "1951.64",
+ "total": "11709.83",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Domain renewal",
+   "quantity": "7.5",
+   "unit_price": "16.49",
+   "amount": "123.68"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1.5",
+   "unit_price": "43.52",
+   "amount": "65.28"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "10",
+   "unit_price": "16.57",
+   "amount": "165.70"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "5",
+   "unit_price": "720.65",
+   "amount": "3603.25"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "7.5",
+   "unit_price": "773.37",
+   "amount": "5800.28"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_048",
+  "file": "doc_048.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Cobalt Security Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

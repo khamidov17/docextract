@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Sakura Stationery KK",
+ "vendor_tax_id": "T27959248831",
+ "invoice_number": "SS-72766",
+ "issue_date": "2025-04-15",
+ "due_date": "2025-05-30",
+ "currency": "JPY",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "208855",
+ "tax": "20886",
+ "total": "229741",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "1852",
+   "amount": "1852"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "2",
+   "unit_price": "1129",
+   "amount": "2258"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "4",
+   "unit_price": "12239",
+   "amount": "48956"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "3",
+   "unit_price": "16005",
+   "amount": "48015"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "10",
+   "unit_price": "7037",
+   "amount": "70370"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "1",
+   "unit_price": "4025",
+   "amount": "4025"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "10",
+   "unit_price": "2977",
+   "amount": "29770"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "3",
+   "unit_price": "1203",
+   "amount": "3609"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_033",
+  "file": "doc_033.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Sakura Stationery KK",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Maple Leaf Packaging",
+ "vendor_tax_id": "139634874RT0001",
+ "invoice_number": "ML-91216",
+ "issue_date": "2025-06-11",
+ "due_date": "2025-06-25",
+ "currency": "USD",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "368.95",
+ "tax": "18.45",
+ "total": "424.17",
+ "shipping": "36.77",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Packaging materials",
+   "quantity": "10",
+   "unit_price": "34.06",
+   "amount": "340.60"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1.5",
+   "unit_price": "18.90",
+   "amount": "28.35"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_096",
+  "file": "doc_096.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Maple Leaf Packaging",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

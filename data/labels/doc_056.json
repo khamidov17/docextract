@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Samarkand Trade LLC",
+ "vendor_tax_id": "966755254",
+ "invoice_number": "ST-62960",
+ "issue_date": "2025-04-10",
+ "due_date": "2025-05-10",
+ "currency": "UZS",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "290729000",
+ "tax": "34887480",
+ "total": "325616480",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Market research report",
+   "quantity": "10",
+   "unit_price": "22444000",
+   "amount": "224440000"
+  },
+  {
+   "description": "Training session",
+   "quantity": "3",
+   "unit_price": "8489000",
+   "amount": "25467000"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "4",
+   "unit_price": "2228000",
+   "amount": "8912000"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "10",
+   "unit_price": "3191000",
+   "amount": "31910000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_056",
+  "file": "doc_056.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Samarkand Trade LLC",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

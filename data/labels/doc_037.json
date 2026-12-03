@@ -1,0 +1,59 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Bluebird Bakery",
+ "vendor_tax_id": "13-8554141",
+ "invoice_number": "BB-10419",
+ "issue_date": "2025-12-23",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "125.88",
+ "tax": "12.71",
+ "total": "138.59",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Oat milk 1L",
+   "quantity": "3",
+   "unit_price": "3.07",
+   "amount": "9.21"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "4",
+   "unit_price": "6.29",
+   "amount": "25.16"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "38.92",
+   "amount": "38.92"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "3",
+   "unit_price": "2.83",
+   "amount": "8.49"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "10",
+   "unit_price": "4.41",
+   "amount": "44.10"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_037",
+  "file": "doc_037.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Bluebird Bakery",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

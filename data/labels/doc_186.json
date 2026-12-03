@@ -1,0 +1,47 @@
+{
+ "doc_type": "other",
+ "vendor_name": "Granite Peak Consulting",
+ "vendor_tax_id": "63-8865188",
+ "invoice_number": null,
+ "issue_date": "2025-12-10",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "3921.10",
+ "tax": "0.00",
+ "total": "3921.10",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Photography half-day",
+   "quantity": "4",
+   "unit_price": "201.97",
+   "amount": "807.88"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "26.02",
+   "amount": "26.02"
+  },
+  {
+   "description": "Training session",
+   "quantity": "10",
+   "unit_price": "308.72",
+   "amount": "3087.20"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_186",
+  "file": "doc_186.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Granite Peak Consulting",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Alpenrose GmbH",
+ "vendor_tax_id": null,
+ "invoice_number": "AR-68233",
+ "issue_date": "2026-02-27",
+ "due_date": "2026-04-13",
+ "currency": "EUR",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "1907.26",
+ "tax": "344.26",
+ "total": "2203.69",
+ "shipping": "47.53",
+ "discount": "95.36",
+ "line_items": [
+  {
+   "description": "Consulting hours",
+   "quantity": "5",
+   "unit_price": "110.44",
+   "amount": "552.20"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "880.12",
+   "amount": "880.12"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "474.94",
+   "amount": "474.94"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_053",
+  "file": "doc_053.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Alpenrose GmbH",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

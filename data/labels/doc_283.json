@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Sakura Stationery KK",
+ "vendor_tax_id": "T62618882536",
+ "invoice_number": "SS-64522",
+ "issue_date": "2025-03-10",
+ "due_date": "2025-03-24",
+ "currency": "JPY",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "244718",
+ "tax": "24472",
+ "total": "269190",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Filing cabinet",
+   "quantity": "4",
+   "unit_price": "18713",
+   "amount": "74852"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "1",
+   "unit_price": "1073",
+   "amount": "1073"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "3",
+   "unit_price": "16912",
+   "amount": "50736"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "3",
+   "unit_price": "6621",
+   "amount": "19863"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "2",
+   "unit_price": "27053",
+   "amount": "54106"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "10",
+   "unit_price": "2676",
+   "amount": "26760"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "2",
+   "unit_price": "1355",
+   "amount": "2710"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "2",
+   "unit_price": "1794",
+   "amount": "3588"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "5",
+   "unit_price": "2206",
+   "amount": "11030"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_283",
+  "file": "doc_283.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Sakura Stationery KK",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

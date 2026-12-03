@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Casa Luna S.L.",
+ "vendor_tax_id": "ES294080897",
+ "invoice_number": "CL-35119",
+ "issue_date": "2026-03-09",
+ "due_date": "2026-04-23",
+ "currency": "EUR",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "4587.38",
+ "tax": "963.35",
+ "total": "5550.73",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Accounting monthly",
+   "quantity": "3",
+   "unit_price": "618.58",
+   "amount": "1855.74"
+  },
+  {
+   "description": "Training session",
+   "quantity": "10",
+   "unit_price": "261.77",
+   "amount": "2617.70"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "3",
+   "unit_price": "37.98",
+   "amount": "113.94"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_064",
+  "file": "doc_064.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Casa Luna S.L.",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

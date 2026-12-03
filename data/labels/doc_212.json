@@ -1,0 +1,59 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Bluebird Bakery",
+ "vendor_tax_id": null,
+ "invoice_number": null,
+ "issue_date": "2026-02-22",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "341.10",
+ "tax": "31.01",
+ "total": "338.00",
+ "shipping": null,
+ "discount": "34.11",
+ "line_items": [
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "2",
+   "unit_price": "13.09",
+   "amount": "26.18"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "2",
+   "unit_price": "69.85",
+   "amount": "139.70"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "1",
+   "unit_price": "26.30",
+   "amount": "26.30"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "5",
+   "unit_price": "24.28",
+   "amount": "121.40"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "1",
+   "unit_price": "27.52",
+   "amount": "27.52"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_212",
+  "file": "doc_212.pdf",
+  "split": "dev",
+  "template": "receipt",
+  "vendor": "Bluebird Bakery",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

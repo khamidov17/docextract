@@ -1,0 +1,47 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Kofi Corner Cafe",
+ "vendor_tax_id": "62-7067849",
+ "invoice_number": "KC-13190",
+ "issue_date": "2025-01-08",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "43.39",
+ "tax": "3.80",
+ "total": "47.19",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "1",
+   "unit_price": "12.64",
+   "amount": "12.64"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "1",
+   "unit_price": "7.56",
+   "amount": "7.56"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "3",
+   "unit_price": "7.73",
+   "amount": "23.19"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_152",
+  "file": "doc_152.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Kofi Corner Cafe",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

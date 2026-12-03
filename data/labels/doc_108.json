@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Sakura Stationery KK",
+ "vendor_tax_id": "T10074769137",
+ "invoice_number": "SS-76495",
+ "issue_date": "2025-03-08",
+ "due_date": "2025-04-07",
+ "currency": "JPY",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "98775",
+ "tax": "9878",
+ "total": "108653",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Filing cabinet",
+   "quantity": "3",
+   "unit_price": "21518",
+   "amount": "64554"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "2441",
+   "amount": "2441"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "1",
+   "unit_price": "31780",
+   "amount": "31780"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_108",
+  "file": "doc_108.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Sakura Stationery KK",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

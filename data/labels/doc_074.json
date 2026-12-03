@@ -1,0 +1,203 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Prairie Wind Energy",
+ "vendor_tax_id": "75-6565371",
+ "invoice_number": "PW-21128",
+ "issue_date": "2025-08-23",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "54992.78",
+ "tax": "3024.60",
+ "total": "58017.38",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Photography half-day",
+   "quantity": "3",
+   "unit_price": "319.23",
+   "amount": "957.69"
+  },
+  {
+   "description": "Design workshop - ref 336",
+   "quantity": "2",
+   "unit_price": "600.64",
+   "amount": "1201.28"
+  },
+  {
+   "description": "Consulting hours - ref 256",
+   "quantity": "3",
+   "unit_price": "196.18",
+   "amount": "588.54"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "4",
+   "unit_price": "191.57",
+   "amount": "766.28"
+  },
+  {
+   "description": "Consulting hours - ref 819",
+   "quantity": "0.5",
+   "unit_price": "186.60",
+   "amount": "93.30"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "584.43",
+   "amount": "584.43"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "10",
+   "unit_price": "753.26",
+   "amount": "7532.60"
+  },
+  {
+   "description": "Consulting hours - ref 568",
+   "quantity": "5",
+   "unit_price": "124.21",
+   "amount": "621.05"
+  },
+  {
+   "description": "Training session - ref 239",
+   "quantity": "5",
+   "unit_price": "553.18",
+   "amount": "2765.90"
+  },
+  {
+   "description": "Photography half-day - ref 716",
+   "quantity": "10",
+   "unit_price": "338.77",
+   "amount": "3387.70"
+  },
+  {
+   "description": "Design workshop - ref 892",
+   "quantity": "3",
+   "unit_price": "945.65",
+   "amount": "2836.95"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "4",
+   "unit_price": "95.59",
+   "amount": "382.36"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "3",
+   "unit_price": "362.35",
+   "amount": "1087.05"
+  },
+  {
+   "description": "Design workshop - ref 912",
+   "quantity": "3",
+   "unit_price": "1198.79",
+   "amount": "3596.37"
+  },
+  {
+   "description": "Consulting hours - ref 690",
+   "quantity": "0.5",
+   "unit_price": "178.58",
+   "amount": "89.29"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "2",
+   "unit_price": "109.25",
+   "amount": "218.50"
+  },
+  {
+   "description": "Translation per page - ref 701",
+   "quantity": "1",
+   "unit_price": "16.75",
+   "amount": "16.75"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "2",
+   "unit_price": "373.73",
+   "amount": "747.46"
+  },
+  {
+   "description": "Translation per page - ref 747",
+   "quantity": "10",
+   "unit_price": "39.32",
+   "amount": "393.20"
+  },
+  {
+   "description": "Training session - ref 923",
+   "quantity": "4",
+   "unit_price": "705.83",
+   "amount": "2823.32"
+  },
+  {
+   "description": "Market research report - ref 264",
+   "quantity": "5",
+   "unit_price": "1238.53",
+   "amount": "6192.65"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "2.5",
+   "unit_price": "289.65",
+   "amount": "724.13"
+  },
+  {
+   "description": "Design workshop - ref 336",
+   "quantity": "2",
+   "unit_price": "1099.21",
+   "amount": "2198.42"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "7.5",
+   "unit_price": "371.17",
+   "amount": "2783.78"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "4",
+   "unit_price": "36.22",
+   "amount": "144.88"
+  },
+  {
+   "description": "Consulting hours - ref 200",
+   "quantity": "1",
+   "unit_price": "154.41",
+   "amount": "154.41"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "1",
+   "unit_price": "179.93",
+   "amount": "179.93"
+  },
+  {
+   "description": "Design workshop - ref 604",
+   "quantity": "4",
+   "unit_price": "1166.54",
+   "amount": "4666.16"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "10",
+   "unit_price": "725.84",
+   "amount": "7258.40"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_074",
+  "file": "doc_074.pdf",
+  "split": "dev",
+  "template": "multipage",
+  "vendor": "Prairie Wind Energy",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Sakura Stationery KK",
+ "vendor_tax_id": null,
+ "invoice_number": "SS-66879",
+ "issue_date": "2025-05-14",
+ "due_date": null,
+ "currency": "JPY",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "63285",
+ "tax": "6329",
+ "total": "69614",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Whiteboard markers",
+   "quantity": "5",
+   "unit_price": "1397",
+   "amount": "6985"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "10",
+   "unit_price": "1405",
+   "amount": "14050"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "1",
+   "unit_price": "35610",
+   "amount": "35610"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "5",
+   "unit_price": "1328",
+   "amount": "6640"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_008",
+  "file": "doc_008.jpg",
+  "split": "test",
+  "template": "european",
+  "vendor": "Sakura Stationery KK",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

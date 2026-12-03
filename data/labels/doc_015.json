@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Pennine Hardware Ltd",
+ "vendor_tax_id": "GB750696266",
+ "invoice_number": "PH-4550",
+ "issue_date": "2026-02-04",
+ "due_date": "2026-03-06",
+ "currency": "GBP",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "888.79",
+ "tax": "177.76",
+ "total": "1066.55",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Printer toner black",
+   "quantity": "1",
+   "unit_price": "111.74",
+   "amount": "111.74"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "4",
+   "unit_price": "5.54",
+   "amount": "22.16"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "4",
+   "unit_price": "9.67",
+   "amount": "38.68"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "4",
+   "unit_price": "98.51",
+   "amount": "394.04"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "5",
+   "unit_price": "13.95",
+   "amount": "69.75"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "1",
+   "unit_price": "175.84",
+   "amount": "175.84"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "7.5",
+   "unit_price": "7.41",
+   "amount": "55.58"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "5",
+   "unit_price": "4.20",
+   "amount": "21.00"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_015",
+  "file": "doc_015.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Pennine Hardware Ltd",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

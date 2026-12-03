@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Nippon Design Works",
+ "vendor_tax_id": "T39170763171",
+ "invoice_number": "ND-96534",
+ "issue_date": "2025-12-28",
+ "due_date": "2026-02-11",
+ "currency": "JPY",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "2250725",
+ "tax": "202565",
+ "total": "2228217",
+ "shipping": null,
+ "discount": "225073",
+ "line_items": [
+  {
+   "description": "Training session",
+   "quantity": "1",
+   "unit_price": "64922",
+   "amount": "64922"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "101822",
+   "amount": "509110"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "3",
+   "unit_price": "69326",
+   "amount": "207978"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "74875",
+   "amount": "374375"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "5",
+   "unit_price": "128840",
+   "amount": "644200"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "10",
+   "unit_price": "2352",
+   "amount": "23520"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "5",
+   "unit_price": "85324",
+   "amount": "426620"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_170",
+  "file": "doc_170.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Nippon Design Works",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

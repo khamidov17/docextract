@@ -1,0 +1,41 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Kofi Corner Cafe",
+ "vendor_tax_id": null,
+ "invoice_number": "KC-77492",
+ "issue_date": "2026-06-08",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "120.52",
+ "tax": "10.55",
+ "total": "131.07",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "4",
+   "unit_price": "22.15",
+   "amount": "88.60"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "4",
+   "unit_price": "7.98",
+   "amount": "31.92"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_002",
+  "file": "doc_002.jpg",
+  "split": "dev",
+  "template": "receipt",
+  "vendor": "Kofi Corner Cafe",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

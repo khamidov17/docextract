@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Prairie Wind Energy",
+ "vendor_tax_id": "30-6683945",
+ "invoice_number": "PW-69684",
+ "issue_date": "2026-02-27",
+ "due_date": "2026-03-13",
+ "currency": "USD",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "4419.29",
+ "tax": "230.91",
+ "total": "4429.24",
+ "shipping": null,
+ "discount": "220.96",
+ "line_items": [
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "34.56",
+   "amount": "34.56"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "2",
+   "unit_price": "39.07",
+   "amount": "78.14"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "5",
+   "unit_price": "28.64",
+   "amount": "143.20"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "3",
+   "unit_price": "1045.38",
+   "amount": "3136.14"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "1027.25",
+   "amount": "1027.25"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_274",
+  "file": "doc_274.png",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Prairie Wind Energy",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

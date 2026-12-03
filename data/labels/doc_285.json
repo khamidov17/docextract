@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Lakeside Printing",
+ "vendor_tax_id": "45-1829324",
+ "invoice_number": "LP-80780",
+ "issue_date": "2026-03-11",
+ "due_date": "2026-04-10",
+ "currency": "USD",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "4490.71",
+ "tax": "460.30",
+ "total": "4987.50",
+ "shipping": "36.49",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Printer toner black",
+   "quantity": "3",
+   "unit_price": "48.88",
+   "amount": "146.64"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "10",
+   "unit_price": "17.39",
+   "amount": "173.90"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "5",
+   "unit_price": "14.28",
+   "amount": "71.40"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "10",
+   "unit_price": "274.81",
+   "amount": "2748.10"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "10",
+   "unit_price": "82.79",
+   "amount": "827.90"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "1",
+   "unit_price": "65.12",
+   "amount": "65.12"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "4",
+   "unit_price": "83.53",
+   "amount": "334.12"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "5",
+   "unit_price": "23.22",
+   "amount": "116.10"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "7.43",
+   "amount": "7.43"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_285",
+  "file": "doc_285.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Lakeside Printing",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

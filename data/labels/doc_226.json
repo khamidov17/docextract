@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Brightpath Office Supply",
+ "vendor_tax_id": null,
+ "invoice_number": "BP-98099",
+ "issue_date": "2025-01-02",
+ "due_date": "2025-02-16",
+ "currency": "USD",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "6145.47",
+ "tax": "430.18",
+ "total": "6590.09",
+ "shipping": "14.44",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Ergonomic chair",
+   "quantity": "5",
+   "unit_price": "249.80",
+   "amount": "1249.00"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "2",
+   "unit_price": "11.45",
+   "amount": "22.90"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "4",
+   "unit_price": "9.06",
+   "amount": "36.24"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1.5",
+   "unit_price": "12.35",
+   "amount": "18.53"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "1",
+   "unit_price": "315.74",
+   "amount": "315.74"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "5",
+   "unit_price": "49.81",
+   "amount": "249.05"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "3",
+   "unit_price": "204.31",
+   "amount": "612.93"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "2.5",
+   "unit_price": "5.43",
+   "amount": "13.58"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "10",
+   "unit_price": "362.75",
+   "amount": "3627.50"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_226",
+  "file": "doc_226.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Brightpath Office Supply",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

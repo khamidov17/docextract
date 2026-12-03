@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Pennine Hardware Ltd",
+ "vendor_tax_id": "GB353565137",
+ "invoice_number": "PH-47375",
+ "issue_date": "2025-01-26",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "298.19",
+ "tax": "59.64",
+ "total": "399.87",
+ "shipping": "42.04",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Desk lamp LED",
+   "quantity": "4",
+   "unit_price": "16.99",
+   "amount": "67.96"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "3",
+   "unit_price": "6.55",
+   "amount": "19.65"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "1",
+   "unit_price": "9.38",
+   "amount": "9.38"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "10",
+   "unit_price": "10.39",
+   "amount": "103.90"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "2",
+   "unit_price": "6.92",
+   "amount": "13.84"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "3",
+   "unit_price": "16.54",
+   "amount": "49.62"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "1",
+   "unit_price": "33.84",
+   "amount": "33.84"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_290",
+  "file": "doc_290.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Pennine Hardware Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

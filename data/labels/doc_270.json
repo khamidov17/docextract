@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Nippon Design Works",
+ "vendor_tax_id": null,
+ "invoice_number": "ND-7895",
+ "issue_date": "2026-05-08",
+ "due_date": "2026-05-22",
+ "currency": "JPY",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "1655783",
+ "tax": "157299",
+ "total": "1730293",
+ "shipping": null,
+ "discount": "82789",
+ "line_items": [
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "4732",
+   "amount": "4732"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "91330",
+   "amount": "91330"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "5145",
+   "amount": "5145"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "3",
+   "unit_price": "132146",
+   "amount": "396438"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "2",
+   "unit_price": "162246",
+   "amount": "324492"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "2",
+   "unit_price": "211212",
+   "amount": "422424"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "4",
+   "unit_price": "63784",
+   "amount": "255136"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "3",
+   "unit_price": "35142",
+   "amount": "105426"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "4",
+   "unit_price": "12665",
+   "amount": "50660"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_270",
+  "file": "doc_270.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Nippon Design Works",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Fergana Fruits LLC",
+ "vendor_tax_id": null,
+ "invoice_number": "FF-79082",
+ "issue_date": "2025-12-02",
+ "due_date": "2026-01-01",
+ "currency": "UZS",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "3824000",
+ "tax": "435936",
+ "total": "4068736",
+ "shipping": null,
+ "discount": "191200",
+ "line_items": [
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "4",
+   "unit_price": "254000",
+   "amount": "1016000"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "3",
+   "unit_price": "318000",
+   "amount": "954000"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "4",
+   "unit_price": "50000",
+   "amount": "200000"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "3",
+   "unit_price": "524000",
+   "amount": "1572000"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "1",
+   "unit_price": "82000",
+   "amount": "82000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_269",
+  "file": "doc_269.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Fergana Fruits LLC",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

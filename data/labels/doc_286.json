@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Granite Peak Consulting",
+ "vendor_tax_id": null,
+ "invoice_number": "GP-52908",
+ "issue_date": "2025-07-16",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "14301.63",
+ "tax": "0.00",
+ "total": "14301.63",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Design workshop",
+   "quantity": "4",
+   "unit_price": "576.30",
+   "amount": "2305.20"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "4",
+   "unit_price": "34.00",
+   "amount": "136.00"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "2",
+   "unit_price": "707.51",
+   "amount": "1415.02"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "2",
+   "unit_price": "427.24",
+   "amount": "854.48"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "1337.13",
+   "amount": "6685.65"
+  },
+  {
+   "description": "Training session",
+   "quantity": "4",
+   "unit_price": "726.32",
+   "amount": "2905.28"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_286",
+  "file": "doc_286.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Granite Peak Consulting",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

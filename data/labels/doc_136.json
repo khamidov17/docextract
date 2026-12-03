@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Granite Peak Consulting",
+ "vendor_tax_id": "76-8529227",
+ "invoice_number": "GP-14888",
+ "issue_date": "2025-05-19",
+ "due_date": "2025-07-03",
+ "currency": "USD",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "3174.45",
+ "tax": "0.00",
+ "total": "3189.18",
+ "shipping": "14.73",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Translation per page",
+   "quantity": "3",
+   "unit_price": "20.00",
+   "amount": "60.00"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "5",
+   "unit_price": "39.06",
+   "amount": "195.30"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "5",
+   "unit_price": "257.25",
+   "amount": "1286.25"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "474.92",
+   "amount": "474.92"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "436.92",
+   "amount": "436.92"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "26.74",
+   "amount": "26.74"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "2",
+   "unit_price": "347.16",
+   "amount": "694.32"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_136",
+  "file": "doc_136.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Granite Peak Consulting",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

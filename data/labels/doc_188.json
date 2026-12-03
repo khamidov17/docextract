@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Rhein Software AG",
+ "vendor_tax_id": "DE361972789",
+ "invoice_number": "RS-78206",
+ "issue_date": "2026-03-14",
+ "due_date": "2026-04-13",
+ "currency": "EUR",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "21150.32",
+ "tax": "4018.56",
+ "total": "25168.88",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "API usage tier B",
+   "quantity": "5",
+   "unit_price": "113.04",
+   "amount": "565.20"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "4",
+   "unit_price": "2864.40",
+   "amount": "11457.60"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "5",
+   "unit_price": "63.56",
+   "amount": "317.80"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "1",
+   "unit_price": "241.11",
+   "amount": "241.11"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "3",
+   "unit_price": "26.69",
+   "amount": "80.07"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "4",
+   "unit_price": "18.92",
+   "amount": "75.68"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "4",
+   "unit_price": "98.89",
+   "amount": "395.56"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "10",
+   "unit_price": "801.73",
+   "amount": "8017.30"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_188",
+  "file": "doc_188.jpg",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Rhein Software AG",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": true,
+  "european_numbers": true,
+  "date_format": "%Y-%m-%d"
+ }
+}

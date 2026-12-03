@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Lakeside Printing",
+ "vendor_tax_id": "18-1456716",
+ "invoice_number": "LP-43714",
+ "issue_date": "2025-09-25",
+ "due_date": "2025-11-09",
+ "currency": "USD",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "350.51",
+ "tax": "35.93",
+ "total": "386.44",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "4",
+   "unit_price": "13.91",
+   "amount": "55.64"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "3",
+   "unit_price": "98.29",
+   "amount": "294.87"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_260",
+  "file": "doc_260.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Lakeside Printing",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Alpenrose GmbH",
+ "vendor_tax_id": "DE871895273",
+ "invoice_number": "AR-12543",
+ "issue_date": "2026-07-02",
+ "due_date": "2026-08-01",
+ "currency": "EUR",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "1102.78",
+ "tax": "209.53",
+ "total": "1312.31",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Translation per page",
+   "quantity": "2",
+   "unit_price": "23.77",
+   "amount": "47.54"
+  },
+  {
+   "description": "Training session",
+   "quantity": "2",
+   "unit_price": "527.62",
+   "amount": "1055.24"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_103",
+  "file": "doc_103.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Alpenrose GmbH",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

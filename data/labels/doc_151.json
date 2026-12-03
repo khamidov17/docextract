@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Brightpath Office Supply",
+ "vendor_tax_id": "34-6579750",
+ "invoice_number": null,
+ "issue_date": "2026-02-20",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "787.76",
+ "tax": "55.14",
+ "total": "842.90",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Ergonomic chair",
+   "quantity": "2",
+   "unit_price": "268.90",
+   "amount": "537.80"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "2.5",
+   "unit_price": "12.62",
+   "amount": "31.55"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "1",
+   "unit_price": "218.41",
+   "amount": "218.41"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_151",
+  "file": "doc_151.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Brightpath Office Supply",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Cobalt Security Ltd",
+ "vendor_tax_id": null,
+ "invoice_number": "CS-15268",
+ "issue_date": "2025-02-05",
+ "due_date": "2025-03-22",
+ "currency": "GBP",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "1421.99",
+ "tax": "284.40",
+ "total": "1706.39",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "API usage tier B",
+   "quantity": "4",
+   "unit_price": "197.49",
+   "amount": "789.96"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "143.84",
+   "amount": "143.84"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "3",
+   "unit_price": "162.73",
+   "amount": "488.19"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_223",
+  "file": "doc_223.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Cobalt Security Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

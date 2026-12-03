@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Fergana Fruits LLC",
+ "vendor_tax_id": null,
+ "invoice_number": "FF-20182",
+ "issue_date": "2025-12-02",
+ "due_date": "2025-12-16",
+ "currency": "UZS",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "5400000",
+ "tax": "648000",
+ "total": "6048000",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Sandwich box",
+   "quantity": "5",
+   "unit_price": "96000",
+   "amount": "480000"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "10",
+   "unit_price": "424000",
+   "amount": "4240000"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "2",
+   "unit_price": "275000",
+   "amount": "550000"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "2",
+   "unit_price": "65000",
+   "amount": "130000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_044",
+  "file": "doc_044.jpg",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Fergana Fruits LLC",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

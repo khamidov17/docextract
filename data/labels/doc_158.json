@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Sakura Stationery KK",
+ "vendor_tax_id": null,
+ "invoice_number": "SS-61916",
+ "issue_date": "2025-11-21",
+ "due_date": "2025-12-21",
+ "currency": "JPY",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "120429",
+ "tax": "12043",
+ "total": "132472",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "10",
+   "unit_price": "3302",
+   "amount": "33020"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "1",
+   "unit_price": "7427",
+   "amount": "7427"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "2",
+   "unit_price": "676",
+   "amount": "1352"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "2",
+   "unit_price": "39315",
+   "amount": "78630"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_158",
+  "file": "doc_158.jpg",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Sakura Stationery KK",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

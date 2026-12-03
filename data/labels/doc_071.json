@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Maple Leaf Packaging",
+ "vendor_tax_id": "478110499RT0001",
+ "invoice_number": "ML-9426",
+ "issue_date": "2025-07-31",
+ "due_date": "2025-08-30",
+ "currency": "USD",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "3099.01",
+ "tax": "154.95",
+ "total": "3253.96",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "0.5",
+   "unit_price": "62.86",
+   "amount": "31.43"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "5",
+   "unit_price": "387.07",
+   "amount": "1935.35"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "3",
+   "unit_price": "18.09",
+   "amount": "54.27"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "1",
+   "unit_price": "18.91",
+   "amount": "18.91"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "0.5",
+   "unit_price": "403.45",
+   "amount": "201.73"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "3",
+   "unit_price": "24.24",
+   "amount": "72.72"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "10",
+   "unit_price": "54.17",
+   "amount": "541.70"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "10",
+   "unit_price": "19.79",
+   "amount": "197.90"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "2",
+   "unit_price": "22.50",
+   "amount": "45.00"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_071",
+  "file": "doc_071.jpg",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Maple Leaf Packaging",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

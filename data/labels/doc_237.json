@@ -1,0 +1,71 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Bluebird Bakery",
+ "vendor_tax_id": "70-1636942",
+ "invoice_number": "BB-55221",
+ "issue_date": "2026-06-13",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "435.35",
+ "tax": "37.38",
+ "total": "407.43",
+ "shipping": null,
+ "discount": "65.30",
+ "line_items": [
+  {
+   "description": "Oat milk 1L",
+   "quantity": "1",
+   "unit_price": "3.09",
+   "amount": "3.09"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "2",
+   "unit_price": "7.87",
+   "amount": "15.74"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "1",
+   "unit_price": "26.00",
+   "amount": "26.00"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "5",
+   "unit_price": "55.27",
+   "amount": "276.35"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "3",
+   "unit_price": "20.63",
+   "amount": "61.89"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "4",
+   "unit_price": "6.17",
+   "amount": "24.68"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "10",
+   "unit_price": "2.76",
+   "amount": "27.60"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_237",
+  "file": "doc_237.jpg",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Bluebird Bakery",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Maple Leaf Packaging",
+ "vendor_tax_id": "251722449RT0001",
+ "invoice_number": "ML-93188",
+ "issue_date": "2025-06-10",
+ "due_date": "2025-07-10",
+ "currency": "USD",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "598.88",
+ "tax": "29.94",
+ "total": "659.20",
+ "shipping": "30.38",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Pallet transport",
+   "quantity": "5",
+   "unit_price": "97.24",
+   "amount": "486.20"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "3",
+   "unit_price": "12.24",
+   "amount": "36.72"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "3",
+   "unit_price": "25.32",
+   "amount": "75.96"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_271",
+  "file": "doc_271.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Maple Leaf Packaging",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

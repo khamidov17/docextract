@@ -1,0 +1,41 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Highland Roasters",
+ "vendor_tax_id": "GB872812842",
+ "invoice_number": "HR-13466",
+ "issue_date": "2025-08-02",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "477.70",
+ "tax": "95.54",
+ "total": "573.24",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fruit basket",
+   "quantity": "10",
+   "unit_price": "18.73",
+   "amount": "187.30"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "10",
+   "unit_price": "29.04",
+   "amount": "290.40"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_266",
+  "file": "doc_266.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Highland Roasters",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

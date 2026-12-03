@@ -1,0 +1,173 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Orient Express Cargo",
+ "vendor_tax_id": null,
+ "invoice_number": "OE-4897",
+ "issue_date": "2025-04-25",
+ "due_date": "2025-05-25",
+ "currency": "EUR",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "11233.89",
+ "tax": "2022.10",
+ "total": "13255.99",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Container handling",
+   "quantity": "2.5",
+   "unit_price": "591.23",
+   "amount": "1478.08"
+  },
+  {
+   "description": "Container handling - ref 452",
+   "quantity": "1",
+   "unit_price": "346.94",
+   "amount": "346.94"
+  },
+  {
+   "description": "Packaging materials - ref 940",
+   "quantity": "10",
+   "unit_price": "24.45",
+   "amount": "244.50"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "10",
+   "unit_price": "161.23",
+   "amount": "1612.30"
+  },
+  {
+   "description": "Insurance surcharge - ref 225",
+   "quantity": "1",
+   "unit_price": "38.12",
+   "amount": "38.12"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "4",
+   "unit_price": "16.78",
+   "amount": "67.12"
+  },
+  {
+   "description": "Last-mile delivery - ref 350",
+   "quantity": "1",
+   "unit_price": "5.98",
+   "amount": "5.98"
+  },
+  {
+   "description": "Customs clearance - ref 554",
+   "quantity": "3",
+   "unit_price": "116.32",
+   "amount": "348.96"
+  },
+  {
+   "description": "Warehouse storage / week - ref 605",
+   "quantity": "1",
+   "unit_price": "119.13",
+   "amount": "119.13"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "24.38",
+   "amount": "243.80"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1",
+   "unit_price": "8.70",
+   "amount": "8.70"
+  },
+  {
+   "description": "Warehouse storage / week - ref 404",
+   "quantity": "2",
+   "unit_price": "53.76",
+   "amount": "107.52"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "4",
+   "unit_price": "29.81",
+   "amount": "119.24"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "0.5",
+   "unit_price": "321.20",
+   "amount": "160.60"
+  },
+  {
+   "description": "Pallet transport - ref 177",
+   "quantity": "4",
+   "unit_price": "136.65",
+   "amount": "546.60"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "1",
+   "unit_price": "27.51",
+   "amount": "27.51"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1",
+   "unit_price": "9.72",
+   "amount": "9.72"
+  },
+  {
+   "description": "Container handling - ref 463",
+   "quantity": "5",
+   "unit_price": "392.48",
+   "amount": "1962.40"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "10",
+   "unit_price": "138.47",
+   "amount": "1384.70"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "5",
+   "unit_price": "35.53",
+   "amount": "177.65"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "2",
+   "unit_price": "38.84",
+   "amount": "77.68"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "2.5",
+   "unit_price": "256.68",
+   "amount": "641.70"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "0.5",
+   "unit_price": "59.78",
+   "amount": "29.89"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "5",
+   "unit_price": "295.01",
+   "amount": "1475.05"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_093",
+  "file": "doc_093.pdf",
+  "split": "dev",
+  "template": "multipage",
+  "vendor": "Orient Express Cargo",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Granite Peak Consulting",
+ "vendor_tax_id": "50-1158937",
+ "invoice_number": "GP-76489",
+ "issue_date": "2025-12-12",
+ "due_date": "2026-01-11",
+ "currency": "USD",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "3163.25",
+ "tax": "0.00",
+ "total": "3163.25",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Legal review",
+   "quantity": "1.5",
+   "unit_price": "391.23",
+   "amount": "586.85"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "1",
+   "unit_price": "370.57",
+   "amount": "370.57"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "3",
+   "unit_price": "79.56",
+   "amount": "238.68"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "4",
+   "unit_price": "246.99",
+   "amount": "987.96"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "2.5",
+   "unit_price": "247.05",
+   "amount": "617.63"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "3",
+   "unit_price": "120.52",
+   "amount": "361.56"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_011",
+  "file": "doc_011.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Granite Peak Consulting",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

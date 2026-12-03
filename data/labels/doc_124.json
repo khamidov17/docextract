@@ -1,0 +1,191 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Prairie Wind Energy",
+ "vendor_tax_id": "39-8374042",
+ "invoice_number": "PW-88863",
+ "issue_date": "2026-03-19",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "52585.93",
+ "tax": "2892.23",
+ "total": "55478.16",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Translation per page - ref 659",
+   "quantity": "10",
+   "unit_price": "16.45",
+   "amount": "164.50"
+  },
+  {
+   "description": "Translation per page - ref 743",
+   "quantity": "1",
+   "unit_price": "38.20",
+   "amount": "38.20"
+  },
+  {
+   "description": "Design workshop - ref 154",
+   "quantity": "10",
+   "unit_price": "932.96",
+   "amount": "9329.60"
+  },
+  {
+   "description": "Legal review - ref 377",
+   "quantity": "1",
+   "unit_price": "491.17",
+   "amount": "491.17"
+  },
+  {
+   "description": "Legal review - ref 180",
+   "quantity": "1",
+   "unit_price": "174.92",
+   "amount": "174.92"
+  },
+  {
+   "description": "Training session",
+   "quantity": "2",
+   "unit_price": "858.29",
+   "amount": "1716.58"
+  },
+  {
+   "description": "Training session - ref 782",
+   "quantity": "0.5",
+   "unit_price": "812.46",
+   "amount": "406.23"
+  },
+  {
+   "description": "Consulting hours - ref 652",
+   "quantity": "1.5",
+   "unit_price": "182.51",
+   "amount": "273.77"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "2",
+   "unit_price": "217.01",
+   "amount": "434.02"
+  },
+  {
+   "description": "Translation per page - ref 831",
+   "quantity": "1",
+   "unit_price": "35.03",
+   "amount": "35.03"
+  },
+  {
+   "description": "Training session - ref 294",
+   "quantity": "10",
+   "unit_price": "270.15",
+   "amount": "2701.50"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "0.5",
+   "unit_price": "549.02",
+   "amount": "274.51"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "2",
+   "unit_price": "209.96",
+   "amount": "419.92"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "3",
+   "unit_price": "305.38",
+   "amount": "916.14"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "10",
+   "unit_price": "1187.97",
+   "amount": "11879.70"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "0.5",
+   "unit_price": "607.79",
+   "amount": "303.90"
+  },
+  {
+   "description": "Market research report - ref 172",
+   "quantity": "5",
+   "unit_price": "1436.20",
+   "amount": "7181.00"
+  },
+  {
+   "description": "Legal review - ref 298",
+   "quantity": "0.5",
+   "unit_price": "245.29",
+   "amount": "122.65"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "1033.02",
+   "amount": "1033.02"
+  },
+  {
+   "description": "Design workshop - ref 572",
+   "quantity": "5",
+   "unit_price": "983.17",
+   "amount": "4915.85"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "5",
+   "unit_price": "331.19",
+   "amount": "1655.95"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "307.24",
+   "amount": "307.24"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "3",
+   "unit_price": "852.56",
+   "amount": "2557.68"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "4",
+   "unit_price": "151.12",
+   "amount": "604.48"
+  },
+  {
+   "description": "Translation per page - ref 568",
+   "quantity": "4",
+   "unit_price": "22.93",
+   "amount": "91.72"
+  },
+  {
+   "description": "Accounting monthly - ref 919",
+   "quantity": "5",
+   "unit_price": "415.17",
+   "amount": "2075.85"
+  },
+  {
+   "description": "Market research report - ref 744",
+   "quantity": "5",
+   "unit_price": "496.16",
+   "amount": "2480.80"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_124",
+  "file": "doc_124.pdf",
+  "split": "test",
+  "template": "multipage",
+  "vendor": "Prairie Wind Energy",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

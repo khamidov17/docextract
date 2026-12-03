@@ -1,0 +1,41 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Vienna Coffee House",
+ "vendor_tax_id": "ATU251993237",
+ "invoice_number": null,
+ "issue_date": "2026-02-16",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "233.56",
+ "tax": "23.36",
+ "total": "256.92",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fruit basket",
+   "quantity": "1",
+   "unit_price": "20.96",
+   "amount": "20.96"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "10",
+   "unit_price": "21.26",
+   "amount": "212.60"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_297",
+  "file": "doc_297.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Vienna Coffee House",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

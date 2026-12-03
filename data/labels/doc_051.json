@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Brightpath Office Supply",
+ "vendor_tax_id": null,
+ "invoice_number": "BP-95830",
+ "issue_date": "2025-10-18",
+ "due_date": "2025-12-02",
+ "currency": "USD",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "2544.87",
+ "tax": "178.14",
+ "total": "2723.01",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "3",
+   "unit_price": "24.96",
+   "amount": "74.88"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "2",
+   "unit_price": "368.17",
+   "amount": "736.34"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "0.5",
+   "unit_price": "14.18",
+   "amount": "7.09"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "10",
+   "unit_price": "124.64",
+   "amount": "1246.40"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "5",
+   "unit_price": "59.50",
+   "amount": "297.50"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "3",
+   "unit_price": "13.12",
+   "amount": "39.36"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "10",
+   "unit_price": "14.33",
+   "amount": "143.30"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_051",
+  "file": "doc_051.png",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Brightpath Office Supply",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

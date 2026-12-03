@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Evergreen Analytics Inc",
+ "vendor_tax_id": "88-4476603",
+ "invoice_number": "EA-75689",
+ "issue_date": "2025-01-24",
+ "due_date": "2025-02-23",
+ "currency": "USD",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "12635.62",
+ "tax": "1089.82",
+ "total": "13725.44",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "API usage tier B",
+   "quantity": "10",
+   "unit_price": "83.28",
+   "amount": "832.80"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "7.5",
+   "unit_price": "1356.46",
+   "amount": "10173.45"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "10",
+   "unit_price": "104.19",
+   "amount": "1041.90"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "1",
+   "unit_price": "103.34",
+   "amount": "103.34"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "1.5",
+   "unit_price": "215.35",
+   "amount": "323.03"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "2",
+   "unit_price": "80.55",
+   "amount": "161.10"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_017",
+  "file": "doc_017.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Evergreen Analytics Inc",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

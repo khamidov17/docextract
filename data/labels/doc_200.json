@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Northwind Cloud Ltd",
+ "vendor_tax_id": "26-3406145",
+ "invoice_number": "NW-43159",
+ "issue_date": "2025-06-22",
+ "due_date": "2025-08-06",
+ "currency": "USD",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "8843.02",
+ "tax": "729.55",
+ "total": "9572.57",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Managed database",
+   "quantity": "1.5",
+   "unit_price": "943.38",
+   "amount": "1415.07"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "1890.24",
+   "amount": "1890.24"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "2",
+   "unit_price": "158.84",
+   "amount": "317.68"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "3",
+   "unit_price": "72.41",
+   "amount": "217.23"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "10",
+   "unit_price": "500.28",
+   "amount": "5002.80"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_200",
+  "file": "doc_200.png",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Northwind Cloud Ltd",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Sakura Stationery KK",
+ "vendor_tax_id": "T74583148286",
+ "invoice_number": "SS-63710",
+ "issue_date": "2025-12-18",
+ "due_date": "2026-01-01",
+ "currency": "JPY",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "477778",
+ "tax": "47778",
+ "total": "525556",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Printer toner black",
+   "quantity": "2",
+   "unit_price": "7033",
+   "amount": "14066"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "10",
+   "unit_price": "19689",
+   "amount": "196890"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "1",
+   "unit_price": "25268",
+   "amount": "25268"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "1",
+   "unit_price": "673",
+   "amount": "673"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "5",
+   "unit_price": "20608",
+   "amount": "103040"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "2017",
+   "amount": "2017"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "10",
+   "unit_price": "9426",
+   "amount": "94260"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "4",
+   "unit_price": "10391",
+   "amount": "41564"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_058",
+  "file": "doc_058.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Sakura Stationery KK",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

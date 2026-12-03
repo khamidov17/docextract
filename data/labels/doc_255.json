@@ -1,0 +1,203 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Thames Logistics plc",
+ "vendor_tax_id": null,
+ "invoice_number": "TL-28919",
+ "issue_date": "2025-08-06",
+ "due_date": "2025-09-05",
+ "currency": "GBP",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "11044.88",
+ "tax": "2208.98",
+ "total": "13253.86",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "25.10",
+   "amount": "25.10"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1",
+   "unit_price": "28.67",
+   "amount": "28.67"
+  },
+  {
+   "description": "Packaging materials - ref 431",
+   "quantity": "3",
+   "unit_price": "38.22",
+   "amount": "114.66"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "2.5",
+   "unit_price": "256.88",
+   "amount": "642.20"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1",
+   "unit_price": "28.44",
+   "amount": "28.44"
+  },
+  {
+   "description": "Express parcel - ref 767",
+   "quantity": "10",
+   "unit_price": "28.14",
+   "amount": "281.40"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "1",
+   "unit_price": "317.99",
+   "amount": "317.99"
+  },
+  {
+   "description": "Customs clearance - ref 456",
+   "quantity": "3",
+   "unit_price": "89.97",
+   "amount": "269.91"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "42.48",
+   "amount": "424.80"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "29.79",
+   "amount": "297.90"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "7.5",
+   "unit_price": "39.71",
+   "amount": "297.83"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "4",
+   "unit_price": "146.84",
+   "amount": "587.36"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "10",
+   "unit_price": "523.98",
+   "amount": "5239.80"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1",
+   "unit_price": "32.63",
+   "amount": "32.63"
+  },
+  {
+   "description": "Insurance surcharge - ref 884",
+   "quantity": "1.5",
+   "unit_price": "57.72",
+   "amount": "86.58"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "0.5",
+   "unit_price": "39.74",
+   "amount": "19.87"
+  },
+  {
+   "description": "Insurance surcharge - ref 463",
+   "quantity": "3",
+   "unit_price": "46.75",
+   "amount": "140.25"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "4",
+   "unit_price": "28.35",
+   "amount": "113.40"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "4",
+   "unit_price": "52.27",
+   "amount": "209.08"
+  },
+  {
+   "description": "Last-mile delivery - ref 898",
+   "quantity": "5",
+   "unit_price": "22.41",
+   "amount": "112.05"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "0.5",
+   "unit_price": "58.20",
+   "amount": "29.10"
+  },
+  {
+   "description": "Packaging materials - ref 154",
+   "quantity": "7.5",
+   "unit_price": "25.98",
+   "amount": "194.85"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "7.5",
+   "unit_price": "57.70",
+   "amount": "432.75"
+  },
+  {
+   "description": "Pallet transport - ref 577",
+   "quantity": "3",
+   "unit_price": "119.26",
+   "amount": "357.78"
+  },
+  {
+   "description": "Insurance surcharge - ref 245",
+   "quantity": "4",
+   "unit_price": "53.48",
+   "amount": "213.92"
+  },
+  {
+   "description": "Express parcel - ref 459",
+   "quantity": "5",
+   "unit_price": "37.30",
+   "amount": "186.50"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1",
+   "unit_price": "28.12",
+   "amount": "28.12"
+  },
+  {
+   "description": "Warehouse storage / week - ref 280",
+   "quantity": "3",
+   "unit_price": "101.64",
+   "amount": "304.92"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1",
+   "unit_price": "27.02",
+   "amount": "27.02"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_255",
+  "file": "doc_255.pdf",
+  "split": "test",
+  "template": "multipage",
+  "vendor": "Thames Logistics plc",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Orient Express Cargo",
+ "vendor_tax_id": "104840876",
+ "invoice_number": "OE-80565",
+ "issue_date": "2026-01-04",
+ "due_date": "2026-01-18",
+ "currency": "EUR",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "5801.41",
+ "tax": "1044.25",
+ "total": "6845.66",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Last-mile delivery - ref 409",
+   "quantity": "4",
+   "unit_price": "8.12",
+   "amount": "32.48"
+  },
+  {
+   "description": "Insurance surcharge - ref 487",
+   "quantity": "5",
+   "unit_price": "62.19",
+   "amount": "310.95"
+  },
+  {
+   "description": "Express parcel - ref 558",
+   "quantity": "4",
+   "unit_price": "39.82",
+   "amount": "159.28"
+  },
+  {
+   "description": "Insurance surcharge - ref 677",
+   "quantity": "10",
+   "unit_price": "54.36",
+   "amount": "543.60"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "1",
+   "unit_price": "100.44",
+   "amount": "100.44"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "0.5",
+   "unit_price": "16.57",
+   "amount": "8.29"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "0.5",
+   "unit_price": "219.21",
+   "amount": "109.61"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1",
+   "unit_price": "19.21",
+   "amount": "19.21"
+  },
+  {
+   "description": "Pallet transport - ref 718",
+   "quantity": "1",
+   "unit_price": "117.31",
+   "amount": "117.31"
+  },
+  {
+   "description": "Packaging materials - ref 857",
+   "quantity": "2.5",
+   "unit_price": "29.78",
+   "amount": "74.45"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "1",
+   "unit_price": "126.14",
+   "amount": "126.14"
+  },
+  {
+   "description": "Customs clearance - ref 389",
+   "quantity": "3",
+   "unit_price": "123.74",
+   "amount": "371.22"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "3",
+   "unit_price": "15.77",
+   "amount": "47.31"
+  },
+  {
+   "description": "Pallet transport - ref 327",
+   "quantity": "3",
+   "unit_price": "307.31",
+   "amount": "921.93"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "2",
+   "unit_price": "24.66",
+   "amount": "49.32"
+  },
+  {
+   "description": "Pallet transport - ref 456",
+   "quantity": "1.5",
+   "unit_price": "191.00",
+   "amount": "286.50"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "5",
+   "unit_price": "60.24",
+   "amount": "301.20"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "0.5",
+   "unit_price": "31.54",
+   "amount": "15.77"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "68.25",
+   "amount": "68.25"
+  },
+  {
+   "description": "Container handling - ref 464",
+   "quantity": "3",
+   "unit_price": "414.28",
+   "amount": "1242.84"
+  },
+  {
+   "description": "Container handling - ref 287",
+   "quantity": "1",
+   "unit_price": "457.33",
+   "amount": "457.33"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "10",
+   "unit_price": "6.33",
+   "amount": "63.30"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "4",
+   "unit_price": "52.57",
+   "amount": "210.28"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1",
+   "unit_price": "11.77",
+   "amount": "11.77"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "2.5",
+   "unit_price": "24.93",
+   "amount": "62.33"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "2",
+   "unit_price": "31.82",
+   "amount": "63.64"
+  },
+  {
+   "description": "Last-mile delivery - ref 893",
+   "quantity": "1",
+   "unit_price": "26.66",
+   "amount": "26.66"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_143",
+  "file": "doc_143.png",
+  "split": "dev",
+  "template": "multipage",
+  "vendor": "Orient Express Cargo",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

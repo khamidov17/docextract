@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Rhein Software AG",
+ "vendor_tax_id": "DE964908158",
+ "invoice_number": "RS-26269",
+ "issue_date": "2025-04-26",
+ "due_date": "2025-05-26",
+ "currency": "EUR",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "2068.79",
+ "tax": "393.07",
+ "total": "2482.41",
+ "shipping": "20.55",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1",
+   "unit_price": "39.57",
+   "amount": "39.57"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "1.5",
+   "unit_price": "496.87",
+   "amount": "745.31"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "2",
+   "unit_price": "612.86",
+   "amount": "1225.72"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1",
+   "unit_price": "58.19",
+   "amount": "58.19"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_138",
+  "file": "doc_138.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Rhein Software AG",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%Y-%m-%d"
+ }
+}

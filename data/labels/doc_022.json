@@ -1,0 +1,41 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Vienna Coffee House",
+ "vendor_tax_id": null,
+ "invoice_number": "VC-3886",
+ "issue_date": "2025-09-10",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "125.96",
+ "tax": "12.60",
+ "total": "138.56",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fruit basket",
+   "quantity": "4",
+   "unit_price": "23.32",
+   "amount": "93.28"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "4",
+   "unit_price": "8.17",
+   "amount": "32.68"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_022",
+  "file": "doc_022.pdf",
+  "split": "dev",
+  "template": "receipt",
+  "vendor": "Vienna Coffee House",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

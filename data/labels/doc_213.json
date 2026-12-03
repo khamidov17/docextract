@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Rhein Software AG",
+ "vendor_tax_id": null,
+ "invoice_number": "RS-6870",
+ "issue_date": "2026-05-22",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "10863.85",
+ "tax": "2064.13",
+ "total": "12969.71",
+ "shipping": "41.73",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "SSL certificate",
+   "quantity": "5",
+   "unit_price": "25.00",
+   "amount": "125.00"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "4",
+   "unit_price": "601.69",
+   "amount": "2406.76"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "1",
+   "unit_price": "412.50",
+   "amount": "412.50"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "10",
+   "unit_price": "441.36",
+   "amount": "4413.60"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "1",
+   "unit_price": "988.28",
+   "amount": "988.28"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "1",
+   "unit_price": "242.26",
+   "amount": "242.26"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "10",
+   "unit_price": "77.26",
+   "amount": "772.60"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "2.5",
+   "unit_price": "601.14",
+   "amount": "1502.85"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_213",
+  "file": "doc_213.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Rhein Software AG",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%Y-%m-%d"
+ }
+}

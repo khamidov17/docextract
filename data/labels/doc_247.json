@@ -1,0 +1,53 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Vienna Coffee House",
+ "vendor_tax_id": "ATU397230486",
+ "invoice_number": "VC-10057",
+ "issue_date": "2026-05-13",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": null,
+ "subtotal": "372.32",
+ "tax": "37.23",
+ "total": "409.55",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Sandwich box",
+   "quantity": "10",
+   "unit_price": "8.34",
+   "amount": "83.40"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "10",
+   "unit_price": "17.50",
+   "amount": "175.00"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "2",
+   "unit_price": "27.63",
+   "amount": "55.26"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "58.66",
+   "amount": "58.66"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_247",
+  "file": "doc_247.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Vienna Coffee House",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

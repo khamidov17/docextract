@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Cobalt Security Ltd",
+ "vendor_tax_id": "GB227254669",
+ "invoice_number": "CS-69445",
+ "issue_date": "2025-09-13",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "7475.34",
+ "tax": "1495.07",
+ "total": "8970.41",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "10",
+   "unit_price": "296.11",
+   "amount": "2961.10"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "2",
+   "unit_price": "592.99",
+   "amount": "1185.98"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "0.5",
+   "unit_price": "128.34",
+   "amount": "64.17"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "3",
+   "unit_price": "87.39",
+   "amount": "262.17"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "4",
+   "unit_price": "99.80",
+   "amount": "399.20"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "5",
+   "unit_price": "101.06",
+   "amount": "505.30"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "5",
+   "unit_price": "205.06",
+   "amount": "1025.30"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "813.84",
+   "amount": "813.84"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "2",
+   "unit_price": "129.14",
+   "amount": "258.28"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_023",
+  "file": "doc_023.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Cobalt Security Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

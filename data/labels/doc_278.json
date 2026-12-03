@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Alpenrose GmbH",
+ "vendor_tax_id": "DE178745817",
+ "invoice_number": "AR-1578",
+ "issue_date": "2026-02-28",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "2392.20",
+ "tax": "454.52",
+ "total": "2886.55",
+ "shipping": "39.83",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "894.71",
+   "amount": "894.71"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "2",
+   "unit_price": "17.51",
+   "amount": "35.02"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "326.85",
+   "amount": "326.85"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "4",
+   "unit_price": "145.11",
+   "amount": "580.44"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "555.18",
+   "amount": "555.18"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_278",
+  "file": "doc_278.jpg",
+  "split": "test",
+  "template": "european",
+  "vendor": "Alpenrose GmbH",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

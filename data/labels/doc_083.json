@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Sakura Stationery KK",
+ "vendor_tax_id": "T13134742153",
+ "invoice_number": "SS-80146",
+ "issue_date": "2026-05-24",
+ "due_date": null,
+ "currency": "JPY",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "231952",
+ "tax": "23195",
+ "total": "262888",
+ "shipping": "7741",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "2",
+   "unit_price": "2353",
+   "amount": "4706"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "10",
+   "unit_price": "824",
+   "amount": "8240"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "5",
+   "unit_price": "36208",
+   "amount": "181040"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "1",
+   "unit_price": "856",
+   "amount": "856"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "1",
+   "unit_price": "3324",
+   "amount": "3324"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "2",
+   "unit_price": "1128",
+   "amount": "2256"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "10",
+   "unit_price": "2311",
+   "amount": "23110"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "10",
+   "unit_price": "842",
+   "amount": "8420"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_083",
+  "file": "doc_083.png",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Sakura Stationery KK",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

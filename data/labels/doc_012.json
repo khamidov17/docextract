@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Bluebird Bakery",
+ "vendor_tax_id": "30-9229651",
+ "invoice_number": "BB-38139",
+ "issue_date": "2026-05-21",
+ "due_date": "2026-06-04",
+ "currency": "USD",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "722.00",
+ "tax": "72.92",
+ "total": "794.92",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Green tea 250g",
+   "quantity": "7.5",
+   "unit_price": "13.99",
+   "amount": "104.93"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "3",
+   "unit_price": "12.23",
+   "amount": "36.69"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "3",
+   "unit_price": "7.86",
+   "amount": "23.58"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "7.5",
+   "unit_price": "57.88",
+   "amount": "434.10"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "2",
+   "unit_price": "8.78",
+   "amount": "17.56"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "1",
+   "unit_price": "21.63",
+   "amount": "21.63"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "5",
+   "unit_price": "3.43",
+   "amount": "17.15"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "66.36",
+   "amount": "66.36"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_012",
+  "file": "doc_012.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Bluebird Bakery",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

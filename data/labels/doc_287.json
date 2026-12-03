@@ -1,0 +1,47 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Bluebird Bakery",
+ "vendor_tax_id": "44-5380844",
+ "invoice_number": null,
+ "issue_date": "2025-12-18",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "144.96",
+ "tax": "14.64",
+ "total": "159.60",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Green tea 250g",
+   "quantity": "4",
+   "unit_price": "9.72",
+   "amount": "38.88"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "46.02",
+   "amount": "46.02"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "3",
+   "unit_price": "20.02",
+   "amount": "60.06"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_287",
+  "file": "doc_287.png",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Bluebird Bakery",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

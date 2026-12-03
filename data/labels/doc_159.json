@@ -1,0 +1,299 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Osaka Freight Co",
+ "vendor_tax_id": "T23187259851",
+ "invoice_number": "OF-90694",
+ "issue_date": "2025-05-07",
+ "due_date": "2025-06-06",
+ "currency": "JPY",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "3488275",
+ "tax": "348828",
+ "total": "3837103",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Container handling - ref 374",
+   "quantity": "1",
+   "unit_price": "44674",
+   "amount": "44674"
+  },
+  {
+   "description": "Warehouse storage / week - ref 139",
+   "quantity": "3",
+   "unit_price": "13249",
+   "amount": "39747"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "10",
+   "unit_price": "73386",
+   "amount": "733860"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "10",
+   "unit_price": "5549",
+   "amount": "55490"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "2",
+   "unit_price": "27180",
+   "amount": "54360"
+  },
+  {
+   "description": "Pallet transport - ref 758",
+   "quantity": "1",
+   "unit_price": "52704",
+   "amount": "52704"
+  },
+  {
+   "description": "Express parcel - ref 215",
+   "quantity": "1",
+   "unit_price": "1712",
+   "amount": "1712"
+  },
+  {
+   "description": "Pallet transport - ref 617",
+   "quantity": "5",
+   "unit_price": "51650",
+   "amount": "258250"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "6085",
+   "amount": "60850"
+  },
+  {
+   "description": "Warehouse storage / week - ref 577",
+   "quantity": "2",
+   "unit_price": "6319",
+   "amount": "12638"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1",
+   "unit_price": "3006",
+   "amount": "3006"
+  },
+  {
+   "description": "Packaging materials - ref 241",
+   "quantity": "5",
+   "unit_price": "4495",
+   "amount": "22475"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "10",
+   "unit_price": "851",
+   "amount": "8510"
+  },
+  {
+   "description": "Warehouse storage / week - ref 510",
+   "quantity": "5",
+   "unit_price": "8340",
+   "amount": "41700"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "1",
+   "unit_price": "49314",
+   "amount": "49314"
+  },
+  {
+   "description": "Packaging materials - ref 520",
+   "quantity": "10",
+   "unit_price": "3739",
+   "amount": "37390"
+  },
+  {
+   "description": "Warehouse storage / week - ref 409",
+   "quantity": "10",
+   "unit_price": "12385",
+   "amount": "123850"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "3",
+   "unit_price": "3345",
+   "amount": "10035"
+  },
+  {
+   "description": "Express parcel - ref 169",
+   "quantity": "2",
+   "unit_price": "2482",
+   "amount": "4964"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "4",
+   "unit_price": "54039",
+   "amount": "216156"
+  },
+  {
+   "description": "Container handling - ref 818",
+   "quantity": "2",
+   "unit_price": "48541",
+   "amount": "97082"
+  },
+  {
+   "description": "Warehouse storage / week - ref 292",
+   "quantity": "1",
+   "unit_price": "13709",
+   "amount": "13709"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "3",
+   "unit_price": "54428",
+   "amount": "163284"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "1414",
+   "amount": "1414"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "10",
+   "unit_price": "26362",
+   "amount": "263620"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "3",
+   "unit_price": "1831",
+   "amount": "5493"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "3",
+   "unit_price": "54511",
+   "amount": "163533"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "1",
+   "unit_price": "3237",
+   "amount": "3237"
+  },
+  {
+   "description": "Container handling - ref 409",
+   "quantity": "1",
+   "unit_price": "55092",
+   "amount": "55092"
+  },
+  {
+   "description": "Container handling - ref 848",
+   "quantity": "5",
+   "unit_price": "32500",
+   "amount": "162500"
+  },
+  {
+   "description": "Customs clearance - ref 338",
+   "quantity": "3",
+   "unit_price": "7832",
+   "amount": "23496"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "5117",
+   "amount": "51170"
+  },
+  {
+   "description": "Warehouse storage / week - ref 544",
+   "quantity": "2",
+   "unit_price": "8441",
+   "amount": "16882"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "10",
+   "unit_price": "14463",
+   "amount": "144630"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "3",
+   "unit_price": "6500",
+   "amount": "19500"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "3",
+   "unit_price": "10072",
+   "amount": "30216"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "5",
+   "unit_price": "43009",
+   "amount": "215045"
+  },
+  {
+   "description": "Express parcel - ref 417",
+   "quantity": "1",
+   "unit_price": "4753",
+   "amount": "4753"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "2",
+   "unit_price": "3663",
+   "amount": "7326"
+  },
+  {
+   "description": "Warehouse storage / week - ref 353",
+   "quantity": "4",
+   "unit_price": "12360",
+   "amount": "49440"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "3966",
+   "amount": "3966"
+  },
+  {
+   "description": "Pallet transport - ref 328",
+   "quantity": "1",
+   "unit_price": "54774",
+   "amount": "54774"
+  },
+  {
+   "description": "Warehouse storage / week - ref 208",
+   "quantity": "3",
+   "unit_price": "12732",
+   "amount": "38196"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "3",
+   "unit_price": "19778",
+   "amount": "59334"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "3",
+   "unit_price": "2966",
+   "amount": "8898"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_159",
+  "file": "doc_159.pdf",
+  "split": "dev",
+  "template": "multipage",
+  "vendor": "Osaka Freight Co",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

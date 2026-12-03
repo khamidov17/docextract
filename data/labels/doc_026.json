@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Brightpath Office Supply",
+ "vendor_tax_id": null,
+ "invoice_number": "BP-75503",
+ "issue_date": "2025-09-27",
+ "due_date": "2025-10-11",
+ "currency": "USD",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "1716.29",
+ "tax": "120.14",
+ "total": "1836.43",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "A4 paper ream",
+   "quantity": "4",
+   "unit_price": "3.31",
+   "amount": "13.24"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "1.5",
+   "unit_price": "15.66",
+   "amount": "23.49"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "2",
+   "unit_price": "11.48",
+   "amount": "22.96"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "3",
+   "unit_price": "28.88",
+   "amount": "86.64"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "4",
+   "unit_price": "357.16",
+   "amount": "1428.64"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "5",
+   "unit_price": "14.95",
+   "amount": "74.75"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "3",
+   "unit_price": "22.19",
+   "amount": "66.57"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_026",
+  "file": "doc_026.jpg",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Brightpath Office Supply",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

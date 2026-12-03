@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Rhein Software AG",
+ "vendor_tax_id": "DE575629524",
+ "invoice_number": "RS-13562",
+ "issue_date": "2026-05-01",
+ "due_date": "2026-05-31",
+ "currency": "EUR",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "3020.63",
+ "tax": "573.92",
+ "total": "3594.55",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "2477.31",
+   "amount": "2477.31"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "1",
+   "unit_price": "543.32",
+   "amount": "543.32"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_288",
+  "file": "doc_288.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Rhein Software AG",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

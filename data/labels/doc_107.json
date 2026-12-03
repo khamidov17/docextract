@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Tashkent Digital MChJ",
+ "vendor_tax_id": "509066258",
+ "invoice_number": "TD-27251",
+ "issue_date": "2026-06-30",
+ "due_date": "2026-07-14",
+ "currency": "UZS",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "40384000",
+ "tax": "4603776",
+ "total": "42968576",
+ "shipping": null,
+ "discount": "2019200",
+ "line_items": [
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "673000",
+   "amount": "673000"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "1",
+   "unit_price": "8624000",
+   "amount": "8624000"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "10",
+   "unit_price": "2186000",
+   "amount": "21860000"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "2",
+   "unit_price": "2840000",
+   "amount": "5680000"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "10",
+   "unit_price": "249000",
+   "amount": "2490000"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "1057000",
+   "amount": "1057000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_107",
+  "file": "doc_107.png",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Tashkent Digital MChJ",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

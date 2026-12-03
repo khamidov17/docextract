@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Cobalt Security Ltd",
+ "vendor_tax_id": null,
+ "invoice_number": "CS-44675",
+ "issue_date": "2026-02-14",
+ "due_date": "2026-03-16",
+ "currency": "GBP",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "19685.66",
+ "tax": "3937.13",
+ "total": "23622.79",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Domain renewal",
+   "quantity": "10",
+   "unit_price": "14.92",
+   "amount": "149.20"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "1",
+   "unit_price": "111.69",
+   "amount": "111.69"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "0.5",
+   "unit_price": "177.81",
+   "amount": "88.91"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "5",
+   "unit_price": "2717.90",
+   "amount": "13589.50"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "2305.84",
+   "amount": "2305.84"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "2",
+   "unit_price": "26.33",
+   "amount": "52.66"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "10",
+   "unit_price": "244.49",
+   "amount": "2444.90"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "123.55",
+   "amount": "123.55"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "1",
+   "unit_price": "819.41",
+   "amount": "819.41"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_073",
+  "file": "doc_073.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Cobalt Security Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

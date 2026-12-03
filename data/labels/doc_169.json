@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Fergana Fruits LLC",
+ "vendor_tax_id": "293137703",
+ "invoice_number": "FF-1648",
+ "issue_date": "2025-10-02",
+ "due_date": "2025-11-01",
+ "currency": "UZS",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "3495000",
+ "tax": "419400",
+ "total": "3914400",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fruit basket",
+   "quantity": "3",
+   "unit_price": "430000",
+   "amount": "1290000"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "561000",
+   "amount": "561000"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "1",
+   "unit_price": "101000",
+   "amount": "101000"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "4",
+   "unit_price": "299000",
+   "amount": "1196000"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "2",
+   "unit_price": "75000",
+   "amount": "150000"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "2",
+   "unit_price": "28000",
+   "amount": "56000"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "3",
+   "unit_price": "36000",
+   "amount": "108000"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "1",
+   "unit_price": "33000",
+   "amount": "33000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_169",
+  "file": "doc_169.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Fergana Fruits LLC",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

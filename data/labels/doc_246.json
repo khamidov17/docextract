@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Maple Leaf Packaging",
+ "vendor_tax_id": null,
+ "invoice_number": "ML-98199",
+ "issue_date": "2025-02-09",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "1522.93",
+ "tax": "76.15",
+ "total": "1614.63",
+ "shipping": "15.55",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Container handling",
+   "quantity": "5",
+   "unit_price": "232.37",
+   "amount": "1161.85"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "5",
+   "unit_price": "29.29",
+   "amount": "146.45"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "10",
+   "unit_price": "5.39",
+   "amount": "53.90"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "7.5",
+   "unit_price": "21.43",
+   "amount": "160.73"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_246",
+  "file": "doc_246.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Maple Leaf Packaging",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

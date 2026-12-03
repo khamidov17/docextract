@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Nippon Design Works",
+ "vendor_tax_id": "T14381475360",
+ "invoice_number": "ND-56420",
+ "issue_date": "2026-06-16",
+ "due_date": null,
+ "currency": "JPY",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "797840",
+ "tax": "79784",
+ "total": "880754",
+ "shipping": "3130",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Consulting hours",
+   "quantity": "1",
+   "unit_price": "18959",
+   "amount": "18959"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "10",
+   "unit_price": "15848",
+   "amount": "158480"
+  },
+  {
+   "description": "Training session",
+   "quantity": "3",
+   "unit_price": "85220",
+   "amount": "255660"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "62404",
+   "amount": "62404"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "5",
+   "unit_price": "14474",
+   "amount": "72370"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "3",
+   "unit_price": "4997",
+   "amount": "14991"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "1",
+   "unit_price": "56176",
+   "amount": "56176"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "5",
+   "unit_price": "5134",
+   "amount": "25670"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "5",
+   "unit_price": "26626",
+   "amount": "133130"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_045",
+  "file": "doc_045.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Nippon Design Works",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

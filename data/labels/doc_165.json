@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Pennine Hardware Ltd",
+ "vendor_tax_id": "GB644751624",
+ "invoice_number": null,
+ "issue_date": "2025-04-08",
+ "due_date": "2025-05-08",
+ "currency": "GBP",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "259.52",
+ "tax": "51.90",
+ "total": "362.89",
+ "shipping": "51.47",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "10",
+   "unit_price": "7.68",
+   "amount": "76.80"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "0.5",
+   "unit_price": "175.73",
+   "amount": "87.87"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "5",
+   "unit_price": "18.97",
+   "amount": "94.85"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_165",
+  "file": "doc_165.jpg",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Pennine Hardware Ltd",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

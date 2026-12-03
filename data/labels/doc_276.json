@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Brightpath Office Supply",
+ "vendor_tax_id": "23-1166588",
+ "invoice_number": "BP-85432",
+ "issue_date": "2025-11-18",
+ "due_date": "2025-12-18",
+ "currency": "USD",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "4574.22",
+ "tax": "304.19",
+ "total": "4649.70",
+ "shipping": null,
+ "discount": "228.71",
+ "line_items": [
+  {
+   "description": "Ergonomic chair",
+   "quantity": "10",
+   "unit_price": "121.41",
+   "amount": "1214.10"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "1",
+   "unit_price": "43.72",
+   "amount": "43.72"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "10",
+   "unit_price": "7.24",
+   "amount": "72.40"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "10",
+   "unit_price": "324.40",
+   "amount": "3244.00"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_276",
+  "file": "doc_276.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Brightpath Office Supply",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

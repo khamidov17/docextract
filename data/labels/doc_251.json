@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Brightpath Office Supply",
+ "vendor_tax_id": "92-7239385",
+ "invoice_number": "BP-36065",
+ "issue_date": "2025-08-15",
+ "due_date": "2025-09-14",
+ "currency": "USD",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "583.41",
+ "tax": "40.84",
+ "total": "624.25",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Printer toner black",
+   "quantity": "5",
+   "unit_price": "102.45",
+   "amount": "512.25"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "7.5",
+   "unit_price": "3.41",
+   "amount": "25.58"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "1",
+   "unit_price": "9.97",
+   "amount": "9.97"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "3",
+   "unit_price": "11.87",
+   "amount": "35.61"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_251",
+  "file": "doc_251.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Brightpath Office Supply",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

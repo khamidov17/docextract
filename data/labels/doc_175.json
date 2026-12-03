@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Northwind Cloud Ltd",
+ "vendor_tax_id": "71-8511928",
+ "invoice_number": "NW-40648",
+ "issue_date": "2026-01-19",
+ "due_date": "2026-02-18",
+ "currency": "USD",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "5042.67",
+ "tax": "416.02",
+ "total": "5458.69",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Support hours",
+   "quantity": "4",
+   "unit_price": "171.82",
+   "amount": "687.28"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "4",
+   "unit_price": "123.01",
+   "amount": "492.04"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "2.5",
+   "unit_price": "857.08",
+   "amount": "2142.70"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "2",
+   "unit_price": "121.40",
+   "amount": "242.80"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "10",
+   "unit_price": "14.02",
+   "amount": "140.20"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "2",
+   "unit_price": "73.29",
+   "amount": "146.58"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "1",
+   "unit_price": "368.27",
+   "amount": "368.27"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "10",
+   "unit_price": "82.28",
+   "amount": "822.80"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_175",
+  "file": "doc_175.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Northwind Cloud Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

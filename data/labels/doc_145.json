@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Nippon Design Works",
+ "vendor_tax_id": "T82155312138",
+ "invoice_number": "ND-36736",
+ "issue_date": "2025-10-24",
+ "due_date": "2025-11-23",
+ "currency": "JPY",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "2443720",
+ "tax": "244372",
+ "total": "2688092",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "2667",
+   "amount": "2667"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "2",
+   "unit_price": "240891",
+   "amount": "481782"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "2",
+   "unit_price": "79047",
+   "amount": "158094"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "5",
+   "unit_price": "52084",
+   "amount": "260420"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "1",
+   "unit_price": "57318",
+   "amount": "57318"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "5",
+   "unit_price": "152453",
+   "amount": "762265"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "2",
+   "unit_price": "50605",
+   "amount": "101210"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "2",
+   "unit_price": "28892",
+   "amount": "57784"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "10",
+   "unit_price": "56218",
+   "amount": "562180"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_145",
+  "file": "doc_145.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Nippon Design Works",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

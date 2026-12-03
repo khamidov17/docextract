@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Casa Luna S.L.",
+ "vendor_tax_id": "ES497096044",
+ "invoice_number": "CL-79005",
+ "issue_date": "2025-08-10",
+ "due_date": "2025-09-09",
+ "currency": "EUR",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "17706.13",
+ "tax": "3718.29",
+ "total": "21452.05",
+ "shipping": "27.63",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "1130.68",
+   "amount": "5653.40"
+  },
+  {
+   "description": "Training session",
+   "quantity": "2",
+   "unit_price": "311.89",
+   "amount": "623.78"
+  },
+  {
+   "description": "Training session",
+   "quantity": "1",
+   "unit_price": "762.47",
+   "amount": "762.47"
+  },
+  {
+   "description": "Training session",
+   "quantity": "0.5",
+   "unit_price": "284.73",
+   "amount": "142.37"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "10",
+   "unit_price": "781.76",
+   "amount": "7817.60"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "3",
+   "unit_price": "425.19",
+   "amount": "1275.57"
+  },
+  {
+   "description": "Training session",
+   "quantity": "3",
+   "unit_price": "476.98",
+   "amount": "1430.94"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_164",
+  "file": "doc_164.jpg",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Casa Luna S.L.",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": true,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Lakeside Printing",
+ "vendor_tax_id": "54-2496354",
+ "invoice_number": null,
+ "issue_date": "2026-05-27",
+ "due_date": "2026-06-26",
+ "currency": "USD",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "173.55",
+ "tax": "16.01",
+ "total": "172.20",
+ "shipping": null,
+ "discount": "17.36",
+ "line_items": [
+  {
+   "description": "A4 paper ream",
+   "quantity": "1",
+   "unit_price": "7.81",
+   "amount": "7.81"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "1",
+   "unit_price": "128.37",
+   "amount": "128.37"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "1",
+   "unit_price": "9.08",
+   "amount": "9.08"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "5",
+   "unit_price": "4.35",
+   "amount": "21.75"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "6.54",
+   "amount": "6.54"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_135",
+  "file": "doc_135.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Lakeside Printing",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

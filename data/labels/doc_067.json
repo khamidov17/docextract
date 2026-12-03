@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Evergreen Analytics Inc",
+ "vendor_tax_id": "21-5128155",
+ "invoice_number": "EA-40762",
+ "issue_date": "2025-05-20",
+ "due_date": "2025-06-19",
+ "currency": "USD",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "9763.81",
+ "tax": "842.13",
+ "total": "10605.94",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "2",
+   "unit_price": "74.78",
+   "amount": "149.56"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "2",
+   "unit_price": "29.60",
+   "amount": "59.20"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "2566.02",
+   "amount": "2566.02"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "1",
+   "unit_price": "484.65",
+   "amount": "484.65"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "7.5",
+   "unit_price": "867.25",
+   "amount": "6504.38"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_067",
+  "file": "doc_067.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Evergreen Analytics Inc",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

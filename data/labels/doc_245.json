@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Nippon Design Works",
+ "vendor_tax_id": null,
+ "invoice_number": null,
+ "issue_date": "2025-11-20",
+ "due_date": "2025-12-20",
+ "currency": "JPY",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "829037",
+ "tax": "82904",
+ "total": "911941",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Training session",
+   "quantity": "3",
+   "unit_price": "125861",
+   "amount": "377583"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "3",
+   "unit_price": "108874",
+   "amount": "326622"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "2",
+   "unit_price": "62416",
+   "amount": "124832"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_245",
+  "file": "doc_245.pdf",
+  "split": "dev",
+  "template": "handwritten",
+  "vendor": "Nippon Design Works",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

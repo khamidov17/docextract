@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Nippon Design Works",
+ "vendor_tax_id": null,
+ "invoice_number": "ND-83784",
+ "issue_date": "2025-10-31",
+ "due_date": "2025-11-14",
+ "currency": "JPY",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "726185",
+ "tax": "72619",
+ "total": "798804",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Photography half-day",
+   "quantity": "1",
+   "unit_price": "61502",
+   "amount": "61502"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "4071",
+   "amount": "4071"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "3",
+   "unit_price": "39968",
+   "amount": "119904"
+  },
+  {
+   "description": "Training session",
+   "quantity": "1",
+   "unit_price": "80367",
+   "amount": "80367"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "3",
+   "unit_price": "153447",
+   "amount": "460341"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_070",
+  "file": "doc_070.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Nippon Design Works",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

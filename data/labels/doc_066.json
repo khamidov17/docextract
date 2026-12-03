@@ -1,0 +1,71 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Highland Roasters",
+ "vendor_tax_id": "GB174557335",
+ "invoice_number": "HR-2588",
+ "issue_date": "2026-05-15",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": null,
+ "subtotal": "866.14",
+ "tax": "173.23",
+ "total": "1039.37",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "3",
+   "unit_price": "23.72",
+   "amount": "71.16"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "5",
+   "unit_price": "38.33",
+   "amount": "191.65"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "3",
+   "unit_price": "54.84",
+   "amount": "164.52"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "4",
+   "unit_price": "86.02",
+   "amount": "344.08"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "1",
+   "unit_price": "19.93",
+   "amount": "19.93"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "5",
+   "unit_price": "8.68",
+   "amount": "43.40"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "5",
+   "unit_price": "6.28",
+   "amount": "31.40"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_066",
+  "file": "doc_066.pdf",
+  "split": "dev",
+  "template": "receipt",
+  "vendor": "Highland Roasters",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

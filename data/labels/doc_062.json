@@ -1,0 +1,59 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Bluebird Bakery",
+ "vendor_tax_id": "75-4062423",
+ "invoice_number": "BB-6232",
+ "issue_date": "2025-03-24",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "125.12",
+ "tax": "12.64",
+ "total": "137.76",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Oat milk 1L",
+   "quantity": "2",
+   "unit_price": "2.36",
+   "amount": "4.72"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "1",
+   "unit_price": "2.23",
+   "amount": "2.23"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "3",
+   "unit_price": "21.51",
+   "amount": "64.53"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "1",
+   "unit_price": "5.96",
+   "amount": "5.96"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "2",
+   "unit_price": "23.84",
+   "amount": "47.68"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_062",
+  "file": "doc_062.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Bluebird Bakery",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

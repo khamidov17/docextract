@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Evergreen Analytics Inc",
+ "vendor_tax_id": "25-5090463",
+ "invoice_number": "EA-13512",
+ "issue_date": "2025-03-23",
+ "due_date": "2025-04-22",
+ "currency": "USD",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "14674.64",
+ "tax": "1265.69",
+ "total": "15940.33",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "API usage tier B",
+   "quantity": "1",
+   "unit_price": "653.66",
+   "amount": "653.66"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "5",
+   "unit_price": "95.61",
+   "amount": "478.05"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "1",
+   "unit_price": "31.28",
+   "amount": "31.28"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "10",
+   "unit_price": "721.70",
+   "amount": "7217.00"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "10",
+   "unit_price": "359.69",
+   "amount": "3596.90"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "3",
+   "unit_price": "637.22",
+   "amount": "1911.66"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "3",
+   "unit_price": "254.72",
+   "amount": "764.16"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "1",
+   "unit_price": "21.93",
+   "amount": "21.93"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_142",
+  "file": "doc_142.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Evergreen Analytics Inc",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

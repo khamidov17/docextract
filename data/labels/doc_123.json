@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Cobalt Security Ltd",
+ "vendor_tax_id": "GB820186831",
+ "invoice_number": "CS-23562",
+ "issue_date": "2025-09-19",
+ "due_date": "2025-11-03",
+ "currency": "GBP",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "8440.08",
+ "tax": "1519.21",
+ "total": "9161.22",
+ "shipping": "45.94",
+ "discount": "844.01",
+ "line_items": [
+  {
+   "description": "API usage tier B",
+   "quantity": "4",
+   "unit_price": "561.60",
+   "amount": "2246.40"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "147.56",
+   "amount": "147.56"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "4",
+   "unit_price": "1373.51",
+   "amount": "5494.04"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "4",
+   "unit_price": "99.96",
+   "amount": "399.84"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "1",
+   "unit_price": "152.24",
+   "amount": "152.24"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_123",
+  "file": "doc_123.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Cobalt Security Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

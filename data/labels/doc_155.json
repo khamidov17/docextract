@@ -1,0 +1,269 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Thames Logistics plc",
+ "vendor_tax_id": null,
+ "invoice_number": "TL-4202",
+ "issue_date": "2026-01-04",
+ "due_date": "2026-01-18",
+ "currency": "GBP",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "14273.41",
+ "tax": "2854.68",
+ "total": "17156.96",
+ "shipping": "28.87",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Customs clearance",
+   "quantity": "1",
+   "unit_price": "126.63",
+   "amount": "126.63"
+  },
+  {
+   "description": "Express parcel - ref 464",
+   "quantity": "1.5",
+   "unit_price": "40.05",
+   "amount": "60.08"
+  },
+  {
+   "description": "Packaging materials - ref 883",
+   "quantity": "4",
+   "unit_price": "37.18",
+   "amount": "148.72"
+  },
+  {
+   "description": "Last-mile delivery - ref 480",
+   "quantity": "3",
+   "unit_price": "18.26",
+   "amount": "54.78"
+  },
+  {
+   "description": "Pallet transport - ref 255",
+   "quantity": "5",
+   "unit_price": "335.92",
+   "amount": "1679.60"
+  },
+  {
+   "description": "Container handling - ref 486",
+   "quantity": "2.5",
+   "unit_price": "337.14",
+   "amount": "842.85"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "4",
+   "unit_price": "67.54",
+   "amount": "270.16"
+  },
+  {
+   "description": "Customs clearance - ref 402",
+   "quantity": "1",
+   "unit_price": "218.42",
+   "amount": "218.42"
+  },
+  {
+   "description": "Insurance surcharge - ref 362",
+   "quantity": "1",
+   "unit_price": "65.23",
+   "amount": "65.23"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "2.5",
+   "unit_price": "216.75",
+   "amount": "541.88"
+  },
+  {
+   "description": "Last-mile delivery - ref 200",
+   "quantity": "2",
+   "unit_price": "9.95",
+   "amount": "19.90"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "4",
+   "unit_price": "233.41",
+   "amount": "933.64"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1.5",
+   "unit_price": "34.44",
+   "amount": "51.66"
+  },
+  {
+   "description": "Customs clearance - ref 726",
+   "quantity": "3",
+   "unit_price": "107.02",
+   "amount": "321.06"
+  },
+  {
+   "description": "Express parcel - ref 563",
+   "quantity": "5",
+   "unit_price": "39.30",
+   "amount": "196.50"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "54.63",
+   "amount": "54.63"
+  },
+  {
+   "description": "Insurance surcharge - ref 872",
+   "quantity": "10",
+   "unit_price": "39.29",
+   "amount": "392.90"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "2",
+   "unit_price": "41.31",
+   "amount": "82.62"
+  },
+  {
+   "description": "Warehouse storage / week - ref 508",
+   "quantity": "3",
+   "unit_price": "100.33",
+   "amount": "300.99"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "1",
+   "unit_price": "392.84",
+   "amount": "392.84"
+  },
+  {
+   "description": "Packaging materials - ref 442",
+   "quantity": "5",
+   "unit_price": "21.24",
+   "amount": "106.20"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "42.11",
+   "amount": "42.11"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "0.5",
+   "unit_price": "47.83",
+   "amount": "23.92"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "10",
+   "unit_price": "66.10",
+   "amount": "661.00"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "7.5",
+   "unit_price": "139.71",
+   "amount": "1047.83"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "2",
+   "unit_price": "19.55",
+   "amount": "39.10"
+  },
+  {
+   "description": "Customs clearance - ref 940",
+   "quantity": "2",
+   "unit_price": "175.89",
+   "amount": "351.78"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "2",
+   "unit_price": "45.14",
+   "amount": "90.28"
+  },
+  {
+   "description": "Insurance surcharge - ref 436",
+   "quantity": "2",
+   "unit_price": "44.08",
+   "amount": "88.16"
+  },
+  {
+   "description": "Packaging materials - ref 741",
+   "quantity": "5",
+   "unit_price": "14.77",
+   "amount": "73.85"
+  },
+  {
+   "description": "Express parcel - ref 249",
+   "quantity": "1",
+   "unit_price": "15.77",
+   "amount": "15.77"
+  },
+  {
+   "description": "Warehouse storage / week - ref 854",
+   "quantity": "3",
+   "unit_price": "45.35",
+   "amount": "136.05"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "1",
+   "unit_price": "300.76",
+   "amount": "300.76"
+  },
+  {
+   "description": "Container handling - ref 566",
+   "quantity": "5",
+   "unit_price": "233.19",
+   "amount": "1165.95"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "2",
+   "unit_price": "27.23",
+   "amount": "54.46"
+  },
+  {
+   "description": "Last-mile delivery - ref 830",
+   "quantity": "5",
+   "unit_price": "10.60",
+   "amount": "53.00"
+  },
+  {
+   "description": "Container handling - ref 552",
+   "quantity": "1",
+   "unit_price": "540.08",
+   "amount": "540.08"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "5",
+   "unit_price": "13.79",
+   "amount": "68.95"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "2",
+   "unit_price": "66.41",
+   "amount": "132.82"
+  },
+  {
+   "description": "Container handling - ref 770",
+   "quantity": "5",
+   "unit_price": "505.25",
+   "amount": "2526.25"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_155",
+  "file": "doc_155.pdf",
+  "split": "test",
+  "template": "multipage",
+  "vendor": "Thames Logistics plc",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Tashkent Digital MChJ",
+ "vendor_tax_id": "553366290",
+ "invoice_number": null,
+ "issue_date": "2025-09-14",
+ "due_date": "2025-10-14",
+ "currency": "UZS",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "146163000",
+ "tax": "17539560",
+ "total": "164374560",
+ "shipping": "672000",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "API usage tier B",
+   "quantity": "2",
+   "unit_price": "5758000",
+   "amount": "11516000"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "5",
+   "unit_price": "14541000",
+   "amount": "72705000"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "2",
+   "unit_price": "30045000",
+   "amount": "60090000"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "2",
+   "unit_price": "926000",
+   "amount": "1852000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_082",
+  "file": "doc_082.png",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Tashkent Digital MChJ",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

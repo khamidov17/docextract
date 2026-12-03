@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Granite Peak Consulting",
+ "vendor_tax_id": "71-7132892",
+ "invoice_number": "GP-96533",
+ "issue_date": "2025-08-05",
+ "due_date": "2025-09-04",
+ "currency": "USD",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "6528.58",
+ "tax": "0.00",
+ "total": "6562.35",
+ "shipping": "33.77",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Translation per page",
+   "quantity": "1.5",
+   "unit_price": "21.01",
+   "amount": "31.52"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "2",
+   "unit_price": "880.73",
+   "amount": "1761.46"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "10",
+   "unit_price": "473.56",
+   "amount": "4735.60"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_261",
+  "file": "doc_261.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Granite Peak Consulting",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

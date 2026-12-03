@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Nippon Design Works",
+ "vendor_tax_id": "T39124638731",
+ "invoice_number": "ND-36444",
+ "issue_date": "2025-07-04",
+ "due_date": null,
+ "currency": "JPY",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "1023894",
+ "tax": "102389",
+ "total": "1126283",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Design workshop",
+   "quantity": "4",
+   "unit_price": "145996",
+   "amount": "583984"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "2",
+   "unit_price": "38812",
+   "amount": "77624"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "72192",
+   "amount": "72192"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "1",
+   "unit_price": "66102",
+   "amount": "66102"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "5",
+   "unit_price": "24465",
+   "amount": "122325"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "1",
+   "unit_price": "19172",
+   "amount": "19172"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "82495",
+   "amount": "82495"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_220",
+  "file": "doc_220.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Nippon Design Works",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

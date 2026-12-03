@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Alpenrose GmbH",
+ "vendor_tax_id": null,
+ "invoice_number": "AR-52931",
+ "issue_date": "2025-03-31",
+ "due_date": "2025-04-30",
+ "currency": "EUR",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "13590.14",
+ "tax": "2453.02",
+ "total": "15418.24",
+ "shipping": "54.59",
+ "discount": "679.51",
+ "line_items": [
+  {
+   "description": "Market research report",
+   "quantity": "2",
+   "unit_price": "1623.89",
+   "amount": "3247.78"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "4",
+   "unit_price": "343.60",
+   "amount": "1374.40"
+  },
+  {
+   "description": "Training session",
+   "quantity": "2",
+   "unit_price": "356.46",
+   "amount": "712.92"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "514.14",
+   "amount": "514.14"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "36.54",
+   "amount": "36.54"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "7.5",
+   "unit_price": "273.33",
+   "amount": "2049.98"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "2",
+   "unit_price": "1382.05",
+   "amount": "2764.10"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "873.08",
+   "amount": "873.08"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "10",
+   "unit_price": "201.72",
+   "amount": "2017.20"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_178",
+  "file": "doc_178.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Alpenrose GmbH",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

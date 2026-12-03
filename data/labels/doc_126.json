@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Brightpath Office Supply",
+ "vendor_tax_id": "54-8155543",
+ "invoice_number": "BP-90980",
+ "issue_date": "2026-03-25",
+ "due_date": "2026-04-24",
+ "currency": "USD",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "327.83",
+ "tax": "22.95",
+ "total": "350.78",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "1",
+   "unit_price": "22.85",
+   "amount": "22.85"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "0.5",
+   "unit_price": "8.72",
+   "amount": "4.36"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "5",
+   "unit_price": "13.25",
+   "amount": "66.25"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "1",
+   "unit_price": "160.96",
+   "amount": "160.96"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "1",
+   "unit_price": "73.41",
+   "amount": "73.41"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_126",
+  "file": "doc_126.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Brightpath Office Supply",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

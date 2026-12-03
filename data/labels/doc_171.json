@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Maple Leaf Packaging",
+ "vendor_tax_id": "316124377RT0001",
+ "invoice_number": "ML-2125",
+ "issue_date": "2025-09-25",
+ "due_date": "2025-10-09",
+ "currency": "USD",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "1294.58",
+ "tax": "64.73",
+ "total": "1382.34",
+ "shipping": "23.03",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Packaging materials",
+   "quantity": "1",
+   "unit_price": "10.97",
+   "amount": "10.97"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "4",
+   "unit_price": "27.87",
+   "amount": "111.48"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "3",
+   "unit_price": "40.94",
+   "amount": "122.82"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "1",
+   "unit_price": "584.05",
+   "amount": "584.05"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "1",
+   "unit_price": "465.26",
+   "amount": "465.26"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_171",
+  "file": "doc_171.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Maple Leaf Packaging",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

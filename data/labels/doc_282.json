@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Tashkent Digital MChJ",
+ "vendor_tax_id": "655069577",
+ "invoice_number": "TD-45816",
+ "issue_date": "2025-05-27",
+ "due_date": "2025-06-26",
+ "currency": "UZS",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "157961000",
+ "tax": "17059788",
+ "total": "159224688",
+ "shipping": null,
+ "discount": "15796100",
+ "line_items": [
+  {
+   "description": "Managed database",
+   "quantity": "5",
+   "unit_price": "17925000",
+   "amount": "89625000"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "10",
+   "unit_price": "942000",
+   "amount": "9420000"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "4",
+   "unit_price": "14729000",
+   "amount": "58916000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_282",
+  "file": "doc_282.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Tashkent Digital MChJ",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

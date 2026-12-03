@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "March\u00e9 Verde SARL",
+ "vendor_tax_id": null,
+ "invoice_number": "MV-12949",
+ "issue_date": "2026-07-11",
+ "due_date": "2026-08-25",
+ "currency": "EUR",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "963.69",
+ "tax": "192.74",
+ "total": "1156.43",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "10",
+   "unit_price": "6.05",
+   "amount": "60.50"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "10",
+   "unit_price": "34.07",
+   "amount": "340.70"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "1",
+   "unit_price": "7.97",
+   "amount": "7.97"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "10",
+   "unit_price": "26.61",
+   "amount": "266.10"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "2",
+   "unit_price": "26.52",
+   "amount": "53.04"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "10",
+   "unit_price": "22.22",
+   "amount": "222.20"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "1",
+   "unit_price": "13.18",
+   "amount": "13.18"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_104",
+  "file": "doc_104.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "March\u00e9 Verde SARL",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d %B %Y"
+ }
+}

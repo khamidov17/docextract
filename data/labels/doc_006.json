@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Samarkand Trade LLC",
+ "vendor_tax_id": "357773794",
+ "invoice_number": "ST-84101",
+ "issue_date": "2025-03-17",
+ "due_date": "2025-04-16",
+ "currency": "UZS",
+ "bill_to_name": "Redwood Studios",
+ "subtotal": "215677000",
+ "tax": "25881240",
+ "total": "241881240",
+ "shipping": "323000",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Consulting hours",
+   "quantity": "10",
+   "unit_price": "1768000",
+   "amount": "17680000"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "4",
+   "unit_price": "434000",
+   "amount": "1736000"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "6720000",
+   "amount": "6720000"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "2",
+   "unit_price": "7781000",
+   "amount": "15562000"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "4",
+   "unit_price": "267000",
+   "amount": "1068000"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "4",
+   "unit_price": "22320000",
+   "amount": "89280000"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "14867000",
+   "amount": "74335000"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "5055000",
+   "amount": "5055000"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "4241000",
+   "amount": "4241000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_006",
+  "file": "doc_006.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Samarkand Trade LLC",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

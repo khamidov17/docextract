@@ -1,0 +1,71 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Bluebird Bakery",
+ "vendor_tax_id": null,
+ "invoice_number": null,
+ "issue_date": "2025-08-18",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "633.24",
+ "tax": "63.96",
+ "total": "697.20",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Catering platter",
+   "quantity": "4",
+   "unit_price": "40.35",
+   "amount": "161.40"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "10",
+   "unit_price": "20.77",
+   "amount": "207.70"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "45.39",
+   "amount": "45.39"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "2",
+   "unit_price": "28.72",
+   "amount": "57.44"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "10",
+   "unit_price": "4.54",
+   "amount": "45.40"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "1",
+   "unit_price": "23.81",
+   "amount": "23.81"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "5",
+   "unit_price": "18.42",
+   "amount": "92.10"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_087",
+  "file": "doc_087.jpg",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Bluebird Bakery",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Tashkent Digital MChJ",
+ "vendor_tax_id": "886150792",
+ "invoice_number": null,
+ "issue_date": "2025-12-28",
+ "due_date": null,
+ "currency": "UZS",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "31445000",
+ "tax": "3773400",
+ "total": "35218400",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Managed database",
+   "quantity": "2",
+   "unit_price": "9899000",
+   "amount": "19798000"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "3",
+   "unit_price": "1492000",
+   "amount": "4476000"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "1",
+   "unit_price": "4297000",
+   "amount": "4297000"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "4",
+   "unit_price": "328000",
+   "amount": "1312000"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "2",
+   "unit_price": "781000",
+   "amount": "1562000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_257",
+  "file": "doc_257.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Tashkent Digital MChJ",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

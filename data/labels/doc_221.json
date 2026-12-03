@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Maple Leaf Packaging",
+ "vendor_tax_id": "418428714RT0001",
+ "invoice_number": "ML-17876",
+ "issue_date": "2025-03-17",
+ "due_date": "2025-03-31",
+ "currency": "USD",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "1218.82",
+ "tax": "60.94",
+ "total": "1279.76",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Pallet transport",
+   "quantity": "1",
+   "unit_price": "378.56",
+   "amount": "378.56"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "2",
+   "unit_price": "222.69",
+   "amount": "445.38"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "1",
+   "unit_price": "261.19",
+   "amount": "261.19"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "1.5",
+   "unit_price": "60.86",
+   "amount": "91.29"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1",
+   "unit_price": "31.89",
+   "amount": "31.89"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "0.5",
+   "unit_price": "21.02",
+   "amount": "10.51"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_221",
+  "file": "doc_221.jpg",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Maple Leaf Packaging",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

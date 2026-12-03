@@ -1,0 +1,77 @@
+{
+ "doc_type": "other",
+ "vendor_name": "Samarkand Trade LLC",
+ "vendor_tax_id": "288938007",
+ "invoice_number": null,
+ "issue_date": "2025-09-08",
+ "due_date": null,
+ "currency": "UZS",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "247731000",
+ "tax": "29727720",
+ "total": "277905720",
+ "shipping": "447000",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "13430000",
+   "amount": "13430000"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "3",
+   "unit_price": "3602000",
+   "amount": "10806000"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "12514000",
+   "amount": "12514000"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "1",
+   "unit_price": "5564000",
+   "amount": "5564000"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "12828000",
+   "amount": "12828000"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "10",
+   "unit_price": "17452000",
+   "amount": "174520000"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "5",
+   "unit_price": "2228000",
+   "amount": "11140000"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "6929000",
+   "amount": "6929000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_181",
+  "file": "doc_181.jpg",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Samarkand Trade LLC",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

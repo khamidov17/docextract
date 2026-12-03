@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Evergreen Analytics Inc",
+ "vendor_tax_id": null,
+ "invoice_number": "EA-27774",
+ "issue_date": "2025-05-18",
+ "due_date": "2025-06-01",
+ "currency": "USD",
+ "bill_to_name": "Delta Manufacturing",
+ "subtotal": "4165.70",
+ "tax": "323.36",
+ "total": "4072.49",
+ "shipping": null,
+ "discount": "416.57",
+ "line_items": [
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "135.12",
+   "amount": "135.12"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "5",
+   "unit_price": "89.50",
+   "amount": "447.50"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "4",
+   "unit_price": "333.89",
+   "amount": "1335.56"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "3",
+   "unit_price": "37.85",
+   "amount": "113.55"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "1.5",
+   "unit_price": "150.75",
+   "amount": "226.13"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "1907.84",
+   "amount": "1907.84"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_267",
+  "file": "doc_267.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Evergreen Analytics Inc",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

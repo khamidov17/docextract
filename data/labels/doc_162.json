@@ -1,0 +1,41 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Bluebird Bakery",
+ "vendor_tax_id": "91-8429775",
+ "invoice_number": "BB-54454",
+ "issue_date": "2025-05-08",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "273.10",
+ "tax": "27.58",
+ "total": "300.68",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Catering platter",
+   "quantity": "4",
+   "unit_price": "47.66",
+   "amount": "190.64"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "82.46",
+   "amount": "82.46"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_162",
+  "file": "doc_162.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Bluebird Bakery",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

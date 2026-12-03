@@ -1,0 +1,209 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Orient Express Cargo",
+ "vendor_tax_id": "477469828",
+ "invoice_number": null,
+ "issue_date": "2025-02-04",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "16148.17",
+ "tax": "2906.67",
+ "total": "19072.31",
+ "shipping": "17.47",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Warehouse storage / week - ref 481",
+   "quantity": "10",
+   "unit_price": "32.47",
+   "amount": "324.70"
+  },
+  {
+   "description": "Insurance surcharge - ref 199",
+   "quantity": "3",
+   "unit_price": "41.01",
+   "amount": "123.03"
+  },
+  {
+   "description": "Warehouse storage / week - ref 131",
+   "quantity": "5",
+   "unit_price": "103.40",
+   "amount": "517.00"
+  },
+  {
+   "description": "Warehouse storage / week - ref 980",
+   "quantity": "4",
+   "unit_price": "66.20",
+   "amount": "264.80"
+  },
+  {
+   "description": "Last-mile delivery - ref 129",
+   "quantity": "2",
+   "unit_price": "28.13",
+   "amount": "56.26"
+  },
+  {
+   "description": "Insurance surcharge - ref 904",
+   "quantity": "2",
+   "unit_price": "14.74",
+   "amount": "29.48"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "4",
+   "unit_price": "191.47",
+   "amount": "765.88"
+  },
+  {
+   "description": "Warehouse storage / week - ref 450",
+   "quantity": "2",
+   "unit_price": "73.22",
+   "amount": "146.44"
+  },
+  {
+   "description": "Warehouse storage / week - ref 817",
+   "quantity": "3",
+   "unit_price": "106.29",
+   "amount": "318.87"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "5",
+   "unit_price": "31.87",
+   "amount": "159.35"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "3",
+   "unit_price": "172.23",
+   "amount": "516.69"
+  },
+  {
+   "description": "Warehouse storage / week - ref 114",
+   "quantity": "10",
+   "unit_price": "62.50",
+   "amount": "625.00"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "10",
+   "unit_price": "356.13",
+   "amount": "3561.30"
+  },
+  {
+   "description": "Express parcel - ref 377",
+   "quantity": "4",
+   "unit_price": "10.73",
+   "amount": "42.92"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "3",
+   "unit_price": "128.80",
+   "amount": "386.40"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "2.5",
+   "unit_price": "73.28",
+   "amount": "183.20"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "1",
+   "unit_price": "301.22",
+   "amount": "301.22"
+  },
+  {
+   "description": "Insurance surcharge - ref 649",
+   "quantity": "1",
+   "unit_price": "35.87",
+   "amount": "35.87"
+  },
+  {
+   "description": "Customs clearance - ref 313",
+   "quantity": "1",
+   "unit_price": "107.10",
+   "amount": "107.10"
+  },
+  {
+   "description": "Customs clearance - ref 946",
+   "quantity": "2",
+   "unit_price": "159.91",
+   "amount": "319.82"
+  },
+  {
+   "description": "Last-mile delivery - ref 439",
+   "quantity": "5",
+   "unit_price": "5.86",
+   "amount": "29.30"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "5",
+   "unit_price": "8.73",
+   "amount": "43.65"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "1",
+   "unit_price": "130.98",
+   "amount": "130.98"
+  },
+  {
+   "description": "Packaging materials - ref 452",
+   "quantity": "3",
+   "unit_price": "7.03",
+   "amount": "21.09"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "10",
+   "unit_price": "469.73",
+   "amount": "4697.30"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "10",
+   "unit_price": "29.64",
+   "amount": "296.40"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1.5",
+   "unit_price": "15.56",
+   "amount": "23.34"
+  },
+  {
+   "description": "Warehouse storage / week - ref 612",
+   "quantity": "10",
+   "unit_price": "101.81",
+   "amount": "1018.10"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "4",
+   "unit_price": "12.47",
+   "amount": "49.88"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "10",
+   "unit_price": "105.28",
+   "amount": "1052.80"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_018",
+  "file": "doc_018.pdf",
+  "split": "test",
+  "template": "multipage",
+  "vendor": "Orient Express Cargo",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Pennine Hardware Ltd",
+ "vendor_tax_id": "GB499597456",
+ "invoice_number": "PH-84786",
+ "issue_date": "2026-01-14",
+ "due_date": "2026-01-28",
+ "currency": "GBP",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "1598.76",
+ "tax": "319.75",
+ "total": "1918.51",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "2.5",
+   "unit_price": "17.70",
+   "amount": "44.25"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "2",
+   "unit_price": "92.46",
+   "amount": "184.92"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "4",
+   "unit_price": "107.81",
+   "amount": "431.24"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "3",
+   "unit_price": "22.58",
+   "amount": "67.74"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "2",
+   "unit_price": "46.35",
+   "amount": "92.70"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "1",
+   "unit_price": "5.44",
+   "amount": "5.44"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "0.5",
+   "unit_price": "4.73",
+   "amount": "2.37"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "10",
+   "unit_price": "77.01",
+   "amount": "770.10"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_090",
+  "file": "doc_090.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Pennine Hardware Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

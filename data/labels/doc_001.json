@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Brightpath Office Supply",
+ "vendor_tax_id": "26-3641268",
+ "invoice_number": "BP-32333",
+ "issue_date": "2026-04-26",
+ "due_date": "2026-05-10",
+ "currency": "USD",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "758.94",
+ "tax": "47.81",
+ "total": "730.86",
+ "shipping": null,
+ "discount": "75.89",
+ "line_items": [
+  {
+   "description": "Whiteboard markers",
+   "quantity": "2",
+   "unit_price": "9.28",
+   "amount": "18.56"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "4",
+   "unit_price": "8.82",
+   "amount": "35.28"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "10",
+   "unit_price": "51.45",
+   "amount": "514.50"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "10",
+   "unit_price": "19.06",
+   "amount": "190.60"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_001",
+  "file": "doc_001.jpg",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Brightpath Office Supply",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

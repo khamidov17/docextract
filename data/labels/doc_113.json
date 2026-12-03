@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Rhein Software AG",
+ "vendor_tax_id": "DE927288384",
+ "invoice_number": "RS-42934",
+ "issue_date": "2025-02-10",
+ "due_date": "2025-03-27",
+ "currency": "EUR",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "10907.53",
+ "tax": "1761.57",
+ "total": "11032.97",
+ "shipping": null,
+ "discount": "1636.13",
+ "line_items": [
+  {
+   "description": "API usage tier B",
+   "quantity": "2",
+   "unit_price": "392.69",
+   "amount": "785.38"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "2.5",
+   "unit_price": "72.30",
+   "amount": "180.75"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "7.5",
+   "unit_price": "124.98",
+   "amount": "937.35"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "10",
+   "unit_price": "628.28",
+   "amount": "6282.80"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "47.83",
+   "amount": "47.83"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "4",
+   "unit_price": "380.12",
+   "amount": "1520.48"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "4",
+   "unit_price": "171.81",
+   "amount": "687.24"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1",
+   "unit_price": "51.75",
+   "amount": "51.75"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "5",
+   "unit_price": "82.79",
+   "amount": "413.95"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_113",
+  "file": "doc_113.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Rhein Software AG",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "March\u00e9 Verde SARL",
+ "vendor_tax_id": null,
+ "invoice_number": "MV-61228",
+ "issue_date": "2025-12-17",
+ "due_date": "2026-01-31",
+ "currency": "EUR",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "66.20",
+ "tax": "11.25",
+ "total": "67.52",
+ "shipping": null,
+ "discount": "9.93",
+ "line_items": [
+  {
+   "description": "Oat milk 1L",
+   "quantity": "10",
+   "unit_price": "2.56",
+   "amount": "25.60"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "5",
+   "unit_price": "8.12",
+   "amount": "40.60"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_129",
+  "file": "doc_129.jpg",
+  "split": "dev",
+  "template": "european",
+  "vendor": "March\u00e9 Verde SARL",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d %B %Y"
+ }
+}

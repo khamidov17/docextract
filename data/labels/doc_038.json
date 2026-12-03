@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Rhein Software AG",
+ "vendor_tax_id": null,
+ "invoice_number": "RS-38941",
+ "issue_date": "2026-01-12",
+ "due_date": "2026-02-26",
+ "currency": "EUR",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "8821.89",
+ "tax": "1508.54",
+ "total": "9448.24",
+ "shipping": null,
+ "discount": "882.19",
+ "line_items": [
+  {
+   "description": "API usage tier B",
+   "quantity": "2",
+   "unit_price": "528.77",
+   "amount": "1057.54"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "10",
+   "unit_price": "356.25",
+   "amount": "3562.50"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "4",
+   "unit_price": "949.85",
+   "amount": "3799.40"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "5",
+   "unit_price": "80.49",
+   "amount": "402.45"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_038",
+  "file": "doc_038.jpg",
+  "split": "test",
+  "template": "european",
+  "vendor": "Rhein Software AG",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": true,
+  "european_numbers": true,
+  "date_format": "%Y-%m-%d"
+ }
+}

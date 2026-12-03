@@ -1,0 +1,71 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Vienna Coffee House",
+ "vendor_tax_id": "ATU410342259",
+ "invoice_number": null,
+ "issue_date": "2025-12-24",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": null,
+ "subtotal": "291.86",
+ "tax": "29.19",
+ "total": "321.05",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Green tea 250g",
+   "quantity": "2",
+   "unit_price": "7.76",
+   "amount": "15.52"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "1",
+   "unit_price": "22.71",
+   "amount": "22.71"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "4",
+   "unit_price": "18.47",
+   "amount": "73.88"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "2",
+   "unit_price": "6.48",
+   "amount": "12.96"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "4",
+   "unit_price": "16.20",
+   "amount": "64.80"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "4",
+   "unit_price": "20.33",
+   "amount": "81.32"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "1",
+   "unit_price": "20.67",
+   "amount": "20.67"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_097",
+  "file": "doc_097.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Vienna Coffee House",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

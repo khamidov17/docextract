@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Samarkand Trade LLC",
+ "vendor_tax_id": "886969799",
+ "invoice_number": "ST-94774",
+ "issue_date": "2025-01-23",
+ "due_date": "2025-02-22",
+ "currency": "UZS",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "81996000",
+ "tax": "9839520",
+ "total": "91835520",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Consulting hours",
+   "quantity": "1",
+   "unit_price": "1166000",
+   "amount": "1166000"
+  },
+  {
+   "description": "Training session",
+   "quantity": "10",
+   "unit_price": "8083000",
+   "amount": "80830000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_231",
+  "file": "doc_231.jpg",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Samarkand Trade LLC",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

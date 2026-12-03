@@ -1,0 +1,65 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Vienna Coffee House",
+ "vendor_tax_id": "ATU210958859",
+ "invoice_number": "VC-96711",
+ "issue_date": "2025-05-02",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "361.92",
+ "tax": "30.76",
+ "total": "338.39",
+ "shipping": null,
+ "discount": "54.29",
+ "line_items": [
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "5",
+   "unit_price": "24.31",
+   "amount": "121.55"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "10",
+   "unit_price": "12.93",
+   "amount": "129.30"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "1",
+   "unit_price": "8.88",
+   "amount": "8.88"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "2",
+   "unit_price": "23.40",
+   "amount": "46.80"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "3",
+   "unit_price": "14.82",
+   "amount": "44.46"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "1",
+   "unit_price": "10.93",
+   "amount": "10.93"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_272",
+  "file": "doc_272.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Vienna Coffee House",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

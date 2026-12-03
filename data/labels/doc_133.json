@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Sakura Stationery KK",
+ "vendor_tax_id": null,
+ "invoice_number": "SS-39178",
+ "issue_date": "2026-07-01",
+ "due_date": "2026-07-31",
+ "currency": "JPY",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "183611",
+ "tax": "18361",
+ "total": "204148",
+ "shipping": "2176",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Ergonomic chair",
+   "quantity": "4",
+   "unit_price": "41378",
+   "amount": "165512"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "5",
+   "unit_price": "2121",
+   "amount": "10605"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "2",
+   "unit_price": "1296",
+   "amount": "2592"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "5",
+   "unit_price": "873",
+   "amount": "4365"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "1",
+   "unit_price": "537",
+   "amount": "537"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_133",
+  "file": "doc_133.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Sakura Stationery KK",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

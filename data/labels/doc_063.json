@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Rhein Software AG",
+ "vendor_tax_id": "DE432939070",
+ "invoice_number": "RS-4830",
+ "issue_date": "2025-01-26",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Delta Manufacturing",
+ "subtotal": "245.91",
+ "tax": "39.71",
+ "total": "248.73",
+ "shipping": null,
+ "discount": "36.89",
+ "line_items": [
+  {
+   "description": "Domain renewal",
+   "quantity": "1",
+   "unit_price": "18.46",
+   "amount": "18.46"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "5",
+   "unit_price": "45.49",
+   "amount": "227.45"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_063",
+  "file": "doc_063.jpg",
+  "split": "test",
+  "template": "european",
+  "vendor": "Rhein Software AG",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%Y-%m-%d"
+ }
+}

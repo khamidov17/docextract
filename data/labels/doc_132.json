@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Tashkent Digital MChJ",
+ "vendor_tax_id": "473277143",
+ "invoice_number": "TD-62691",
+ "issue_date": "2026-07-11",
+ "due_date": "2026-07-25",
+ "currency": "UZS",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "263791000",
+ "tax": "30072174",
+ "total": "280673624",
+ "shipping": null,
+ "discount": "13189550",
+ "line_items": [
+  {
+   "description": "API usage tier B",
+   "quantity": "1",
+   "unit_price": "6839000",
+   "amount": "6839000"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "4",
+   "unit_price": "25909000",
+   "amount": "103636000"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "12026000",
+   "amount": "12026000"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "1",
+   "unit_price": "5375000",
+   "amount": "5375000"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "4",
+   "unit_price": "1539000",
+   "amount": "6156000"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "10",
+   "unit_price": "755000",
+   "amount": "7550000"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "3",
+   "unit_price": "34768000",
+   "amount": "104304000"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "1",
+   "unit_price": "17905000",
+   "amount": "17905000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_132",
+  "file": "doc_132.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Tashkent Digital MChJ",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

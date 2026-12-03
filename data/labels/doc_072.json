@@ -1,0 +1,65 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Vienna Coffee House",
+ "vendor_tax_id": null,
+ "invoice_number": "VC-72053",
+ "issue_date": "2025-01-02",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": null,
+ "subtotal": "471.46",
+ "tax": "47.15",
+ "total": "518.61",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "1",
+   "unit_price": "20.72",
+   "amount": "20.72"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "1",
+   "unit_price": "11.28",
+   "amount": "11.28"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "2",
+   "unit_price": "6.23",
+   "amount": "12.46"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "1",
+   "unit_price": "13.35",
+   "amount": "13.35"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "5",
+   "unit_price": "74.23",
+   "amount": "371.15"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "2",
+   "unit_price": "21.25",
+   "amount": "42.50"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_072",
+  "file": "doc_072.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Vienna Coffee House",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

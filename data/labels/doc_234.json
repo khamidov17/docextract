@@ -1,0 +1,161 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Osaka Freight Co",
+ "vendor_tax_id": null,
+ "invoice_number": "OF-84971",
+ "issue_date": "2025-09-07",
+ "due_date": "2025-10-07",
+ "currency": "JPY",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "719193",
+ "tax": "71919",
+ "total": "798815",
+ "shipping": "7703",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Container handling",
+   "quantity": "2",
+   "unit_price": "21047",
+   "amount": "42094"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "5",
+   "unit_price": "2367",
+   "amount": "11835"
+  },
+  {
+   "description": "Insurance surcharge - ref 305",
+   "quantity": "1",
+   "unit_price": "6862",
+   "amount": "6862"
+  },
+  {
+   "description": "Last-mile delivery - ref 389",
+   "quantity": "1",
+   "unit_price": "4144",
+   "amount": "4144"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "2",
+   "unit_price": "40264",
+   "amount": "80528"
+  },
+  {
+   "description": "Customs clearance - ref 841",
+   "quantity": "5",
+   "unit_price": "26484",
+   "amount": "132420"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "7417",
+   "amount": "7417"
+  },
+  {
+   "description": "Packaging materials - ref 615",
+   "quantity": "10",
+   "unit_price": "4176",
+   "amount": "41760"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "2",
+   "unit_price": "5940",
+   "amount": "11880"
+  },
+  {
+   "description": "Customs clearance - ref 601",
+   "quantity": "4",
+   "unit_price": "9641",
+   "amount": "38564"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "2",
+   "unit_price": "72799",
+   "amount": "145598"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "1",
+   "unit_price": "56550",
+   "amount": "56550"
+  },
+  {
+   "description": "Last-mile delivery - ref 307",
+   "quantity": "1",
+   "unit_price": "2775",
+   "amount": "2775"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "3",
+   "unit_price": "13889",
+   "amount": "41667"
+  },
+  {
+   "description": "Pallet transport - ref 152",
+   "quantity": "1",
+   "unit_price": "21386",
+   "amount": "21386"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1",
+   "unit_price": "3725",
+   "amount": "3725"
+  },
+  {
+   "description": "Last-mile delivery - ref 463",
+   "quantity": "1",
+   "unit_price": "2689",
+   "amount": "2689"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "3",
+   "unit_price": "2057",
+   "amount": "6171"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "2742",
+   "amount": "27420"
+  },
+  {
+   "description": "Last-mile delivery - ref 160",
+   "quantity": "4",
+   "unit_price": "2000",
+   "amount": "8000"
+  },
+  {
+   "description": "Insurance surcharge - ref 303",
+   "quantity": "4",
+   "unit_price": "4162",
+   "amount": "16648"
+  },
+  {
+   "description": "Insurance surcharge - ref 896",
+   "quantity": "4",
+   "unit_price": "2265",
+   "amount": "9060"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_234",
+  "file": "doc_234.pdf",
+  "split": "test",
+  "template": "multipage",
+  "vendor": "Osaka Freight Co",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

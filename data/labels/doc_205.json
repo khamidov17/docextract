@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Thames Logistics plc",
+ "vendor_tax_id": "GB590623310",
+ "invoice_number": "TL-15222",
+ "issue_date": "2026-06-27",
+ "due_date": "2026-07-11",
+ "currency": "GBP",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "5347.38",
+ "tax": "1069.48",
+ "total": "6447.37",
+ "shipping": "30.51",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Container handling",
+   "quantity": "10",
+   "unit_price": "287.80",
+   "amount": "2878.00"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "25.50",
+   "amount": "255.00"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "7.5",
+   "unit_price": "78.75",
+   "amount": "590.63"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "5",
+   "unit_price": "111.70",
+   "amount": "558.50"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "10",
+   "unit_price": "14.45",
+   "amount": "144.50"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "10",
+   "unit_price": "60.80",
+   "amount": "608.00"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "2",
+   "unit_price": "23.09",
+   "amount": "46.18"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "1",
+   "unit_price": "113.47",
+   "amount": "113.47"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "5",
+   "unit_price": "30.62",
+   "amount": "153.10"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_205",
+  "file": "doc_205.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Thames Logistics plc",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

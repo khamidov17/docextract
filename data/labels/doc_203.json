@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Alpenrose GmbH",
+ "vendor_tax_id": "DE996755008",
+ "invoice_number": "AR-97913",
+ "issue_date": "2026-04-16",
+ "due_date": "2026-05-16",
+ "currency": "EUR",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "9319.91",
+ "tax": "1770.78",
+ "total": "11109.21",
+ "shipping": "18.52",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Market research report",
+   "quantity": "2",
+   "unit_price": "1025.93",
+   "amount": "2051.86"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "1453.61",
+   "amount": "7268.05"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_203",
+  "file": "doc_203.jpg",
+  "split": "test",
+  "template": "european",
+  "vendor": "Alpenrose GmbH",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

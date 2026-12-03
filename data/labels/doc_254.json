@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "March\u00e9 Verde SARL",
+ "vendor_tax_id": "FR86296854725",
+ "invoice_number": "MV-98180",
+ "issue_date": "2026-05-17",
+ "due_date": "2026-05-31",
+ "currency": "EUR",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "134.89",
+ "tax": "24.28",
+ "total": "145.68",
+ "shipping": null,
+ "discount": "13.49",
+ "line_items": [
+  {
+   "description": "Sandwich box",
+   "quantity": "7.5",
+   "unit_price": "4.71",
+   "amount": "35.33"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "2.5",
+   "unit_price": "28.44",
+   "amount": "71.10"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "1",
+   "unit_price": "24.67",
+   "amount": "24.67"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "1",
+   "unit_price": "3.79",
+   "amount": "3.79"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_254",
+  "file": "doc_254.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "March\u00e9 Verde SARL",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d %B %Y"
+ }
+}

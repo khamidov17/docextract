@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Lakeside Printing",
+ "vendor_tax_id": "52-4129970",
+ "invoice_number": "LP-55912",
+ "issue_date": "2026-06-10",
+ "due_date": "2026-07-10",
+ "currency": "USD",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "579.55",
+ "tax": "59.40",
+ "total": "638.95",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "A4 paper ream",
+   "quantity": "1",
+   "unit_price": "5.09",
+   "amount": "5.09"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "10",
+   "unit_price": "7.62",
+   "amount": "76.20"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "2",
+   "unit_price": "18.71",
+   "amount": "37.42"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "1",
+   "unit_price": "150.83",
+   "amount": "150.83"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "1",
+   "unit_price": "28.36",
+   "amount": "28.36"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "10",
+   "unit_price": "23.47",
+   "amount": "234.70"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "3",
+   "unit_price": "15.65",
+   "amount": "46.95"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_085",
+  "file": "doc_085.pdf",
+  "split": "dev",
+  "template": "handwritten",
+  "vendor": "Lakeside Printing",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

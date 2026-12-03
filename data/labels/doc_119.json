@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Fergana Fruits LLC",
+ "vendor_tax_id": "310959599",
+ "invoice_number": "FF-78761",
+ "issue_date": "2025-06-22",
+ "due_date": "2025-07-22",
+ "currency": "UZS",
+ "bill_to_name": "Acme Holdings",
+ "subtotal": "1985000",
+ "tax": "238200",
+ "total": "2223200",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fruit basket",
+   "quantity": "1",
+   "unit_price": "444000",
+   "amount": "444000"
+  },
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "3",
+   "unit_price": "341000",
+   "amount": "1023000"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "1",
+   "unit_price": "299000",
+   "amount": "299000"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "1",
+   "unit_price": "219000",
+   "amount": "219000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_119",
+  "file": "doc_119.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Fergana Fruits LLC",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Granite Peak Consulting",
+ "vendor_tax_id": "84-5704520",
+ "invoice_number": "GP-92755",
+ "issue_date": "2025-03-19",
+ "due_date": "2025-04-02",
+ "currency": "USD",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "4714.65",
+ "tax": "0.00",
+ "total": "4765.33",
+ "shipping": "50.68",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Translation per page",
+   "quantity": "0.5",
+   "unit_price": "37.63",
+   "amount": "18.82"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "2.5",
+   "unit_price": "34.56",
+   "amount": "86.40"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "7.5",
+   "unit_price": "614.59",
+   "amount": "4609.43"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_036",
+  "file": "doc_036.pdf",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Granite Peak Consulting",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

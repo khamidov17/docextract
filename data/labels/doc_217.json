@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Evergreen Analytics Inc",
+ "vendor_tax_id": "12-4595888",
+ "invoice_number": "EA-38705",
+ "issue_date": "2026-01-16",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "2534.30",
+ "tax": "218.58",
+ "total": "2752.88",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "SSL certificate",
+   "quantity": "2",
+   "unit_price": "66.45",
+   "amount": "132.90"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "1",
+   "unit_price": "35.25",
+   "amount": "35.25"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "1.5",
+   "unit_price": "42.46",
+   "amount": "63.69"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "2",
+   "unit_price": "144.80",
+   "amount": "289.60"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "4",
+   "unit_price": "487.44",
+   "amount": "1949.76"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "2",
+   "unit_price": "31.55",
+   "amount": "63.10"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_217",
+  "file": "doc_217.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Evergreen Analytics Inc",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

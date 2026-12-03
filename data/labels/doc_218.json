@@ -1,0 +1,197 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Orient Express Cargo",
+ "vendor_tax_id": "141605981",
+ "invoice_number": null,
+ "issue_date": "2025-09-28",
+ "due_date": "2025-11-12",
+ "currency": "EUR",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "14617.56",
+ "tax": "2631.16",
+ "total": "17248.72",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Last-mile delivery - ref 888",
+   "quantity": "3",
+   "unit_price": "20.35",
+   "amount": "61.05"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1",
+   "unit_price": "9.62",
+   "amount": "9.62"
+  },
+  {
+   "description": "Packaging materials - ref 441",
+   "quantity": "2",
+   "unit_price": "23.03",
+   "amount": "46.06"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "1",
+   "unit_price": "88.69",
+   "amount": "88.69"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1.5",
+   "unit_price": "14.70",
+   "amount": "22.05"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "1",
+   "unit_price": "118.11",
+   "amount": "118.11"
+  },
+  {
+   "description": "Packaging materials - ref 758",
+   "quantity": "4",
+   "unit_price": "38.67",
+   "amount": "154.68"
+  },
+  {
+   "description": "Container handling - ref 448",
+   "quantity": "4",
+   "unit_price": "470.91",
+   "amount": "1883.64"
+  },
+  {
+   "description": "Insurance surcharge - ref 410",
+   "quantity": "10",
+   "unit_price": "22.56",
+   "amount": "225.60"
+  },
+  {
+   "description": "Express parcel - ref 656",
+   "quantity": "5",
+   "unit_price": "24.30",
+   "amount": "121.50"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "3",
+   "unit_price": "34.63",
+   "amount": "103.89"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "10",
+   "unit_price": "35.96",
+   "amount": "359.60"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "3",
+   "unit_price": "384.40",
+   "amount": "1153.20"
+  },
+  {
+   "description": "Customs clearance - ref 857",
+   "quantity": "3",
+   "unit_price": "72.65",
+   "amount": "217.95"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "3",
+   "unit_price": "341.67",
+   "amount": "1025.01"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "47.92",
+   "amount": "47.92"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "3",
+   "unit_price": "39.84",
+   "amount": "119.52"
+  },
+  {
+   "description": "Pallet transport - ref 800",
+   "quantity": "3",
+   "unit_price": "303.04",
+   "amount": "909.12"
+  },
+  {
+   "description": "Pallet transport - ref 837",
+   "quantity": "1",
+   "unit_price": "253.27",
+   "amount": "253.27"
+  },
+  {
+   "description": "Container handling - ref 248",
+   "quantity": "5",
+   "unit_price": "584.94",
+   "amount": "2924.70"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "4",
+   "unit_price": "36.74",
+   "amount": "146.96"
+  },
+  {
+   "description": "Insurance surcharge - ref 386",
+   "quantity": "10",
+   "unit_price": "62.12",
+   "amount": "621.20"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "3",
+   "unit_price": "28.79",
+   "amount": "86.37"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "3",
+   "unit_price": "14.87",
+   "amount": "44.61"
+  },
+  {
+   "description": "Container handling - ref 848",
+   "quantity": "10",
+   "unit_price": "275.68",
+   "amount": "2756.80"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "7.5",
+   "unit_price": "29.41",
+   "amount": "220.58"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "39.88",
+   "amount": "39.88"
+  },
+  {
+   "description": "Container handling - ref 719",
+   "quantity": "2.5",
+   "unit_price": "342.39",
+   "amount": "855.98"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_218",
+  "file": "doc_218.pdf",
+  "split": "test",
+  "template": "multipage",
+  "vendor": "Orient Express Cargo",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

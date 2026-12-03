@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Rhein Software AG",
+ "vendor_tax_id": null,
+ "invoice_number": "RS-70149",
+ "issue_date": "2026-06-20",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "11490.86",
+ "tax": "2183.26",
+ "total": "13713.23",
+ "shipping": "39.11",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "97.98",
+   "amount": "97.98"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "4",
+   "unit_price": "171.90",
+   "amount": "687.60"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "5",
+   "unit_price": "1398.04",
+   "amount": "6990.20"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "1",
+   "unit_price": "150.68",
+   "amount": "150.68"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "5",
+   "unit_price": "712.88",
+   "amount": "3564.40"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_088",
+  "file": "doc_088.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Rhein Software AG",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%Y-%m-%d"
+ }
+}

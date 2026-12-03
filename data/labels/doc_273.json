@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Cobalt Security Ltd",
+ "vendor_tax_id": "GB691869593",
+ "invoice_number": "CS-25294",
+ "issue_date": "2025-08-03",
+ "due_date": "2025-09-02",
+ "currency": "GBP",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "13226.05",
+ "tax": "2645.21",
+ "total": "15871.26",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Support hours",
+   "quantity": "3",
+   "unit_price": "66.78",
+   "amount": "200.34"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "4",
+   "unit_price": "2788.71",
+   "amount": "11154.84"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "10",
+   "unit_price": "52.63",
+   "amount": "526.30"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "4",
+   "unit_price": "114.90",
+   "amount": "459.60"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "2",
+   "unit_price": "145.29",
+   "amount": "290.58"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "2",
+   "unit_price": "37.81",
+   "amount": "75.62"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "1",
+   "unit_price": "518.77",
+   "amount": "518.77"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_273",
+  "file": "doc_273.jpg",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Cobalt Security Ltd",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

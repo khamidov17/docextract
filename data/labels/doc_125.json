@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Northwind Cloud Ltd",
+ "vendor_tax_id": "77-2714958",
+ "invoice_number": "NW-44115",
+ "issue_date": "2025-09-28",
+ "due_date": "2025-10-28",
+ "currency": "USD",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "10536.00",
+ "tax": "869.22",
+ "total": "11405.22",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Domain renewal",
+   "quantity": "3",
+   "unit_price": "39.36",
+   "amount": "118.08"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "10",
+   "unit_price": "326.73",
+   "amount": "3267.30"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "5",
+   "unit_price": "139.40",
+   "amount": "697.00"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "2.5",
+   "unit_price": "1132.01",
+   "amount": "2830.03"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "4",
+   "unit_price": "639.60",
+   "amount": "2558.40"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "5",
+   "unit_price": "48.48",
+   "amount": "242.40"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "10",
+   "unit_price": "65.90",
+   "amount": "659.00"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "0.5",
+   "unit_price": "21.94",
+   "amount": "10.97"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "1",
+   "unit_price": "152.82",
+   "amount": "152.82"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_125",
+  "file": "doc_125.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Northwind Cloud Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Lakeside Printing",
+ "vendor_tax_id": null,
+ "invoice_number": "LP-92371",
+ "issue_date": "2025-05-26",
+ "due_date": "2025-07-10",
+ "currency": "USD",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "1151.70",
+ "tax": "118.05",
+ "total": "1269.75",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "2",
+   "unit_price": "6.89",
+   "amount": "13.78"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "2.5",
+   "unit_price": "308.13",
+   "amount": "770.33"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "1.5",
+   "unit_price": "55.54",
+   "amount": "83.31"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "5",
+   "unit_price": "17.93",
+   "amount": "89.65"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "3",
+   "unit_price": "16.78",
+   "amount": "50.34"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "2",
+   "unit_price": "13.79",
+   "amount": "27.58"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "2",
+   "unit_price": "44.29",
+   "amount": "88.58"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "7.5",
+   "unit_price": "3.75",
+   "amount": "28.13"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_060",
+  "file": "doc_060.jpg",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Lakeside Printing",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

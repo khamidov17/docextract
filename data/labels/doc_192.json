@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Evergreen Analytics Inc",
+ "vendor_tax_id": null,
+ "invoice_number": "EA-85210",
+ "issue_date": "2025-12-20",
+ "due_date": "2026-01-19",
+ "currency": "USD",
+ "bill_to_name": "Lumen Labs",
+ "subtotal": "8486.87",
+ "tax": "731.99",
+ "total": "9218.86",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "10",
+   "unit_price": "752.86",
+   "amount": "7528.60"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "1",
+   "unit_price": "204.39",
+   "amount": "204.39"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "0.5",
+   "unit_price": "894.50",
+   "amount": "447.25"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "1",
+   "unit_price": "146.45",
+   "amount": "146.45"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "4",
+   "unit_price": "16.31",
+   "amount": "65.24"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "1",
+   "unit_price": "94.94",
+   "amount": "94.94"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_192",
+  "file": "doc_192.pdf",
+  "split": "dev",
+  "template": "handwritten",
+  "vendor": "Evergreen Analytics Inc",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

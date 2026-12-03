@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Tashkent Digital MChJ",
+ "vendor_tax_id": null,
+ "invoice_number": "TD-50982",
+ "issue_date": "2025-12-23",
+ "due_date": "2026-01-22",
+ "currency": "UZS",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "67854000",
+ "tax": "8142480",
+ "total": "75996480",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "2",
+   "unit_price": "8007000",
+   "amount": "16014000"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "10",
+   "unit_price": "5184000",
+   "amount": "51840000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_057",
+  "file": "doc_057.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Tashkent Digital MChJ",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

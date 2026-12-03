@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Nippon Design Works",
+ "vendor_tax_id": "T19568982446",
+ "invoice_number": "ND-17202",
+ "issue_date": "2026-01-10",
+ "due_date": "2026-01-24",
+ "currency": "JPY",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "2776729",
+ "tax": "277673",
+ "total": "3054402",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Training session",
+   "quantity": "4",
+   "unit_price": "72182",
+   "amount": "288728"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "3",
+   "unit_price": "66650",
+   "amount": "199950"
+  },
+  {
+   "description": "Training session",
+   "quantity": "1",
+   "unit_price": "108641",
+   "amount": "108641"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "197747",
+   "amount": "988735"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "3",
+   "unit_price": "3719",
+   "amount": "11157"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "5",
+   "unit_price": "45827",
+   "amount": "229135"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "171591",
+   "amount": "857955"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "2",
+   "unit_price": "43640",
+   "amount": "87280"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "5148",
+   "amount": "5148"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_020",
+  "file": "doc_020.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Nippon Design Works",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

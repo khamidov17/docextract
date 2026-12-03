@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Lakeside Printing",
+ "vendor_tax_id": null,
+ "invoice_number": "LP-43131",
+ "issue_date": "2025-07-22",
+ "due_date": "2025-09-05",
+ "currency": "USD",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "1246.67",
+ "tax": "115.01",
+ "total": "1237.01",
+ "shipping": null,
+ "discount": "124.67",
+ "line_items": [
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "1",
+   "unit_price": "11.13",
+   "amount": "11.13"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "3",
+   "unit_price": "3.51",
+   "amount": "10.53"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "5",
+   "unit_price": "199.66",
+   "amount": "998.30"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "4",
+   "unit_price": "26.74",
+   "amount": "106.96"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "3",
+   "unit_price": "6.54",
+   "amount": "19.62"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "0.5",
+   "unit_price": "12.40",
+   "amount": "6.20"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "5",
+   "unit_price": "9.85",
+   "amount": "49.25"
+  },
+  {
+   "description": "Whiteboard markers",
+   "quantity": "4",
+   "unit_price": "11.17",
+   "amount": "44.68"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_035",
+  "file": "doc_035.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Lakeside Printing",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

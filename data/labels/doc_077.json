@@ -1,0 +1,65 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Kofi Corner Cafe",
+ "vendor_tax_id": null,
+ "invoice_number": null,
+ "issue_date": "2025-12-13",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "443.10",
+ "tax": "38.77",
+ "total": "481.87",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fruit basket",
+   "quantity": "2",
+   "unit_price": "23.11",
+   "amount": "46.22"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "1",
+   "unit_price": "8.18",
+   "amount": "8.18"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "49.45",
+   "amount": "49.45"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "10",
+   "unit_price": "19.77",
+   "amount": "197.70"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "5",
+   "unit_price": "25.57",
+   "amount": "127.85"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "2",
+   "unit_price": "6.85",
+   "amount": "13.70"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_077",
+  "file": "doc_077.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Kofi Corner Cafe",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

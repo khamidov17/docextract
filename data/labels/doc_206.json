@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Samarkand Trade LLC",
+ "vendor_tax_id": "100709517",
+ "invoice_number": "ST-2056",
+ "issue_date": "2025-02-08",
+ "due_date": "2025-03-25",
+ "currency": "UZS",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "201916000",
+ "tax": "24229920",
+ "total": "226145920",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Photography half-day",
+   "quantity": "4",
+   "unit_price": "5168000",
+   "amount": "20672000"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "2",
+   "unit_price": "18856000",
+   "amount": "37712000"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "10",
+   "unit_price": "1271000",
+   "amount": "12710000"
+  },
+  {
+   "description": "Training session",
+   "quantity": "10",
+   "unit_price": "8115000",
+   "amount": "81150000"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "3",
+   "unit_price": "14017000",
+   "amount": "42051000"
+  },
+  {
+   "description": "Training session",
+   "quantity": "1",
+   "unit_price": "7621000",
+   "amount": "7621000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_206",
+  "file": "doc_206.pdf",
+  "split": "test",
+  "template": "classic",
+  "vendor": "Samarkand Trade LLC",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

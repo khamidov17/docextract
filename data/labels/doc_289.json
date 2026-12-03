@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Casa Luna S.L.",
+ "vendor_tax_id": "ES995982349",
+ "invoice_number": "CL-98126",
+ "issue_date": "2026-06-21",
+ "due_date": "2026-08-05",
+ "currency": "EUR",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "10031.12",
+ "tax": "2106.54",
+ "total": "12137.66",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Accounting monthly",
+   "quantity": "2",
+   "unit_price": "602.96",
+   "amount": "1205.92"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "10",
+   "unit_price": "760.90",
+   "amount": "7609.00"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "3",
+   "unit_price": "405.40",
+   "amount": "1216.20"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_289",
+  "file": "doc_289.pdf",
+  "split": "dev",
+  "template": "handwritten",
+  "vendor": "Casa Luna S.L.",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

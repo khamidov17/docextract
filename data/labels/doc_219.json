@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Fergana Fruits LLC",
+ "vendor_tax_id": null,
+ "invoice_number": "FF-2759",
+ "issue_date": "2025-09-20",
+ "due_date": "2025-10-20",
+ "currency": "UZS",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "3263000",
+ "tax": "371982",
+ "total": "3471832",
+ "shipping": null,
+ "discount": "163150",
+ "line_items": [
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "1",
+   "unit_price": "69000",
+   "amount": "69000"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "4",
+   "unit_price": "66000",
+   "amount": "264000"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "4",
+   "unit_price": "405000",
+   "amount": "1620000"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "5",
+   "unit_price": "262000",
+   "amount": "1310000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_219",
+  "file": "doc_219.png",
+  "split": "dev",
+  "template": "classic",
+  "vendor": "Fergana Fruits LLC",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

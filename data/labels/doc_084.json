@@ -1,0 +1,197 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Osaka Freight Co",
+ "vendor_tax_id": null,
+ "invoice_number": "OF-42613",
+ "issue_date": "2025-10-06",
+ "due_date": "2025-10-20",
+ "currency": "JPY",
+ "bill_to_name": "Kingfisher Pubs",
+ "subtotal": "770486",
+ "tax": "77049",
+ "total": "847535",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Customs clearance - ref 571",
+   "quantity": "1",
+   "unit_price": "19417",
+   "amount": "19417"
+  },
+  {
+   "description": "Warehouse storage / week - ref 697",
+   "quantity": "1",
+   "unit_price": "6807",
+   "amount": "6807"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1",
+   "unit_price": "2712",
+   "amount": "2712"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1",
+   "unit_price": "1686",
+   "amount": "1686"
+  },
+  {
+   "description": "Pallet transport - ref 708",
+   "quantity": "5",
+   "unit_price": "30630",
+   "amount": "153150"
+  },
+  {
+   "description": "Last-mile delivery - ref 232",
+   "quantity": "3",
+   "unit_price": "3752",
+   "amount": "11256"
+  },
+  {
+   "description": "Express parcel - ref 219",
+   "quantity": "10",
+   "unit_price": "1437",
+   "amount": "14370"
+  },
+  {
+   "description": "Warehouse storage / week - ref 874",
+   "quantity": "4",
+   "unit_price": "14057",
+   "amount": "56228"
+  },
+  {
+   "description": "Pallet transport - ref 502",
+   "quantity": "4",
+   "unit_price": "34492",
+   "amount": "137968"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "4122",
+   "amount": "4122"
+  },
+  {
+   "description": "Packaging materials - ref 849",
+   "quantity": "1",
+   "unit_price": "5553",
+   "amount": "5553"
+  },
+  {
+   "description": "Warehouse storage / week - ref 243",
+   "quantity": "1",
+   "unit_price": "10064",
+   "amount": "10064"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "2",
+   "unit_price": "3443",
+   "amount": "6886"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "1",
+   "unit_price": "1783",
+   "amount": "1783"
+  },
+  {
+   "description": "Last-mile delivery - ref 131",
+   "quantity": "2",
+   "unit_price": "2426",
+   "amount": "4852"
+  },
+  {
+   "description": "Customs clearance - ref 100",
+   "quantity": "4",
+   "unit_price": "10818",
+   "amount": "43272"
+  },
+  {
+   "description": "Last-mile delivery - ref 920",
+   "quantity": "2",
+   "unit_price": "751",
+   "amount": "1502"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "1",
+   "unit_price": "5288",
+   "amount": "5288"
+  },
+  {
+   "description": "Express parcel",
+   "quantity": "4",
+   "unit_price": "5007",
+   "amount": "20028"
+  },
+  {
+   "description": "Pallet transport - ref 888",
+   "quantity": "3",
+   "unit_price": "19673",
+   "amount": "59019"
+  },
+  {
+   "description": "Last-mile delivery - ref 437",
+   "quantity": "1",
+   "unit_price": "3709",
+   "amount": "3709"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "3",
+   "unit_price": "6466",
+   "amount": "19398"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "5",
+   "unit_price": "20153",
+   "amount": "100765"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "3365",
+   "amount": "3365"
+  },
+  {
+   "description": "Customs clearance - ref 133",
+   "quantity": "1",
+   "unit_price": "29264",
+   "amount": "29264"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "3",
+   "unit_price": "2719",
+   "amount": "8157"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "2",
+   "unit_price": "18915",
+   "amount": "37830"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "1",
+   "unit_price": "2035",
+   "amount": "2035"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_084",
+  "file": "doc_084.pdf",
+  "split": "dev",
+  "template": "multipage",
+  "vendor": "Osaka Freight Co",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": true,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

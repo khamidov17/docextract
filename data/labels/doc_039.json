@@ -1,0 +1,65 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Casa Luna S.L.",
+ "vendor_tax_id": null,
+ "invoice_number": "CL-22341",
+ "issue_date": "2025-03-20",
+ "due_date": "2025-04-19",
+ "currency": "EUR",
+ "bill_to_name": "Delta Manufacturing",
+ "subtotal": "6095.67",
+ "tax": "1280.09",
+ "total": "7375.76",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Market research report",
+   "quantity": "0.5",
+   "unit_price": "1356.60",
+   "amount": "678.30"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "1.5",
+   "unit_price": "400.69",
+   "amount": "601.04"
+  },
+  {
+   "description": "Legal review",
+   "quantity": "3",
+   "unit_price": "168.45",
+   "amount": "505.35"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1.5",
+   "unit_price": "853.89",
+   "amount": "1280.84"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "4",
+   "unit_price": "727.36",
+   "amount": "2909.44"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "1",
+   "unit_price": "120.70",
+   "amount": "120.70"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_039",
+  "file": "doc_039.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Casa Luna S.L.",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

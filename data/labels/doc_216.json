@@ -1,0 +1,65 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Highland Roasters",
+ "vendor_tax_id": "GB459777680",
+ "invoice_number": null,
+ "issue_date": "2026-03-21",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": null,
+ "subtotal": "222.40",
+ "tax": "42.26",
+ "total": "253.54",
+ "shipping": null,
+ "discount": "11.12",
+ "line_items": [
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "3",
+   "unit_price": "19.41",
+   "amount": "58.23"
+  },
+  {
+   "description": "Fruit basket",
+   "quantity": "1",
+   "unit_price": "24.85",
+   "amount": "24.85"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "2",
+   "unit_price": "5.71",
+   "amount": "11.42"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "37.17",
+   "amount": "37.17"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "10",
+   "unit_price": "8.72",
+   "amount": "87.20"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "1",
+   "unit_price": "3.53",
+   "amount": "3.53"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_216",
+  "file": "doc_216.pdf",
+  "split": "dev",
+  "template": "receipt",
+  "vendor": "Highland Roasters",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

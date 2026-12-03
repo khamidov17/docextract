@@ -1,0 +1,41 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Casa Luna S.L.",
+ "vendor_tax_id": "ES651925740",
+ "invoice_number": "CL-84259",
+ "issue_date": "2026-07-06",
+ "due_date": "2026-08-05",
+ "currency": "EUR",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "2340.58",
+ "tax": "491.52",
+ "total": "2832.10",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Legal review",
+   "quantity": "4",
+   "unit_price": "403.20",
+   "amount": "1612.80"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "727.78",
+   "amount": "727.78"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_089",
+  "file": "doc_089.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Casa Luna S.L.",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

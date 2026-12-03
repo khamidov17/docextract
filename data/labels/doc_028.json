@@ -1,0 +1,83 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Alpenrose GmbH",
+ "vendor_tax_id": "DE996696195",
+ "invoice_number": "AR-4284",
+ "issue_date": "2026-05-31",
+ "due_date": "2026-06-14",
+ "currency": "EUR",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "17924.75",
+ "tax": "3405.70",
+ "total": "21330.45",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Training session",
+   "quantity": "1",
+   "unit_price": "519.14",
+   "amount": "519.14"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "1120.59",
+   "amount": "1120.59"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "10",
+   "unit_price": "1260.47",
+   "amount": "12604.70"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "1",
+   "unit_price": "36.70",
+   "amount": "36.70"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "2.5",
+   "unit_price": "73.51",
+   "amount": "183.78"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "2",
+   "unit_price": "16.10",
+   "amount": "32.20"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "3",
+   "unit_price": "719.71",
+   "amount": "2159.13"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "10",
+   "unit_price": "75.44",
+   "amount": "754.40"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "514.11",
+   "amount": "514.11"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_028",
+  "file": "doc_028.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Alpenrose GmbH",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d/%m/%Y"
+ }
+}

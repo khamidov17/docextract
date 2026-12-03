@@ -1,0 +1,173 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Thames Logistics plc",
+ "vendor_tax_id": "GB374385854",
+ "invoice_number": "TL-53899",
+ "issue_date": "2025-07-03",
+ "due_date": null,
+ "currency": "GBP",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "10100.17",
+ "tax": "2020.03",
+ "total": "12120.20",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Packaging materials",
+   "quantity": "4",
+   "unit_price": "15.87",
+   "amount": "63.48"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "4",
+   "unit_price": "139.63",
+   "amount": "558.52"
+  },
+  {
+   "description": "Last-mile delivery - ref 559",
+   "quantity": "5",
+   "unit_price": "22.86",
+   "amount": "114.30"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "2",
+   "unit_price": "14.90",
+   "amount": "29.80"
+  },
+  {
+   "description": "Insurance surcharge - ref 610",
+   "quantity": "2",
+   "unit_price": "60.28",
+   "amount": "120.56"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "5",
+   "unit_price": "255.64",
+   "amount": "1278.20"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "5",
+   "unit_price": "180.08",
+   "amount": "900.40"
+  },
+  {
+   "description": "Customs clearance - ref 911",
+   "quantity": "2.5",
+   "unit_price": "141.70",
+   "amount": "354.25"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "5",
+   "unit_price": "119.68",
+   "amount": "598.40"
+  },
+  {
+   "description": "Packaging materials - ref 437",
+   "quantity": "3",
+   "unit_price": "19.88",
+   "amount": "59.64"
+  },
+  {
+   "description": "Packaging materials",
+   "quantity": "2.5",
+   "unit_price": "6.75",
+   "amount": "16.88"
+  },
+  {
+   "description": "Pallet transport",
+   "quantity": "2.5",
+   "unit_price": "138.39",
+   "amount": "345.98"
+  },
+  {
+   "description": "Last-mile delivery - ref 981",
+   "quantity": "2",
+   "unit_price": "6.71",
+   "amount": "13.42"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "5",
+   "unit_price": "167.41",
+   "amount": "837.05"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "5",
+   "unit_price": "39.48",
+   "amount": "197.40"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "5",
+   "unit_price": "465.35",
+   "amount": "2326.75"
+  },
+  {
+   "description": "Insurance surcharge",
+   "quantity": "1",
+   "unit_price": "37.88",
+   "amount": "37.88"
+  },
+  {
+   "description": "Warehouse storage / week",
+   "quantity": "3",
+   "unit_price": "99.78",
+   "amount": "299.34"
+  },
+  {
+   "description": "Container handling",
+   "quantity": "3",
+   "unit_price": "442.83",
+   "amount": "1328.49"
+  },
+  {
+   "description": "Last-mile delivery",
+   "quantity": "4",
+   "unit_price": "14.29",
+   "amount": "57.16"
+  },
+  {
+   "description": "Insurance surcharge - ref 402",
+   "quantity": "3",
+   "unit_price": "35.35",
+   "amount": "106.05"
+  },
+  {
+   "description": "Customs clearance",
+   "quantity": "3",
+   "unit_price": "63.77",
+   "amount": "191.31"
+  },
+  {
+   "description": "Last-mile delivery - ref 186",
+   "quantity": "1",
+   "unit_price": "21.35",
+   "amount": "21.35"
+  },
+  {
+   "description": "Warehouse storage / week - ref 553",
+   "quantity": "4",
+   "unit_price": "60.89",
+   "amount": "243.56"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_080",
+  "file": "doc_080.jpg",
+  "split": "test",
+  "template": "multipage",
+  "vendor": "Thames Logistics plc",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

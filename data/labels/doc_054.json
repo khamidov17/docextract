@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "March\u00e9 Verde SARL",
+ "vendor_tax_id": "FR69603443277",
+ "invoice_number": "MV-8443",
+ "issue_date": "2026-07-09",
+ "due_date": "2026-08-08",
+ "currency": "EUR",
+ "bill_to_name": "Atlas Builders",
+ "subtotal": "495.53",
+ "tax": "99.11",
+ "total": "594.64",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "4",
+   "unit_price": "8.48",
+   "amount": "33.92"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "1.5",
+   "unit_price": "8.41",
+   "amount": "12.62"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "4",
+   "unit_price": "83.57",
+   "amount": "334.28"
+  },
+  {
+   "description": "Catering platter",
+   "quantity": "1",
+   "unit_price": "89.67",
+   "amount": "89.67"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "4",
+   "unit_price": "6.26",
+   "amount": "25.04"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_054",
+  "file": "doc_054.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "March\u00e9 Verde SARL",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%d %B %Y"
+ }
+}

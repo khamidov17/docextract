@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Sakura Stationery KK",
+ "vendor_tax_id": "T29416544232",
+ "invoice_number": "SS-67994",
+ "issue_date": "2025-04-25",
+ "due_date": null,
+ "currency": "JPY",
+ "bill_to_name": "Harbor Foods",
+ "subtotal": "186395",
+ "tax": "18640",
+ "total": "206953",
+ "shipping": "1918",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Filing cabinet",
+   "quantity": "5",
+   "unit_price": "16260",
+   "amount": "81300"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "4",
+   "unit_price": "1155",
+   "amount": "4620"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "5",
+   "unit_price": "5387",
+   "amount": "26935"
+  },
+  {
+   "description": "Ergonomic chair",
+   "quantity": "1",
+   "unit_price": "40987",
+   "amount": "40987"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "4",
+   "unit_price": "1139",
+   "amount": "4556"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "1",
+   "unit_price": "1072",
+   "amount": "1072"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "5",
+   "unit_price": "5159",
+   "amount": "25795"
+  },
+  {
+   "description": "A4 paper ream",
+   "quantity": "2",
+   "unit_price": "565",
+   "amount": "1130"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_183",
+  "file": "doc_183.pdf",
+  "split": "test",
+  "template": "european",
+  "vendor": "Sakura Stationery KK",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

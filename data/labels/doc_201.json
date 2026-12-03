@@ -1,0 +1,59 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Brightpath Office Supply",
+ "vendor_tax_id": "65-5943393",
+ "invoice_number": "BP-76639",
+ "issue_date": "2025-04-28",
+ "due_date": "2025-05-28",
+ "currency": "USD",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "1211.68",
+ "tax": "84.82",
+ "total": "1296.50",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Desk lamp LED",
+   "quantity": "4",
+   "unit_price": "25.60",
+   "amount": "102.40"
+  },
+  {
+   "description": "Ballpoint pens (box of 50)",
+   "quantity": "5",
+   "unit_price": "17.33",
+   "amount": "86.65"
+  },
+  {
+   "description": "Printer toner black",
+   "quantity": "0.5",
+   "unit_price": "87.38",
+   "amount": "43.69"
+  },
+  {
+   "description": "Filing cabinet",
+   "quantity": "4",
+   "unit_price": "147.16",
+   "amount": "588.64"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "10",
+   "unit_price": "39.03",
+   "amount": "390.30"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_201",
+  "file": "doc_201.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Brightpath Office Supply",
+  "scanned": true,
+  "dpi": 200,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Prairie Wind Energy",
+ "vendor_tax_id": "27-6406583",
+ "invoice_number": "PW-6259",
+ "issue_date": "2025-04-26",
+ "due_date": "2025-06-10",
+ "currency": "USD",
+ "bill_to_name": "Pioneer Schools",
+ "subtotal": "62281.71",
+ "tax": "3425.49",
+ "total": "65738.10",
+ "shipping": "30.90",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Training session - ref 638",
+   "quantity": "4",
+   "unit_price": "478.10",
+   "amount": "1912.40"
+  },
+  {
+   "description": "Accounting monthly - ref 821",
+   "quantity": "1",
+   "unit_price": "313.29",
+   "amount": "313.29"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "1",
+   "unit_price": "212.79",
+   "amount": "212.79"
+  },
+  {
+   "description": "Legal review - ref 585",
+   "quantity": "3",
+   "unit_price": "303.59",
+   "amount": "910.77"
+  },
+  {
+   "description": "Design workshop - ref 120",
+   "quantity": "5",
+   "unit_price": "742.67",
+   "amount": "3713.35"
+  },
+  {
+   "description": "Market research report - ref 964",
+   "quantity": "1",
+   "unit_price": "922.07",
+   "amount": "922.07"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "0.5",
+   "unit_price": "292.74",
+   "amount": "146.37"
+  },
+  {
+   "description": "Training session - ref 940",
+   "quantity": "5",
+   "unit_price": "271.95",
+   "amount": "1359.75"
+  },
+  {
+   "description": "Translation per page - ref 519",
+   "quantity": "5",
+   "unit_price": "30.45",
+   "amount": "152.25"
+  },
+  {
+   "description": "Accounting monthly - ref 729",
+   "quantity": "5",
+   "unit_price": "358.12",
+   "amount": "1790.60"
+  },
+  {
+   "description": "Market research report - ref 556",
+   "quantity": "1",
+   "unit_price": "833.22",
+   "amount": "833.22"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "1710.50",
+   "amount": "1710.50"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "7.5",
+   "unit_price": "335.77",
+   "amount": "2518.28"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "10",
+   "unit_price": "295.89",
+   "amount": "2958.90"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "10",
+   "unit_price": "442.04",
+   "amount": "4420.40"
+  },
+  {
+   "description": "Translation per page - ref 316",
+   "quantity": "1.5",
+   "unit_price": "28.71",
+   "amount": "43.07"
+  },
+  {
+   "description": "Consulting hours - ref 889",
+   "quantity": "5",
+   "unit_price": "149.93",
+   "amount": "749.65"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "4",
+   "unit_price": "591.88",
+   "amount": "2367.52"
+  },
+  {
+   "description": "Design workshop - ref 698",
+   "quantity": "1",
+   "unit_price": "397.08",
+   "amount": "397.08"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "4",
+   "unit_price": "22.22",
+   "amount": "88.88"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "376.26",
+   "amount": "376.26"
+  },
+  {
+   "description": "Market research report - ref 283",
+   "quantity": "1",
+   "unit_price": "1068.38",
+   "amount": "1068.38"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "10",
+   "unit_price": "735.57",
+   "amount": "7355.70"
+  },
+  {
+   "description": "Design workshop - ref 745",
+   "quantity": "1",
+   "unit_price": "446.68",
+   "amount": "446.68"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "2",
+   "unit_price": "1622.16",
+   "amount": "3244.32"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "4",
+   "unit_price": "556.33",
+   "amount": "2225.32"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "715.09",
+   "amount": "715.09"
+  },
+  {
+   "description": "Design workshop - ref 326",
+   "quantity": "7.5",
+   "unit_price": "1160.06",
+   "amount": "8700.45"
+  },
+  {
+   "description": "Design workshop - ref 594",
+   "quantity": "3",
+   "unit_price": "420.75",
+   "amount": "1262.25"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "10",
+   "unit_price": "34.38",
+   "amount": "343.80"
+  },
+  {
+   "description": "Translation per page - ref 842",
+   "quantity": "2",
+   "unit_price": "37.76",
+   "amount": "75.52"
+  },
+  {
+   "description": "Accounting monthly",
+   "quantity": "1",
+   "unit_price": "256.70",
+   "amount": "256.70"
+  },
+  {
+   "description": "Legal review - ref 320",
+   "quantity": "4",
+   "unit_price": "497.50",
+   "amount": "1990.00"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "923.40",
+   "amount": "4617.00"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "5",
+   "unit_price": "274.97",
+   "amount": "1374.85"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "1",
+   "unit_price": "708.25",
+   "amount": "708.25"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_199",
+  "file": "doc_199.pdf",
+  "split": "test",
+  "template": "multipage",
+  "vendor": "Prairie Wind Energy",
+  "scanned": true,
+  "dpi": 150,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

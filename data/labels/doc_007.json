@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Tashkent Digital MChJ",
+ "vendor_tax_id": "976358467",
+ "invoice_number": "TD-75239",
+ "issue_date": "2025-05-13",
+ "due_date": "2025-06-12",
+ "currency": "UZS",
+ "bill_to_name": "Zenith Travel",
+ "subtotal": "253137000",
+ "tax": "30376440",
+ "total": "283513440",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Support hours",
+   "quantity": "5",
+   "unit_price": "2194000",
+   "amount": "10970000"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "2",
+   "unit_price": "795000",
+   "amount": "1590000"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "1",
+   "unit_price": "4437000",
+   "amount": "4437000"
+  },
+  {
+   "description": "Backup storage 1TB",
+   "quantity": "10",
+   "unit_price": "612000",
+   "amount": "6120000"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "3",
+   "unit_price": "11946000",
+   "amount": "35838000"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "10",
+   "unit_price": "16147000",
+   "amount": "161470000"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "2",
+   "unit_price": "16356000",
+   "amount": "32712000"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_007",
+  "file": "doc_007.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Tashkent Digital MChJ",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

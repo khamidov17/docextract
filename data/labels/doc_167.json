@@ -1,0 +1,47 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Evergreen Analytics Inc",
+ "vendor_tax_id": "65-9067299",
+ "invoice_number": null,
+ "issue_date": "2025-12-07",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "5141.33",
+ "tax": "443.44",
+ "total": "5584.77",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Security audit",
+   "quantity": "1",
+   "unit_price": "2521.52",
+   "amount": "2521.52"
+  },
+  {
+   "description": "Security audit",
+   "quantity": "4",
+   "unit_price": "609.27",
+   "amount": "2437.08"
+  },
+  {
+   "description": "SSL certificate",
+   "quantity": "2.5",
+   "unit_price": "73.09",
+   "amount": "182.73"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_167",
+  "file": "doc_167.pdf",
+  "split": "test",
+  "template": "handwritten",
+  "vendor": "Evergreen Analytics Inc",
+  "scanned": true,
+  "dpi": 170,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

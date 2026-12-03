@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Granite Peak Consulting",
+ "vendor_tax_id": "84-4752665",
+ "invoice_number": "GP-52998",
+ "issue_date": "2025-03-12",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": "Quartz Interiors",
+ "subtotal": "4190.28",
+ "tax": "0.00",
+ "total": "4190.28",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Accounting monthly",
+   "quantity": "10",
+   "unit_price": "203.10",
+   "amount": "2031.00"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "3",
+   "unit_price": "198.01",
+   "amount": "594.03"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "2",
+   "unit_price": "434.25",
+   "amount": "868.50"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "1",
+   "unit_price": "696.75",
+   "amount": "696.75"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_086",
+  "file": "doc_086.pdf",
+  "split": "dev",
+  "template": "handwritten",
+  "vendor": "Granite Peak Consulting",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d %B %Y"
+ }
+}

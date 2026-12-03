@@ -28,7 +28,9 @@ from .state import Word
 
 CAP_ISSUE = 0.5
 CAP_DISAGREE = 0.6
-CAP_AMBIGUOUS_DATE = 0.75
+CAP_AMBIGUOUS_DATE = 0.75  # numeric date read against the usual order for the currency
+CAP_AMBIGUOUS_SOFT = 0.9  # ambiguous but read the usual way
+CAP_GLUED = 0.8  # OCR glued words together (e.g. 'MarcheVerdeSARL')
 
 HINTS = {
     "total": ["total", "amount due", "gesamt", "summe", "brutto", "balance", "importe", "betrag"],
@@ -38,9 +40,8 @@ HINTS = {
     "issue_date": ["date", "issued", "datum", "fecha", "issue"],
 }
 ABSENT_KEYWORDS = {
-    "due_date": ["due", "payable", "zahlbar", "echeance", "vencimiento", "pay by"],
-    "vendor_tax_id": ["tax id", "vat no", "ein", "tin", "inn", "nif", "uid", "t-number", "gst",
-                      "tva", "ust-idnr", "t number"],
+    "vendor_tax_id": ["tax id", "vat no", "ein", "tin", "inn", "nif", "uid", "t-number",
+                      "gst/hst", "n\u00b0 tva", "ust-idnr", "t number", "tax no", "reg no"],
     "invoice_number": ["invoice #", "invoice no", "inv.", "ref", "document no", "bill no",
                        "receipt #", "receipt no", "rechnungs", "facture", "factura", "beleg",
                        "invoice number"],
@@ -71,6 +72,7 @@ class Match:
     loc: float = 0.0
     idxs: tuple[int, ...] = ()
     ambiguous: bool = False
+    readings: tuple[date, ...] = ()
 
 
 class Doc:
@@ -176,7 +178,7 @@ class Doc:
 
     # ---- dates -------------------------------------------------------------------------------
     def find_date(self, value: date, near: int | None = None, field: str | None = None) -> Match:
-        hits: list[tuple[int, tuple[int, ...], bool]] = []
+        hits: list[tuple[int, tuple[int, ...], tuple[date, ...]]] = []
         n = len(self.words)
         for i in range(n):
             line = self.line_of(i)
@@ -187,7 +189,7 @@ class Doc:
                 txt = " ".join(self.words[k]["text"] for k in range(i, j + 1))
                 found = [c for c in dates_in(txt) if value in c]
                 if found:
-                    hits.append((i, tuple(range(i, j + 1)), len(found[0]) > 1))
+                    hits.append((i, tuple(range(i, j + 1)), tuple(found[0])))
                     break
         if not hits:
             return Match()
@@ -197,8 +199,8 @@ class Doc:
                 hits = hinted
         if near is not None:
             hits.sort(key=lambda h: (abs(self.line_of(h[0]) - near), h[0]))
-        _, idxs, amb = hits[0]
-        return Match(1.0, idxs, amb)
+        _, idxs, readings = hits[0]
+        return Match(1.0, idxs, len(readings) > 1, readings)
 
     def find_currency(self, cur: str) -> Match:
         for i, w in enumerate(self.words):
@@ -234,11 +236,16 @@ class Doc:
 
 
 def _ocr_scaled(ocr: float) -> float:
-    return max(0.0, min(1.0, (ocr - 0.5) / 0.45))
+    return max(0.0, min(1.0, (ocr - 0.80) / 0.17))
 
 
 def _score(loc: float, snip_ok: bool, ocr: float) -> float:
-    return loc * (0.72 + 0.12 * (1 if snip_ok else 0) + 0.16 * _ocr_scaled(ocr))
+    return loc * (0.55 + 0.10 * (1 if snip_ok else 0) + 0.35 * _ocr_scaled(ocr))
+
+
+def _glued(s: str) -> bool:
+    """A long name with no spaces and several lower->UPPER transitions: OCR ate the spaces."""
+    return " " not in s.strip() and len(re.findall(r"[a-z][A-Z]", s)) >= 2
 
 
 def _norm_value(v: object) -> str:
@@ -247,6 +254,21 @@ def _norm_value(v: object) -> str:
     if isinstance(v, Decimal):
         return str(v.normalize())
     return norm_str(str(v))
+
+
+def _resolve_date_pair(
+    doc: Document, ambiguous: dict[str, tuple[date, ...]], conf: dict[str, float]
+) -> None:
+    """If issue and due date are both ambiguous, the pair whose gap is plausible settles it."""
+    if not (doc.issue_date and doc.due_date) or set(ambiguous) != {"issue_date", "due_date"}:
+        return
+    gap = (doc.due_date - doc.issue_date).days
+    alts = [(a, b) for a in ambiguous["issue_date"] for b in ambiguous["due_date"]]
+    other = [(b - a).days for a, b in alts if (a, b) != (doc.issue_date, doc.due_date)]
+    plausible = 0 <= gap <= 120
+    if plausible and not any(0 <= g <= 120 for g in other):
+        for f in ("issue_date", "due_date"):
+            conf[f] = max(conf[f], min(0.97, conf[f] / CAP_AMBIGUOUS_SOFT * 0.97))
 
 
 def compute_confidence(
@@ -258,10 +280,12 @@ def compute_confidence(
 ) -> tuple[dict[str, float], dict[str, list[Box]], dict[str, str]]:
     dv = Doc(words)
     full_text = " ".join(w["text"].lower() for w in words)
+    full_text_raw = " ".join(w["text"] for w in words)
     issue_fields = {f for iss in issues for f in iss.fields}
     conf: dict[str, float] = {}
     boxes: dict[str, list[Box]] = {}
     sources: dict[str, str] = {}
+    ambiguous: dict[str, tuple[date, ...]] = {}
 
     for f in HEADER_FIELDS:
         if f == "doc_type":
@@ -272,6 +296,9 @@ def compute_confidence(
         if value is None or value == "":
             if f in REQUIRED_FIELDS:
                 conf[f] = 0.0
+            elif f == "due_date":
+                n_dates = len({d for c in dates_in(full_text_raw) for d in c})
+                conf[f] = 0.4 if n_dates > 2 else 0.92
             else:
                 kws = ABSENT_KEYWORDS.get(f, [])
                 found = any(
@@ -310,10 +337,17 @@ def compute_confidence(
         if f in issue_fields:
             c = min(c, CAP_ISSUE)
         if m.ambiguous:
-            c = min(c, CAP_AMBIGUOUS_DATE)
+            dayfirst = bool(m.readings) and m.readings[0] == value
+            usual = dayfirst == (doc.currency != "USD")
+            c = min(c, CAP_AMBIGUOUS_SOFT if usual else CAP_AMBIGUOUS_DATE)
+            ambiguous[f] = m.readings
+        if f == "vendor_name" and _glued(str(value)):
+            c = min(c, CAP_GLUED)
         if first_doc is not None and _norm_value(getattr(first_doc, f)) != _norm_value(value):
             c = min(c, CAP_DISAGREE)
         conf[f] = round(c, 4)
+
+    _resolve_date_pair(doc, ambiguous, conf)
 
     first_items = first_doc.line_items if first_doc else None
     used: set[int] = set()

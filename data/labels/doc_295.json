@@ -1,0 +1,71 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Nippon Design Works",
+ "vendor_tax_id": null,
+ "invoice_number": "ND-89801",
+ "issue_date": "2026-06-22",
+ "due_date": "2026-08-06",
+ "currency": "JPY",
+ "bill_to_name": "Delta Manufacturing",
+ "subtotal": "2643987",
+ "tax": "264399",
+ "total": "2908386",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Market research report",
+   "quantity": "10",
+   "unit_price": "154849",
+   "amount": "1548490"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "4",
+   "unit_price": "5398",
+   "amount": "21592"
+  },
+  {
+   "description": "Market research report",
+   "quantity": "5",
+   "unit_price": "136711",
+   "amount": "683555"
+  },
+  {
+   "description": "Consulting hours",
+   "quantity": "1",
+   "unit_price": "13218",
+   "amount": "13218"
+  },
+  {
+   "description": "Design workshop",
+   "quantity": "5",
+   "unit_price": "66397",
+   "amount": "331985"
+  },
+  {
+   "description": "Photography half-day",
+   "quantity": "1",
+   "unit_price": "35003",
+   "amount": "35003"
+  },
+  {
+   "description": "Translation per page",
+   "quantity": "4",
+   "unit_price": "2536",
+   "amount": "10144"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_295",
+  "file": "doc_295.pdf",
+  "split": "test",
+  "template": "two_column",
+  "vendor": "Nippon Design Works",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%Y-%m-%d"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Kofi Corner Cafe",
+ "vendor_tax_id": "27-3101220",
+ "invoice_number": "KC-61344",
+ "issue_date": "2025-11-04",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "94.61",
+ "tax": "7.04",
+ "total": "87.46",
+ "shipping": null,
+ "discount": "14.19",
+ "line_items": [
+  {
+   "description": "Green tea 250g",
+   "quantity": "4",
+   "unit_price": "7.94",
+   "amount": "31.76"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "1",
+   "unit_price": "27.53",
+   "amount": "27.53"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "2",
+   "unit_price": "17.66",
+   "amount": "35.32"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_052",
+  "file": "doc_052.pdf",
+  "split": "test",
+  "template": "receipt",
+  "vendor": "Kofi Corner Cafe",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}

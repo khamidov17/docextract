@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Pennine Hardware Ltd",
+ "vendor_tax_id": null,
+ "invoice_number": "PH-51721",
+ "issue_date": "2026-04-05",
+ "due_date": "2026-05-20",
+ "currency": "GBP",
+ "bill_to_name": "Orchid Retail Group",
+ "subtotal": "850.73",
+ "tax": "170.15",
+ "total": "1063.38",
+ "shipping": "42.50",
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Ergonomic chair",
+   "quantity": "2",
+   "unit_price": "253.33",
+   "amount": "506.66"
+  },
+  {
+   "description": "Desk lamp LED",
+   "quantity": "5",
+   "unit_price": "51.68",
+   "amount": "258.40"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "1",
+   "unit_price": "13.22",
+   "amount": "13.22"
+  },
+  {
+   "description": "Stapler heavy duty",
+   "quantity": "5",
+   "unit_price": "14.49",
+   "amount": "72.45"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_065",
+  "file": "doc_065.pdf",
+  "split": "dev",
+  "template": "two_column",
+  "vendor": "Pennine Hardware Ltd",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%d/%m/%Y"
+ }
+}

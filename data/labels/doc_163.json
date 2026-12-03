@@ -1,0 +1,77 @@
+{
+ "doc_type": "invoice",
+ "vendor_name": "Rhein Software AG",
+ "vendor_tax_id": "DE918102347",
+ "invoice_number": "RS-68560",
+ "issue_date": "2026-07-03",
+ "due_date": null,
+ "currency": "EUR",
+ "bill_to_name": "Sunrise Clinics",
+ "subtotal": "16191.47",
+ "tax": "2614.92",
+ "total": "16426.08",
+ "shipping": "48.41",
+ "discount": "2428.72",
+ "line_items": [
+  {
+   "description": "Security audit",
+   "quantity": "5",
+   "unit_price": "589.77",
+   "amount": "2948.85"
+  },
+  {
+   "description": "Cloud hosting (monthly)",
+   "quantity": "5",
+   "unit_price": "635.97",
+   "amount": "3179.85"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "4",
+   "unit_price": "492.82",
+   "amount": "1971.28"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "5",
+   "unit_price": "371.78",
+   "amount": "1858.90"
+  },
+  {
+   "description": "Domain renewal",
+   "quantity": "3",
+   "unit_price": "28.03",
+   "amount": "84.09"
+  },
+  {
+   "description": "Support hours",
+   "quantity": "4",
+   "unit_price": "156.88",
+   "amount": "627.52"
+  },
+  {
+   "description": "API usage tier B",
+   "quantity": "10",
+   "unit_price": "451.02",
+   "amount": "4510.20"
+  },
+  {
+   "description": "Managed database",
+   "quantity": "1",
+   "unit_price": "1010.78",
+   "amount": "1010.78"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_163",
+  "file": "doc_163.pdf",
+  "split": "dev",
+  "template": "european",
+  "vendor": "Rhein Software AG",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": true,
+  "date_format": "%Y-%m-%d"
+ }
+}

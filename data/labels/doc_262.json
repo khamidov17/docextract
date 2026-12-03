@@ -1,0 +1,65 @@
+{
+ "doc_type": "receipt",
+ "vendor_name": "Bluebird Bakery",
+ "vendor_tax_id": "28-4861101",
+ "invoice_number": "BB-5905",
+ "issue_date": "2025-01-09",
+ "due_date": null,
+ "currency": "USD",
+ "bill_to_name": null,
+ "subtotal": "170.88",
+ "tax": "17.26",
+ "total": "188.14",
+ "shipping": null,
+ "discount": null,
+ "line_items": [
+  {
+   "description": "Fresh pastries (dozen)",
+   "quantity": "1",
+   "unit_price": "19.30",
+   "amount": "19.30"
+  },
+  {
+   "description": "Espresso beans 1kg",
+   "quantity": "1",
+   "unit_price": "22.35",
+   "amount": "22.35"
+  },
+  {
+   "description": "Sandwich box",
+   "quantity": "3",
+   "unit_price": "8.14",
+   "amount": "24.42"
+  },
+  {
+   "description": "Sparkling water 12-pack",
+   "quantity": "10",
+   "unit_price": "8.99",
+   "amount": "89.90"
+  },
+  {
+   "description": "Oat milk 1L",
+   "quantity": "1",
+   "unit_price": "3.02",
+   "amount": "3.02"
+  },
+  {
+   "description": "Green tea 250g",
+   "quantity": "1",
+   "unit_price": "11.89",
+   "amount": "11.89"
+  }
+ ],
+ "_meta": {
+  "doc_id": "doc_262",
+  "file": "doc_262.pdf",
+  "split": "dev",
+  "template": "receipt",
+  "vendor": "Bluebird Bakery",
+  "scanned": false,
+  "dpi": null,
+  "poor_scan": false,
+  "european_numbers": false,
+  "date_format": "%b %d, %Y"
+ }
+}
