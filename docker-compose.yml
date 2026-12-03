@@ -28,7 +28,7 @@ services:
       GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
       AUTO_APPROVE_THRESHOLD: ${AUTO_APPROVE_THRESHOLD:-0.85}
     ports:
-      - "8000:8000"
+      - "${API_PORT:-8000}:8000"
     volumes:
       - storage:/data/storage
     depends_on:
