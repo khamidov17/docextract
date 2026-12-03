@@ -29,7 +29,7 @@ export interface DocData {
   [k: string]: unknown;
 }
 
-/** Normalised 0..1 box on a page. */
+/** Normalised 0..1 box; page is zero-based (the page image URL is one-based). */
 export interface Box {
   page: number;
   x0: number;

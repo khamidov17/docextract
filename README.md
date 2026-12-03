@@ -10,6 +10,15 @@ from the corrections. Measured on 300 labelled synthetic documents (see [Results
 
 ![Review page: page image with highlighted fields next to the editable form](docs/img/review.png)
 
+Hovering a field highlights where it was read from; clicking a box jumps to the field. Edits re-run validation
+(here a mistyped total trips the sum check) and save as a new `human` version.
+
+![Review walkthrough](docs/img/review.gif)
+
+| Queue | Dark mode |
+| --- | --- |
+| ![Queue](docs/img/queue.png) | ![Review, dark](docs/img/review-dark.png) |
+
 ## How it works
 
 ```mermaid

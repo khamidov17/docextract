@@ -166,7 +166,9 @@ SELECT d.id, d.filename, d.status, d.doc_type, d.created_at, d.processed_at,
        e.data->>'issue_date' AS issue_date,
        e.data->>'total' AS total,
        e.data->>'currency' AS currency,
-       (SELECT min(value::float) FROM jsonb_each_text(e.confidence)) AS min_confidence
+       (SELECT min(value::float) FROM jsonb_each_text(e.confidence)
+        WHERE position('line_items.' in key) <> 1 AND key <> 'doc_type'
+       ) AS min_confidence
 FROM documents d
 LEFT JOIN LATERAL (
     SELECT * FROM extractions x WHERE x.document_id = d.id ORDER BY version DESC LIMIT 1

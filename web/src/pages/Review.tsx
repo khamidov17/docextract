@@ -177,7 +177,7 @@ export default function Review() {
 
   const active = hover ?? focus;
   const pageBoxes = Object.entries(boxes).flatMap(([key, list]) =>
-    list.filter((b) => b.page === page).map((b, n) => ({ key, b, n })),
+    list.filter((b) => b.page === page - 1).map((b, n) => ({ key, b, n })),
   );
   const pos = queue.indexOf(id);
 

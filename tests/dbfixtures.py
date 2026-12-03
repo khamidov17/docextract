@@ -64,7 +64,7 @@ def fake_result(vendor: str = "Acme Ltd", total: str = "110.00", status: str = "
         document=doc,
         status=status,
         confidence={"vendor_name": 0.95, "total": 0.5, "line_items.0.amount": 0.9},
-        boxes={"vendor_name": [Box(page=1, x0=0.1, y0=0.1, x1=0.4, y1=0.15)]},
+        boxes={"vendor_name": [Box(page=0, x0=0.1, y0=0.1, x1=0.4, y1=0.15)]},
         issues=[Issue(code="sum", message="check", fields=["total"])],
         trace=[TraceEvent(node="extract", ms=10.0, tokens=100, cost_usd=0.001)],
         text=f"{vendor}\nInvoice INV-1\nTotal {total}",

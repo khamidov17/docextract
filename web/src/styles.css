@@ -178,6 +178,7 @@ main { flex: 1; display: flex; flex-direction: column; }
 }
 .field select { background: var(--surface); }
 .li td { padding: 4px 10px; position: relative; }
+.li td:first-child { width: 46%; }
 .li td.active { background: var(--accent-soft); }
 .li input { padding: 5px 0; }
 .li input:focus { box-shadow: 0 1px 0 var(--accent); }
