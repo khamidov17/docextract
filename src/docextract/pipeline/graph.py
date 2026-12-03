@@ -24,21 +24,25 @@ def build_graph(
     """Compile the extraction graph: load -> classify -> extract -> validate -> [repair] ->
     confidence -> route."""
     s = settings or get_settings()
+    n = nodes.Nodes(s, model, few_shot_store)
     g: StateGraph = StateGraph(PipelineState)
-    g.add_node("load", nodes.load_node)
-    g.add_node("classify", nodes.classify_node)
-    g.add_node("extract", nodes.extract_node)
-    g.add_node("validate", nodes.validate_node)
-    g.add_node("confidence", nodes.confidence_node)
-    g.add_node("route", nodes.route_node)
+    g.add_node("load", n.load)
+    g.add_node("classify", n.classify)
+    g.add_node("extract", n.extract)
+    g.add_node("validate", n.validate)
+    g.add_node("repair", n.repair)
+    g.add_node("confidence", n.confidence)
+    g.add_node("route", n.route)
     g.add_edge(START, "load")
     g.add_edge("load", "classify")
     g.add_edge("classify", "extract")
     g.add_edge("extract", "validate")
-    g.add_edge("validate", "confidence")
+    g.add_conditional_edges(
+        "validate", n.should_repair, {"repair": "repair", "confidence": "confidence"}
+    )
+    g.add_edge("repair", "confidence")
     g.add_edge("confidence", "route")
     g.add_edge("route", END)
-    _ = (s, model, few_shot_store)
     return g.compile()
 
 

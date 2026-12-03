@@ -8,16 +8,16 @@ from docextract.config import Settings, get_settings
 from .cache import DiskCache
 from .claude_cli import ClaudeCLIChatModel
 from .fake import FakeChatModel
-from .replay import DOC_ID, RECORDER, Recorder
+from .replay import Recorder, get_recorder, set_recorder
 from .structured import structured
 from .usage import Usage
 
 __all__ = [
-    "DOC_ID",
-    "RECORDER",
     "ClaudeCLIChatModel",
     "FakeChatModel",
     "Recorder",
+    "get_recorder",
+    "set_recorder",
     "Usage",
     "get_chat_model",
     "structured",

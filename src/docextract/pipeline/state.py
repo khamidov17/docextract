@@ -17,6 +17,7 @@ class Word(TypedDict):
     page: int
     bbox: tuple[float, float, float, float]  # normalised 0..1
     conf: float
+    line: int
 
 
 class PipelineState(TypedDict, total=False):

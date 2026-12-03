@@ -6,9 +6,9 @@ through the real pipeline code (OCR, validation, confidence, routing).
 
 from __future__ import annotations
 
-import contextvars
 import gzip
 import json
+import threading
 from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -20,11 +20,13 @@ class Recorder:
     mode: str  # "record" | "replay"
     store: dict[str, dict[str, Any]] = field(default_factory=dict)
     counters: dict[str, int] = field(default_factory=lambda: defaultdict(int))
+    lock: threading.Lock = field(default_factory=threading.Lock)
 
     def key(self, doc: str, node: str) -> str:
         base = f"{doc}|{node}"
-        n = self.counters[base]
-        self.counters[base] += 1
+        with self.lock:
+            n = self.counters[base]
+            self.counters[base] += 1
         return f"{base}#{n}"
 
     def save(self, path: str | Path) -> None:
@@ -38,5 +40,13 @@ class Recorder:
             return cls(mode=mode, store=json.load(f))
 
 
-RECORDER: contextvars.ContextVar[Recorder | None] = contextvars.ContextVar("recorder", default=None)
-DOC_ID: contextvars.ContextVar[str] = contextvars.ContextVar("doc_id", default="")
+_RECORDER: Recorder | None = None
+
+
+def set_recorder(rec: Recorder | None) -> None:
+    global _RECORDER
+    _RECORDER = rec
+
+
+def get_recorder() -> Recorder | None:
+    return _RECORDER

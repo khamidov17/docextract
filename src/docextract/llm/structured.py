@@ -5,16 +5,14 @@ from __future__ import annotations
 import json
 import re
 import time
-from typing import Any, TypeVar
+from typing import Any
 
 from langchain_core.language_models import BaseChatModel
 from langchain_core.messages import AIMessage, BaseMessage, HumanMessage, SystemMessage
 from pydantic import BaseModel, ValidationError
 
-from .replay import DOC_ID, RECORDER
+from .replay import get_recorder
 from .usage import Usage, estimate_cost
-
-T = TypeVar("T", bound=BaseModel)
 
 
 def message_usage(msg: AIMessage, model_name: str = "") -> Usage:
@@ -54,16 +52,17 @@ def _model_name(model: BaseChatModel) -> str:
     return ""
 
 
-def structured(
+def structured[T: BaseModel](
     model: BaseChatModel,
     schema: type[T],
     messages: list[BaseMessage],
     node: str = "llm",
+    doc: str = "",
 ) -> tuple[T, Usage]:
     """Return (parsed object, usage). Native structured output for API providers; prompt +
     parse + one repair retry for claude_cli/fake. Honors record/replay when a Recorder is set."""
-    rec = RECORDER.get()
-    key = rec.key(DOC_ID.get(), node) if rec else ""
+    rec = get_recorder()
+    key = rec.key(doc, node) if rec else ""
     if rec and rec.mode == "replay":
         hit = rec.store.get(key)
         if hit is None:
@@ -97,7 +96,7 @@ def structured(
     return obj, usage
 
 
-def _prompt_structured(
+def _prompt_structured[T: BaseModel](
     model: BaseChatModel, schema: type[T], messages: list[BaseMessage]
 ) -> tuple[T, Usage]:
     hint = _schema_hint(schema)

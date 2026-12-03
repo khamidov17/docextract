@@ -239,16 +239,13 @@ def _handwritten(c: Canvas, s: DocSpec) -> None:
     W, H = A4
     p = Page(c, W, H)
     rng = random.Random(zlib.crc32(s.doc_id.encode()))
-    x = 40.0
-    for ch in s.vendor.name:
-        c.saveState()
-        c.translate(x, H - 60 + rng.uniform(-2.5, 2.5))
-        c.rotate(rng.uniform(-5, 5))
-        c.setFont("Times-BoldItalic", 30)
-        c.setFillColor(colors.HexColor("#2b2b6b"))
-        c.drawString(0, 0, ch)
-        c.restoreState()
-        x += stringWidth(ch, "Times-BoldItalic", 30) + rng.uniform(-0.5, 1.0)
+    c.saveState()
+    c.translate(40, H - 60)
+    c.rotate(rng.uniform(-1.5, 1.5))
+    c.setFont("Times-BoldItalic", 30)
+    c.setFillColor(colors.HexColor("#2b2b6b"))
+    c.drawString(0, 0, s.vendor.name)
+    c.restoreState()
     y = H - 80
     p.text(40, y, s.vendor.address, "Times-Italic", 10)
     y -= 13
@@ -327,10 +324,10 @@ def receipt_height(s: DocSpec) -> float:
 def render_pdf(s: DocSpec, path: Path) -> None:
     if s.template == "receipt":
         w, h = 226.0, receipt_height(s)
-        c = Canvas(str(path), pagesize=(w, h))
+        c = Canvas(str(path), pagesize=(w, h), invariant=1)
         _receipt(c, s, w, h)
     else:
-        c = Canvas(str(path), pagesize=A4)
+        c = Canvas(str(path), pagesize=A4, invariant=1)
         {
             "classic": lambda: _classic(c, s),
             "multipage": lambda: _classic(c, s, multipage=True),

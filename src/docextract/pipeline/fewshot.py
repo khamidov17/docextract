@@ -28,10 +28,10 @@ class InMemoryFewShotStore:
         self._items.append(ex)
 
     def examples_for(self, text: str, limit: int = 3) -> list[FewShotExample]:
-        head = text[:800].casefold()
+        head = " ".join(text[:800].casefold().split())
         hits: list[FewShotExample] = []
         for ex in reversed(self._items):  # newest first
-            name = ex.vendor_name.casefold().strip()
+            name = " ".join(ex.vendor_name.casefold().split())
             if name and (name in head or fuzz.partial_ratio(name, head) >= 92):
                 hits.append(ex)
             if len(hits) >= limit:
