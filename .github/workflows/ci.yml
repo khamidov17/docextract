@@ -65,7 +65,7 @@ jobs:
       - name: Replay eval and compare with baseline
         run: |
           if [ -d evals/cache ] && [ -f evals/baseline.json ] && ls evals/cache/* >/dev/null 2>&1; then
-            uv run python -m evals.run --split test --replay
+            uv run python -m evals.run --split test --replay --gate
           else
             echo "No replay cache or baseline committed yet; skipping eval gate."
           fi
