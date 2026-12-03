@@ -350,7 +350,7 @@ class PgFewShotStore:
         self.url = url
 
     def examples_for(self, text: str, limit: int = 3) -> list[FewShotExample]:
-        head = text[:800].casefold()
+        head = " ".join(text[:800].casefold().split())  # layout text pads words with spaces
         with conn_ctx(self.url) as conn:
             rows = conn.execute(
                 """SELECT DISTINCT ON (e.document_id) e.document_id, e.text, e.data, e.created_at
