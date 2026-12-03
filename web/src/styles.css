@@ -139,7 +139,7 @@ main { flex: 1; display: flex; flex-direction: column; }
 .page .tbl tbody tr[tabindex] { cursor: pointer; }
 .page .tbl tbody tr[tabindex]:hover, .tbl tbody tr:focus { background: var(--surface-2); outline: none; }
 
-.btn { background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 7px 14px; font: inherit; font-weight: 550; cursor: pointer; }
+.btn { white-space: nowrap; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 7px 14px; font: inherit; font-weight: 550; cursor: pointer; }
 .btn:hover:not(:disabled) { background: var(--surface-2); }
 .btn:disabled { opacity: .5; cursor: default; }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
