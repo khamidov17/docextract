@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import csv
 import hashlib
-import importlib
 import io
 import json
 import os
@@ -19,6 +18,7 @@ from pydantic import BaseModel, ValidationError
 
 from docextract import db
 from docextract.config import ROOT, get_settings
+from docextract.pipeline.validate import validate_document
 from docextract.schema import Document, Issue
 
 from .render import render_page_png
@@ -55,10 +55,7 @@ class PatchBody(BaseModel):
 
 def revalidate(doc: Document) -> list[Issue]:
     """Run the pipeline's pure-code validation on a (human edited) document."""
-    v = importlib.import_module("docextract.pipeline.validate")
-
-    fn = getattr(v, "validate_document", None) or v.validate
-    return list(fn(doc))
+    return validate_document(doc)
 
 
 def _norm(v: Any) -> Any:

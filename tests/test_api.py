@@ -11,8 +11,7 @@ from docextract.schema import Document
 
 
 @pytest.fixture
-def client(db_url, tmp_path, monkeypatch):  # noqa: F811
-    monkeypatch.setattr("docextract.api.app.revalidate", lambda doc: [])
+def client(db_url, tmp_path):  # noqa: F811
     app = api.create_app(database_url=db_url, storage_dir=str(tmp_path))
     with TestClient(app) as c:
         c.db_url = db_url  # type: ignore[attr-defined]
@@ -169,6 +168,15 @@ def test_patch_reruns_validation(client, monkeypatch):
     process_all(client)
     d = client.patch(f"/api/documents/{doc['id']}", json={"fields": {"total": "111.00"}}).json()
     assert seen == [Decimal("111.00")]
+    assert d["extraction"]["issues"] == []
+
+
+def test_patch_real_validation_flags_sum_mismatch(client):
+    doc = upload(client)
+    process_all(client)
+    d = client.patch(f"/api/documents/{doc['id']}", json={"fields": {"total": "999.00"}}).json()
+    assert any("total" in i["fields"] for i in d["extraction"]["issues"])
+    d = client.patch(f"/api/documents/{doc['id']}", json={"fields": {"total": "110.00"}}).json()
     assert d["extraction"]["issues"] == []
 
 
