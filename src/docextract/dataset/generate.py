@@ -36,8 +36,9 @@ def generate(n: int = 300, seed: int = 7, out: Path = DATA, n_dev: int = 100) ->
             pdf = Path(tmp) / f"{spec.doc_id}.pdf"
             render_pdf(spec, pdf)
             dpi = None
+            poor = False
             if scanned:
-                path, dpi = make_scan(pdf, docs / spec.doc_id, srng, seed * 31 + i)
+                path, dpi, poor = make_scan(pdf, docs / spec.doc_id, srng, seed * 31 + i)
             else:
                 path = docs / f"{spec.doc_id}.pdf"
                 shutil.copy(pdf, path)
@@ -46,7 +47,7 @@ def generate(n: int = 300, seed: int = 7, out: Path = DATA, n_dev: int = 100) ->
             label = json.loads(spec.doc.model_dump_json())
             label["_meta"] = {
                 "doc_id": spec.doc_id, "file": path.name, "split": sp, "template": spec.template,
-                "vendor": spec.vendor.name, "scanned": scanned, "dpi": dpi,
+                "vendor": spec.vendor.name, "scanned": scanned, "dpi": dpi, "poor_scan": poor,
                 "european_numbers": spec.european_numbers, "date_format": spec.date_format,
             }  # fmt: skip
             (labels / f"{spec.doc_id}.json").write_text(json.dumps(label, indent=1))

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import math
+import threading
 import time
 from pathlib import Path
 from statistics import median
@@ -18,6 +19,7 @@ from .state import Word
 IMAGE_EXT = {".png", ".jpg", ".jpeg", ".tif", ".tiff", ".bmp", ".webp"}
 OCR_DPI = 200
 _OCR: Any = None
+_OCR_LOCK = threading.Lock()
 
 
 def _ocr_engine() -> Any:
@@ -25,7 +27,7 @@ def _ocr_engine() -> Any:
     if _OCR is None:
         from rapidocr_onnxruntime import RapidOCR
 
-        _OCR = RapidOCR()
+        _OCR = RapidOCR(intra_op_num_threads=2, inter_op_num_threads=1)
     return _OCR
 
 
@@ -67,7 +69,8 @@ def ocr_image(img: Image.Image, page: int) -> list[Word]:
     img = img.convert("RGB")
     angle = estimate_skew(img)
     work = img.rotate(angle, resample=Image.Resampling.BICUBIC, fillcolor=(255, 255, 255))
-    res, _ = _ocr_engine()(np.asarray(work))
+    with _OCR_LOCK:
+        res, _ = _ocr_engine()(np.asarray(work))
     W, H = img.size
     cx, cy = W / 2, H / 2
     rad = math.radians(angle)

@@ -10,6 +10,7 @@ from rapidfuzz import fuzz
 
 class FewShotExample(BaseModel):
     vendor_name: str
+    doc_id: str | None = None
     text: str  # layout text of the corrected document (may be truncated)
     fields: dict[str, str | None]  # corrected header values, as they should be extracted
 
