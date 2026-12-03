@@ -78,14 +78,14 @@ export function mockDetail(id: number): DocDetail {
         "line_items.0.amount": 0.95, "line_items.1.amount": 0.62,
       },
       boxes: {
-        vendor_name: [{ page: 1, bbox: [0.08, 0.06, 0.4, 0.1] }],
-        invoice_number: [{ page: 1, bbox: [0.62, 0.06, 0.92, 0.09] }],
-        issue_date: [{ page: 1, bbox: [0.62, 0.1, 0.92, 0.13] }],
-        total: [{ page: 1, bbox: [0.7, 0.62, 0.92, 0.66] }],
-        tax: [{ page: 1, bbox: [0.7, 0.57, 0.92, 0.6] }],
-        subtotal: [{ page: 1, bbox: [0.7, 0.52, 0.92, 0.55] }],
+        vendor_name: [{ page: 1, x0: 0.08, y0: 0.06, x1: 0.4, y1: 0.1 }],
+        invoice_number: [{ page: 1, x0: 0.62, y0: 0.06, x1: 0.92, y1: 0.09 }],
+        issue_date: [{ page: 1, x0: 0.62, y0: 0.1, x1: 0.92, y1: 0.13 }],
+        total: [{ page: 1, x0: 0.7, y0: 0.62, x1: 0.92, y1: 0.66 }],
+        tax: [{ page: 1, x0: 0.7, y0: 0.57, x1: 0.92, y1: 0.6 }],
+        subtotal: [{ page: 1, x0: 0.7, y0: 0.52, x1: 0.92, y1: 0.55 }],
       },
-      issues: [{ code: "sum_mismatch", field: "total", message: "subtotal + tax (459.00) does not equal total (469.00)" }],
+      issues: [{ code: "sum_mismatch", fields: ["total"], message: "subtotal + tax (459.00) does not equal total (469.00)" }],
     },
   };
 }

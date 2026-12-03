@@ -29,15 +29,18 @@ export interface DocData {
   [k: string]: unknown;
 }
 
-/** Normalised 0..1 box on a page: [x0, y0, x1, y1]. */
+/** Normalised 0..1 box on a page. */
 export interface Box {
   page: number;
-  bbox: [number, number, number, number];
+  x0: number;
+  y0: number;
+  x1: number;
+  y1: number;
 }
 
 export interface Issue {
   code?: string;
-  field?: string | null;
+  fields?: string[];
   message: string;
 }
 

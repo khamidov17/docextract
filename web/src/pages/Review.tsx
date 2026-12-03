@@ -207,10 +207,10 @@ export default function Review() {
                 key={`${key}-${n}`}
                 className={`box c-${level(conf[key])} ${active === key ? "active" : ""}`}
                 style={{
-                  left: `${b.bbox[0] * 100}%`,
-                  top: `${b.bbox[1] * 100}%`,
-                  width: `${(b.bbox[2] - b.bbox[0]) * 100}%`,
-                  height: `${(b.bbox[3] - b.bbox[1]) * 100}%`,
+                  left: `${b.x0 * 100}%`,
+                  top: `${b.y0 * 100}%`,
+                  width: `${(b.x1 - b.x0) * 100}%`,
+                  height: `${(b.y1 - b.y0) * 100}%`,
                 }}
                 title={key}
                 onMouseEnter={() => setHover(key)}
@@ -249,7 +249,7 @@ export default function Review() {
                 <ul>
                   {doc.extraction.issues.map((is, i) => (
                     <li key={i}>
-                      {is.field ? <code>{is.field}</code> : null} {is.message}
+                      {is.fields?.length ? <code>{is.fields.join(", ")}</code> : null} {is.message}
                     </li>
                   ))}
                 </ul>
