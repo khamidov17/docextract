@@ -116,7 +116,9 @@ def test_patch_creates_human_version_and_corrections(client):
     ext = d["extraction"]
     assert ext["version"] == 2 and ext["source"] == "human"
     assert ext["data"]["vendor_name"] == "Acme Limited" and ext["data"]["tax"] == "10.50"
-    assert ext["confidence"]["vendor_name"] == 1.0 and ext["confidence"]["tax"] == 1.0
+    assert ext["confidence"]["vendor_name"] == 1.0
+    # subtotal + tax no longer equals total, so the edited tax is not fully trusted
+    assert ext["confidence"]["tax"] == 0.5
     assert ext["confidence"]["total"] == 0.5  # untouched field keeps machine confidence
     assert [h["source"] for h in d["history"]] == ["machine", "human"]
 
@@ -230,3 +232,13 @@ def test_reprocess_requeues(client):
     assert (
         d["extraction"]["version"] == 2 and d["extraction"]["data"]["vendor_name"] == "New Vendor"
     )
+
+
+def test_human_edit_that_breaks_the_math_is_not_fully_trusted(client):
+    doc = upload(client)
+    process_all(client)
+    r = client.patch(f"/api/documents/{doc['id']}", json={"fields": {"total": "999.00"}})
+    assert r.status_code == 200, r.text
+    ext = r.json()["extraction"]
+    assert any("total" in (i.get("fields") or []) for i in ext["issues"])
+    assert ext["confidence"]["total"] <= 0.5

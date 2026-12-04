@@ -1,4 +1,4 @@
-DOCEXTRACT: SPEC 
+DOCEXTRACT: DESIGN SPEC
 
 One line: upload invoices and receipts (digital PDFs or scans); a LangGraph pipeline extracts structured fields with per-field confidence, checks the math, routes low-confidence documents to a human review screen, and learns from corrections. Measured on 300 labelled documents.
 
@@ -9,7 +9,7 @@ One line: upload invoices and receipts (digital PDFs or scans); a LangGraph pipe
 - ruff, mypy on src/, pytest, GitHub Actions. MIT.
 
 2. LLM PROVIDERS (src/docextract/llm/)
-Same contract as sql-copilot: get_chat_model(settings) -> LangChain BaseChatModel; LLM_PROVIDER = anthropic | openai | google | claude_cli | fake via init_chat_model; claude_cli BaseChatModel ported from the support-rag claude_cli provider (same stripped flags, temp cwd, usage parsing); structured(model, Schema, messages) helper (native structured output for real providers, JSON-schema-in-prompt + parse + one repair retry for claude_cli/fake); LLM_CACHE disk cache in .cache/llm; per-call tokens and USD recorded; FakeChatModel for tests. Text only: the model receives extracted text with line/word layout, never images (keeps claude_cli usable).
+get_chat_model(settings) -> LangChain BaseChatModel; LLM_PROVIDER = anthropic | openai | google | claude_cli | fake via init_chat_model; claude_cli is a BaseChatModel that calls the local `claude` CLI with tools, MCP servers and settings disabled, in a temp directory, and parses token usage; structured(model, Schema, messages) helper (native structured output for real providers, JSON-schema-in-prompt + parse + one repair retry for claude_cli/fake); LLM_CACHE disk cache in .cache/llm; per-call tokens and USD recorded; FakeChatModel for tests. Text only: the model receives extracted text with line/word layout, never images (keeps claude_cli usable).
 
 3. SCHEMA (src/docextract/schema.py)
 Document {doc_type: invoice|receipt|other, vendor_name, vendor_tax_id?, invoice_number?, issue_date (ISO), due_date?, currency (ISO 4217), bill_to_name?, subtotal, tax, total, line_items: [{description, quantity, unit_price, amount}]}. Money as Decimal strings. Extraction output also carries, per field, the source snippet the value came from.

@@ -301,6 +301,11 @@ def create_app(database_url: str | None = None, storage_dir: str | None = None) 
             if not (k.startswith("line_items.") and int(k.split(".")[1]) >= n_items)
         }
         issues = [i.model_dump(mode="json") for i in revalidate(new_doc)]
+        # A human edit is trusted, but not when the arithmetic still disagrees with it.
+        for issue in issues:
+            for field in issue.get("fields") or []:
+                if field in confidence:
+                    confidence[field] = min(confidence[field], 0.5)
         db.add_extraction(
             conn,
             doc_id,
